@@ -1,144 +1,117 @@
 {
-  "date": "2026-11-30",
-  "refreshed": "2026-11-30 14:05",
+  "date": "2026-12-01",
+  "refreshed": "2026-12-01 02:58",
   "recent_days": 5,
   "min_delta": 0.6,
   "macro_pairs": [
     {
-      "pair": "S&P vs VIX",
-      "baseline": 0.001,
-      "recent": 1.0,
-      "delta": 0.999,
-      "flip": false,
-      "n_base": 27,
-      "n_recent": 5
-    },
-    {
-      "pair": "S&P vs 10Y yield",
-      "baseline": -0.032,
-      "recent": -1.0,
-      "delta": -0.968,
-      "flip": false,
-      "n_base": 27,
-      "n_recent": 5
-    },
-    {
       "pair": "Copper vs S&P",
-      "baseline": 0.283,
-      "recent": -0.46,
-      "delta": -0.743,
+      "baseline": 0.273,
+      "recent": -0.398,
+      "delta": -0.671,
       "flip": false,
-      "n_base": 27,
-      "n_recent": 5
-    },
-    {
-      "pair": "Gold vs Dollar",
-      "baseline": -0.106,
-      "recent": -0.714,
-      "delta": -0.608,
-      "flip": false,
-      "n_base": 27,
+      "n_base": 28,
       "n_recent": 5
     }
   ],
   "ticker_pairs": [
     {
-      "pair": "CDNA / NBIX",
-      "baseline": 0.831,
-      "recent": -0.973,
-      "delta": -1.804,
-      "n_base": 21,
-      "n_recent": 5
-    },
-    {
       "pair": "FBT / NBIX",
-      "baseline": 0.904,
-      "recent": -0.891,
+      "baseline": 0.891,
+      "recent": -1.0,
+      "delta": -1.891,
+      "n_base": 22,
+      "n_recent": 5
+    },
+    {
+      "pair": "ECO / DHT",
+      "baseline": 0.879,
+      "recent": -1.0,
+      "delta": -1.879,
+      "n_base": 22,
+      "n_recent": 5
+    },
+    {
+      "pair": "CMBT / NBIX",
+      "baseline": 0.874,
+      "recent": -1.0,
+      "delta": -1.874,
+      "n_base": 15,
+      "n_recent": 5
+    },
+    {
+      "pair": "ECO / FCG",
+      "baseline": 0.834,
+      "recent": -1.0,
+      "delta": -1.834,
+      "n_base": 22,
+      "n_recent": 5
+    },
+    {
+      "pair": "VHT / RHHBY",
+      "baseline": 0.813,
+      "recent": -1.0,
+      "delta": -1.813,
+      "n_base": 18,
+      "n_recent": 5
+    },
+    {
+      "pair": "CDNA / NBIX",
+      "baseline": 0.805,
+      "recent": -1.0,
+      "delta": -1.805,
+      "n_base": 22,
+      "n_recent": 5
+    },
+    {
+      "pair": "STNG / ECO",
+      "baseline": 0.795,
+      "recent": -1.0,
       "delta": -1.795,
-      "n_base": 21,
-      "n_recent": 5
-    },
-    {
-      "pair": "PTGX / NBIX",
-      "baseline": 0.779,
-      "recent": -0.973,
-      "delta": -1.752,
-      "n_base": 21,
-      "n_recent": 5
-    },
-    {
-      "pair": "LLY / NBIX",
-      "baseline": 0.704,
-      "recent": -0.964,
-      "delta": -1.668,
-      "n_base": 21,
-      "n_recent": 5
-    },
-    {
-      "pair": "KNSA / NBIX",
-      "baseline": 0.778,
-      "recent": -0.885,
-      "delta": -1.663,
-      "n_base": 21,
-      "n_recent": 5
-    },
-    {
-      "pair": "CMBT / RHHBY",
-      "baseline": 0.667,
-      "recent": -0.984,
-      "delta": -1.651,
-      "n_base": 16,
-      "n_recent": 5
-    },
-    {
-      "pair": "CMBT / LLY",
-      "baseline": 0.765,
-      "recent": -0.872,
-      "delta": -1.637,
-      "n_base": 17,
-      "n_recent": 5
-    },
-    {
-      "pair": "CDNA / NRIX",
-      "baseline": 0.613,
-      "recent": -0.998,
-      "delta": -1.611,
       "n_base": 24,
       "n_recent": 5
     },
     {
-      "pair": "EXEL / NBIX",
-      "baseline": 0.783,
-      "recent": -0.826,
-      "delta": -1.609,
+      "pair": "NRIX / CMBT",
+      "baseline": 0.791,
+      "recent": -1.0,
+      "delta": -1.791,
+      "n_base": 17,
+      "n_recent": 5
+    },
+    {
+      "pair": "LLY / RHHBY",
+      "baseline": 0.79,
+      "recent": -1.0,
+      "delta": -1.79,
       "n_base": 21,
       "n_recent": 5
     },
     {
-      "pair": "ETON / NBIX",
-      "baseline": 0.626,
-      "recent": -0.962,
-      "delta": -1.588,
-      "n_base": 19,
+      "pair": "FBT / RHHBY",
+      "baseline": 0.785,
+      "recent": -1.0,
+      "delta": -1.785,
+      "n_base": 21,
       "n_recent": 5
     },
     {
-      "pair": "ETON / NRIX",
-      "baseline": 0.573,
-      "recent": -0.994,
-      "delta": -1.567,
-      "n_base": 19,
+      "pair": "XBI / NBIX",
+      "baseline": 0.779,
+      "recent": -1.0,
+      "delta": -1.779,
+      "n_base": 14,
       "n_recent": 5
     },
     {
-      "pair": "RHHBY / NBIX",
-      "baseline": 0.712,
-      "recent": -0.826,
-      "delta": -1.538,
-      "n_base": 18,
+      "pair": "EXEL / NBIX",
+      "baseline": 0.776,
+      "recent": -1.0,
+      "delta": -1.776,
+      "n_base": 22,
       "n_recent": 5
     }
   ],
-  "note": "5-day window against a 27-day baseline. A short baseline makes correlation noisy; this is a prompt to look, not a signal to trade.",
-  "baseline_days": 27
+  "note": "5-day window against a 28-day baseline. A short baseline makes correlation noisy; this is a prompt to look, not a signal to trade.",
+  "baseline_days": 28
 }
