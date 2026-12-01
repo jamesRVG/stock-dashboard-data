@@ -2,11 +2,17 @@
   "date": "2026-12-01",
   "movers_up": [],
   "movers_down": [],
-  "signal_changes": [],
+  "signal_changes": [
+    {
+      "ticker": "UTHR",
+      "from": "Buy",
+      "to": "Hold"
+    }
+  ],
   "generated": "rule_based",
   "market_context": "Normal conditions",
-  "bearish_tech_pct": 0.144,
+  "bearish_tech_pct": 0.133,
   "market_pullback": false,
-  "resilient_hold_count": 239,
-  "short_reflection": "No major score moves vs prior session."
+  "resilient_hold_count": 237,
+  "short_reflection": "Signal changes: UTHR (Buy to Hold)."
 }
