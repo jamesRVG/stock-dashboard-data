@@ -1,6 +1,6 @@
 {
   "date": "2026-12-01",
-  "refreshed": "2026-12-01 02:58",
+  "refreshed": "2026-12-01 07:51",
   "recent_days": 5,
   "min_delta": 0.6,
   "macro_pairs": [
@@ -16,19 +16,19 @@
   ],
   "ticker_pairs": [
     {
-      "pair": "FBT / NBIX",
-      "baseline": 0.891,
+      "pair": "ECO / DHT",
+      "baseline": 0.897,
       "recent": -1.0,
-      "delta": -1.891,
+      "delta": -1.897,
       "n_base": 22,
       "n_recent": 5
     },
     {
-      "pair": "ECO / DHT",
-      "baseline": 0.879,
+      "pair": "FBT / NBIX",
+      "baseline": 0.891,
       "recent": -1.0,
-      "delta": -1.879,
-      "n_base": 22,
+      "delta": -1.891,
+      "n_base": 23,
       "n_recent": 5
     },
     {
@@ -36,22 +36,22 @@
       "baseline": 0.874,
       "recent": -1.0,
       "delta": -1.874,
-      "n_base": 15,
+      "n_base": 16,
       "n_recent": 5
     },
     {
-      "pair": "ECO / FCG",
-      "baseline": 0.834,
+      "pair": "TNK / NRIX",
+      "baseline": 0.823,
       "recent": -1.0,
-      "delta": -1.834,
-      "n_base": 22,
+      "delta": -1.823,
+      "n_base": 24,
       "n_recent": 5
     },
     {
       "pair": "VHT / RHHBY",
-      "baseline": 0.813,
+      "baseline": 0.818,
       "recent": -1.0,
-      "delta": -1.813,
+      "delta": -1.818,
       "n_base": 18,
       "n_recent": 5
     },
@@ -60,22 +60,14 @@
       "baseline": 0.805,
       "recent": -1.0,
       "delta": -1.805,
-      "n_base": 22,
-      "n_recent": 5
-    },
-    {
-      "pair": "STNG / ECO",
-      "baseline": 0.795,
-      "recent": -1.0,
-      "delta": -1.795,
-      "n_base": 24,
+      "n_base": 23,
       "n_recent": 5
     },
     {
       "pair": "NRIX / CMBT",
-      "baseline": 0.791,
+      "baseline": 0.797,
       "recent": -1.0,
-      "delta": -1.791,
+      "delta": -1.797,
       "n_base": 17,
       "n_recent": 5
     },
@@ -89,18 +81,10 @@
     },
     {
       "pair": "FBT / RHHBY",
-      "baseline": 0.785,
+      "baseline": 0.78,
       "recent": -1.0,
-      "delta": -1.785,
+      "delta": -1.78,
       "n_base": 21,
-      "n_recent": 5
-    },
-    {
-      "pair": "XBI / NBIX",
-      "baseline": 0.779,
-      "recent": -1.0,
-      "delta": -1.779,
-      "n_base": 14,
       "n_recent": 5
     },
     {
@@ -108,7 +92,23 @@
       "baseline": 0.776,
       "recent": -1.0,
       "delta": -1.776,
+      "n_base": 23,
+      "n_recent": 5
+    },
+    {
+      "pair": "ECO / FCG",
+      "baseline": 0.769,
+      "recent": -1.0,
+      "delta": -1.769,
       "n_base": 22,
+      "n_recent": 5
+    },
+    {
+      "pair": "PTGX / NBIX",
+      "baseline": 0.749,
+      "recent": -1.0,
+      "delta": -1.749,
+      "n_base": 23,
       "n_recent": 5
     }
   ],
