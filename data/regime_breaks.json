@@ -1,16 +1,16 @@
 {
   "date": "2026-12-02",
-  "refreshed": "2026-12-02 14:37",
+  "refreshed": "2026-12-02 16:47",
   "recent_days": 5,
   "min_delta": 0.6,
   "macro_pairs": [
     {
       "pair": "S&P vs VIX",
-      "baseline": -0.005,
-      "recent": -0.925,
-      "delta": -0.92,
+      "baseline": -0.004,
+      "recent": -0.987,
+      "delta": -0.983,
       "flip": false,
-      "n_base": 27,
+      "n_base": 26,
       "n_recent": 5
     }
   ],
@@ -32,10 +32,18 @@
       "n_recent": 5
     },
     {
-      "pair": "EXEL / CDNA",
+      "pair": "CDNA / EXEL",
       "baseline": 0.845,
       "recent": -0.947,
       "delta": -1.792,
+      "n_base": 24,
+      "n_recent": 5
+    },
+    {
+      "pair": "PTGX / AMGN",
+      "baseline": 0.831,
+      "recent": -0.938,
+      "delta": -1.769,
       "n_base": 24,
       "n_recent": 5
     },
@@ -56,6 +64,38 @@
       "n_recent": 5
     },
     {
+      "pair": "NBIX / AMGN",
+      "baseline": 0.745,
+      "recent": -0.995,
+      "delta": -1.74,
+      "n_base": 24,
+      "n_recent": 5
+    },
+    {
+      "pair": "EXEL / NBIX",
+      "baseline": 0.768,
+      "recent": -0.961,
+      "delta": -1.729,
+      "n_base": 24,
+      "n_recent": 5
+    },
+    {
+      "pair": "CDNA / AMGN",
+      "baseline": 0.629,
+      "recent": -0.99,
+      "delta": -1.619,
+      "n_base": 24,
+      "n_recent": 5
+    },
+    {
+      "pair": "XBI / AMGN",
+      "baseline": 0.596,
+      "recent": -0.998,
+      "delta": -1.594,
+      "n_base": 16,
+      "n_recent": 5
+    },
+    {
       "pair": "EXEL / ARKG",
       "baseline": 0.778,
       "recent": -0.804,
@@ -64,54 +104,14 @@
       "n_recent": 5
     },
     {
-      "pair": "KNSA / ARKG",
-      "baseline": 0.759,
-      "recent": -0.811,
-      "delta": -1.57,
-      "n_base": 19,
-      "n_recent": 5
-    },
-    {
-      "pair": "ASND / CMBT",
-      "baseline": 0.78,
-      "recent": -0.774,
-      "delta": -1.554,
-      "n_base": 17,
-      "n_recent": 5
-    },
-    {
-      "pair": "ETON / CDNA",
-      "baseline": 0.55,
-      "recent": -0.999,
-      "delta": -1.549,
+      "pair": "NBIX / ETON",
+      "baseline": 0.581,
+      "recent": -1.0,
+      "delta": -1.581,
       "n_base": 22,
-      "n_recent": 5
-    },
-    {
-      "pair": "LPG / KNSA",
-      "baseline": 0.485,
-      "recent": -0.996,
-      "delta": -1.481,
-      "n_base": 24,
-      "n_recent": 5
-    },
-    {
-      "pair": "CDNA / KNSA",
-      "baseline": 0.858,
-      "recent": -0.593,
-      "delta": -1.451,
-      "n_base": 24,
-      "n_recent": 5
-    },
-    {
-      "pair": "TEN / KNSA",
-      "baseline": 0.494,
-      "recent": -0.949,
-      "delta": -1.443,
-      "n_base": 24,
       "n_recent": 5
     }
   ],
-  "note": "5-day window against a 27-day baseline. A short baseline makes correlation noisy; this is a prompt to look, not a signal to trade.",
-  "baseline_days": 27
+  "note": "5-day window against a 26-day baseline. A short baseline makes correlation noisy; this is a prompt to look, not a signal to trade.",
+  "baseline_days": 26
 }
