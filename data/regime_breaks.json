@@ -1,14 +1,23 @@
 {
-  "date": "2026-12-02",
-  "refreshed": "2026-12-02 16:47",
+  "date": "2026-12-03",
+  "refreshed": "2026-12-03 05:11",
   "recent_days": 5,
   "min_delta": 0.6,
   "macro_pairs": [
     {
       "pair": "S&P vs VIX",
-      "baseline": -0.004,
-      "recent": -0.987,
-      "delta": -0.983,
+      "baseline": 0.001,
+      "recent": -0.985,
+      "delta": -0.986,
+      "flip": false,
+      "n_base": 26,
+      "n_recent": 5
+    },
+    {
+      "pair": "Gold vs 10Y yield",
+      "baseline": -0.082,
+      "recent": 0.793,
+      "delta": 0.875,
       "flip": false,
       "n_base": 26,
       "n_recent": 5
@@ -16,99 +25,99 @@
   ],
   "ticker_pairs": [
     {
-      "pair": "XBI / EXEL",
-      "baseline": 0.881,
-      "recent": -0.968,
-      "delta": -1.849,
+      "pair": "PTGX / ECO",
+      "baseline": -0.343,
+      "recent": 0.859,
+      "delta": 1.202,
+      "n_base": 24,
+      "n_recent": 5
+    },
+    {
+      "pair": "XBI / XOP",
+      "baseline": -0.218,
+      "recent": 0.975,
+      "delta": 1.193,
       "n_base": 16,
       "n_recent": 5
     },
     {
-      "pair": "XBI / ETON",
-      "baseline": 0.795,
-      "recent": -0.999,
-      "delta": -1.794,
+      "pair": "PTGX / ASND",
+      "baseline": 0.64,
+      "recent": -0.55,
+      "delta": -1.19,
+      "n_base": 24,
+      "n_recent": 5
+    },
+    {
+      "pair": "STNG / ASND",
+      "baseline": 0.197,
+      "recent": -0.969,
+      "delta": -1.166,
+      "n_base": 24,
+      "n_recent": 5
+    },
+    {
+      "pair": "XBI / FCG",
+      "baseline": -0.143,
+      "recent": 0.961,
+      "delta": 1.104,
       "n_base": 14,
       "n_recent": 5
     },
     {
-      "pair": "CDNA / EXEL",
-      "baseline": 0.845,
-      "recent": -0.947,
-      "delta": -1.792,
+      "pair": "STNG / NRIX",
+      "baseline": 0.629,
+      "recent": -0.469,
+      "delta": -1.098,
       "n_base": 24,
       "n_recent": 5
     },
     {
-      "pair": "PTGX / AMGN",
-      "baseline": 0.831,
-      "recent": -0.938,
-      "delta": -1.769,
+      "pair": "PTGX / KNSA",
+      "baseline": 0.712,
+      "recent": -0.339,
+      "delta": -1.051,
       "n_base": 24,
       "n_recent": 5
     },
     {
-      "pair": "PTGX / EXEL",
-      "baseline": 0.779,
-      "recent": -0.985,
-      "delta": -1.764,
+      "pair": "STNG / KNSA",
+      "baseline": 0.134,
+      "recent": -0.885,
+      "delta": -1.019,
       "n_base": 24,
       "n_recent": 5
     },
     {
-      "pair": "CMBT / KNSA",
-      "baseline": 0.77,
-      "recent": -0.971,
-      "delta": -1.741,
+      "pair": "STNG / TNK",
+      "baseline": 0.894,
+      "recent": -0.121,
+      "delta": -1.015,
+      "n_base": 24,
+      "n_recent": 5
+    },
+    {
+      "pair": "ASND / CMBT",
+      "baseline": 0.78,
+      "recent": -0.211,
+      "delta": -0.991,
       "n_base": 17,
       "n_recent": 5
     },
     {
-      "pair": "NBIX / AMGN",
-      "baseline": 0.745,
-      "recent": -0.995,
-      "delta": -1.74,
+      "pair": "FBT / XOP",
+      "baseline": -0.072,
+      "recent": 0.908,
+      "delta": 0.98,
       "n_base": 24,
       "n_recent": 5
     },
     {
-      "pair": "EXEL / NBIX",
-      "baseline": 0.768,
-      "recent": -0.961,
-      "delta": -1.729,
+      "pair": "TRMD / ASND",
+      "baseline": 0.321,
+      "recent": -0.655,
+      "delta": -0.976,
       "n_base": 24,
-      "n_recent": 5
-    },
-    {
-      "pair": "CDNA / AMGN",
-      "baseline": 0.629,
-      "recent": -0.99,
-      "delta": -1.619,
-      "n_base": 24,
-      "n_recent": 5
-    },
-    {
-      "pair": "XBI / AMGN",
-      "baseline": 0.596,
-      "recent": -0.998,
-      "delta": -1.594,
-      "n_base": 16,
-      "n_recent": 5
-    },
-    {
-      "pair": "EXEL / ARKG",
-      "baseline": 0.778,
-      "recent": -0.804,
-      "delta": -1.582,
-      "n_base": 19,
-      "n_recent": 5
-    },
-    {
-      "pair": "NBIX / ETON",
-      "baseline": 0.581,
-      "recent": -1.0,
-      "delta": -1.581,
-      "n_base": 22,
       "n_recent": 5
     }
   ],
