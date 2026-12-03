@@ -1,6 +1,6 @@
 {
   "date": "2026-12-03",
-  "refreshed": "2026-12-03 05:11",
+  "refreshed": "2026-12-03 14:22",
   "recent_days": 5,
   "min_delta": 0.6,
   "macro_pairs": [
@@ -25,98 +25,98 @@
   ],
   "ticker_pairs": [
     {
-      "pair": "PTGX / ECO",
-      "baseline": -0.343,
-      "recent": 0.859,
-      "delta": 1.202,
+      "pair": "STNG / ASND",
+      "baseline": 0.296,
+      "recent": -0.982,
+      "delta": -1.278,
       "n_base": 24,
-      "n_recent": 5
-    },
-    {
-      "pair": "XBI / XOP",
-      "baseline": -0.218,
-      "recent": 0.975,
-      "delta": 1.193,
-      "n_base": 16,
       "n_recent": 5
     },
     {
       "pair": "PTGX / ASND",
-      "baseline": 0.64,
-      "recent": -0.55,
-      "delta": -1.19,
-      "n_base": 24,
-      "n_recent": 5
-    },
-    {
-      "pair": "STNG / ASND",
-      "baseline": 0.197,
-      "recent": -0.969,
-      "delta": -1.166,
-      "n_base": 24,
-      "n_recent": 5
-    },
-    {
-      "pair": "XBI / FCG",
-      "baseline": -0.143,
-      "recent": 0.961,
-      "delta": 1.104,
-      "n_base": 14,
-      "n_recent": 5
-    },
-    {
-      "pair": "STNG / NRIX",
-      "baseline": 0.629,
-      "recent": -0.469,
-      "delta": -1.098,
-      "n_base": 24,
-      "n_recent": 5
-    },
-    {
-      "pair": "PTGX / KNSA",
-      "baseline": 0.712,
-      "recent": -0.339,
-      "delta": -1.051,
-      "n_base": 24,
-      "n_recent": 5
-    },
-    {
-      "pair": "STNG / KNSA",
-      "baseline": 0.134,
-      "recent": -0.885,
-      "delta": -1.019,
-      "n_base": 24,
-      "n_recent": 5
-    },
-    {
-      "pair": "STNG / TNK",
-      "baseline": 0.894,
-      "recent": -0.121,
-      "delta": -1.015,
+      "baseline": 0.636,
+      "recent": -0.614,
+      "delta": -1.25,
       "n_base": 24,
       "n_recent": 5
     },
     {
       "pair": "ASND / CMBT",
       "baseline": 0.78,
-      "recent": -0.211,
-      "delta": -0.991,
-      "n_base": 17,
-      "n_recent": 5
-    },
-    {
-      "pair": "FBT / XOP",
-      "baseline": -0.072,
-      "recent": 0.908,
-      "delta": 0.98,
-      "n_base": 24,
+      "recent": -0.436,
+      "delta": -1.216,
+      "n_base": 18,
       "n_recent": 5
     },
     {
       "pair": "TRMD / ASND",
-      "baseline": 0.321,
-      "recent": -0.655,
-      "delta": -0.976,
+      "baseline": 0.462,
+      "recent": -0.748,
+      "delta": -1.21,
+      "n_base": 24,
+      "n_recent": 5
+    },
+    {
+      "pair": "PTGX / ECO",
+      "baseline": -0.364,
+      "recent": 0.845,
+      "delta": 1.209,
+      "n_base": 24,
+      "n_recent": 5
+    },
+    {
+      "pair": "PTGX / KNSA",
+      "baseline": 0.71,
+      "recent": -0.479,
+      "delta": -1.189,
+      "n_base": 24,
+      "n_recent": 5
+    },
+    {
+      "pair": "STNG / KNSA",
+      "baseline": 0.202,
+      "recent": -0.94,
+      "delta": -1.142,
+      "n_base": 24,
+      "n_recent": 5
+    },
+    {
+      "pair": "TRMD / KNSA",
+      "baseline": 0.467,
+      "recent": -0.63,
+      "delta": -1.097,
+      "n_base": 24,
+      "n_recent": 5
+    },
+    {
+      "pair": "STNG / NRIX",
+      "baseline": 0.418,
+      "recent": -0.657,
+      "delta": -1.075,
+      "n_base": 24,
+      "n_recent": 5
+    },
+    {
+      "pair": "FRO / ASND",
+      "baseline": 0.479,
+      "recent": -0.576,
+      "delta": -1.055,
+      "n_base": 24,
+      "n_recent": 5
+    },
+    {
+      "pair": "KNSA / CMBT",
+      "baseline": 0.77,
+      "recent": -0.282,
+      "delta": -1.052,
+      "n_base": 18,
+      "n_recent": 5
+    },
+    {
+      "pair": "STNG / TNK",
+      "baseline": 0.881,
+      "recent": -0.137,
+      "delta": -1.018,
       "n_base": 24,
       "n_recent": 5
     }
