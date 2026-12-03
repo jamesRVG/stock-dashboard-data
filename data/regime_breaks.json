@@ -1,31 +1,49 @@
 {
   "date": "2026-12-03",
-  "refreshed": "2026-12-03 14:22",
+  "refreshed": "2026-12-03 15:25",
   "recent_days": 5,
   "min_delta": 0.6,
   "macro_pairs": [
     {
-      "pair": "S&P vs VIX",
-      "baseline": 0.001,
-      "recent": -0.985,
-      "delta": -0.986,
+      "pair": "Gold vs 10Y yield",
+      "baseline": -0.078,
+      "recent": 0.793,
+      "delta": 0.871,
       "flip": false,
-      "n_base": 26,
+      "n_base": 25,
       "n_recent": 5
     },
     {
-      "pair": "Gold vs 10Y yield",
-      "baseline": -0.082,
-      "recent": 0.793,
-      "delta": 0.875,
+      "pair": "Copper vs S&P",
+      "baseline": 0.25,
+      "recent": -0.611,
+      "delta": -0.861,
       "flip": false,
-      "n_base": 26,
+      "n_base": 25,
+      "n_recent": 5
+    },
+    {
+      "pair": "S&P vs Gold",
+      "baseline": 0.036,
+      "recent": -0.742,
+      "delta": -0.778,
+      "flip": false,
+      "n_base": 25,
+      "n_recent": 5
+    },
+    {
+      "pair": "S&P vs VIX",
+      "baseline": -0.003,
+      "recent": -0.761,
+      "delta": -0.758,
+      "flip": false,
+      "n_base": 25,
       "n_recent": 5
     }
   ],
   "ticker_pairs": [
     {
-      "pair": "STNG / ASND",
+      "pair": "ASND / STNG",
       "baseline": 0.296,
       "recent": -0.982,
       "delta": -1.278,
@@ -33,7 +51,7 @@
       "n_recent": 5
     },
     {
-      "pair": "PTGX / ASND",
+      "pair": "ASND / PTGX",
       "baseline": 0.636,
       "recent": -0.614,
       "delta": -1.25,
@@ -49,7 +67,7 @@
       "n_recent": 5
     },
     {
-      "pair": "TRMD / ASND",
+      "pair": "ASND / TRMD",
       "baseline": 0.462,
       "recent": -0.748,
       "delta": -1.21,
@@ -73,7 +91,7 @@
       "n_recent": 5
     },
     {
-      "pair": "STNG / KNSA",
+      "pair": "KNSA / STNG",
       "baseline": 0.202,
       "recent": -0.94,
       "delta": -1.142,
@@ -97,7 +115,7 @@
       "n_recent": 5
     },
     {
-      "pair": "FRO / ASND",
+      "pair": "ASND / FRO",
       "baseline": 0.479,
       "recent": -0.576,
       "delta": -1.055,
@@ -105,7 +123,7 @@
       "n_recent": 5
     },
     {
-      "pair": "KNSA / CMBT",
+      "pair": "CMBT / KNSA",
       "baseline": 0.77,
       "recent": -0.282,
       "delta": -1.052,
@@ -113,7 +131,7 @@
       "n_recent": 5
     },
     {
-      "pair": "STNG / TNK",
+      "pair": "TNK / STNG",
       "baseline": 0.881,
       "recent": -0.137,
       "delta": -1.018,
@@ -121,6 +139,6 @@
       "n_recent": 5
     }
   ],
-  "note": "5-day window against a 26-day baseline. A short baseline makes correlation noisy; this is a prompt to look, not a signal to trade.",
-  "baseline_days": 26
+  "note": "5-day window against a 25-day baseline. A short baseline makes correlation noisy; this is a prompt to look, not a signal to trade.",
+  "baseline_days": 25
 }
