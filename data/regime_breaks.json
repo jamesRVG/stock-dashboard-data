@@ -1,14 +1,14 @@
 {
   "date": "2026-12-03",
-  "refreshed": "2026-12-03 19:05",
+  "refreshed": "2026-12-03 21:11",
   "recent_days": 5,
   "min_delta": 0.6,
   "macro_pairs": [
     {
       "pair": "S&P vs VIX",
       "baseline": -0.003,
-      "recent": -0.927,
-      "delta": -0.924,
+      "recent": -0.928,
+      "delta": -0.925,
       "flip": false,
       "n_base": 25,
       "n_recent": 5
@@ -25,7 +25,7 @@
   ],
   "ticker_pairs": [
     {
-      "pair": "ASND / PTGX",
+      "pair": "PTGX / ASND",
       "baseline": 0.636,
       "recent": -0.701,
       "delta": -1.337,
@@ -89,7 +89,7 @@
       "n_recent": 5
     },
     {
-      "pair": "TRMD / KNSA",
+      "pair": "KNSA / TRMD",
       "baseline": 0.467,
       "recent": -0.638,
       "delta": -1.105,
@@ -105,18 +105,18 @@
       "n_recent": 5
     },
     {
-      "pair": "INSW / ASND",
-      "baseline": 0.489,
-      "recent": -0.598,
-      "delta": -1.087,
-      "n_base": 24,
-      "n_recent": 5
-    },
-    {
       "pair": "TEN / NRIX",
       "baseline": 0.75,
       "recent": -0.327,
       "delta": -1.077,
+      "n_base": 24,
+      "n_recent": 5
+    },
+    {
+      "pair": "INSW / ASND",
+      "baseline": 0.489,
+      "recent": -0.581,
+      "delta": -1.07,
       "n_base": 24,
       "n_recent": 5
     }
