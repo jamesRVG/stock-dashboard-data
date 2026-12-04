@@ -1,126 +1,126 @@
 {
-  "date": "2026-12-03",
-  "refreshed": "2026-12-03 21:11",
+  "date": "2026-12-04",
+  "refreshed": "2026-12-04 10:40",
   "recent_days": 5,
   "min_delta": 0.6,
   "macro_pairs": [
     {
-      "pair": "S&P vs VIX",
-      "baseline": -0.003,
-      "recent": -0.928,
-      "delta": -0.925,
+      "pair": "Gold vs 10Y yield",
+      "baseline": -0.077,
+      "recent": 0.837,
+      "delta": 0.914,
       "flip": false,
-      "n_base": 25,
+      "n_base": 26,
       "n_recent": 5
     },
     {
-      "pair": "Gold vs 10Y yield",
-      "baseline": -0.078,
-      "recent": 0.793,
-      "delta": 0.871,
+      "pair": "S&P vs VIX",
+      "baseline": -0.004,
+      "recent": -0.907,
+      "delta": -0.903,
       "flip": false,
-      "n_base": 25,
+      "n_base": 26,
       "n_recent": 5
     }
   ],
   "ticker_pairs": [
     {
+      "pair": "ASND / TEN",
+      "baseline": 0.661,
+      "recent": -0.66,
+      "delta": -1.321,
+      "n_base": 24,
+      "n_recent": 5
+    },
+    {
       "pair": "PTGX / ASND",
       "baseline": 0.636,
-      "recent": -0.701,
-      "delta": -1.337,
+      "recent": -0.67,
+      "delta": -1.306,
+      "n_base": 24,
+      "n_recent": 5
+    },
+    {
+      "pair": "KNSA / FRO",
+      "baseline": 0.56,
+      "recent": -0.724,
+      "delta": -1.284,
       "n_base": 24,
       "n_recent": 5
     },
     {
       "pair": "ASND / TRMD",
       "baseline": 0.462,
-      "recent": -0.797,
-      "delta": -1.259,
+      "recent": -0.813,
+      "delta": -1.275,
       "n_base": 24,
       "n_recent": 5
     },
     {
       "pair": "PTGX / KNSA",
       "baseline": 0.71,
-      "recent": -0.528,
-      "delta": -1.238,
+      "recent": -0.551,
+      "delta": -1.261,
       "n_base": 24,
       "n_recent": 5
     },
     {
-      "pair": "ASND / TEN",
-      "baseline": 0.661,
-      "recent": -0.568,
-      "delta": -1.229,
-      "n_base": 24,
-      "n_recent": 5
-    },
-    {
-      "pair": "PTGX / ECO",
-      "baseline": -0.364,
-      "recent": 0.861,
-      "delta": 1.225,
-      "n_base": 24,
-      "n_recent": 5
-    },
-    {
-      "pair": "ASND / CMBT",
-      "baseline": 0.78,
-      "recent": -0.443,
-      "delta": -1.223,
-      "n_base": 18,
-      "n_recent": 5
-    },
-    {
-      "pair": "ASND / FRO",
-      "baseline": 0.479,
-      "recent": -0.634,
-      "delta": -1.113,
-      "n_base": 24,
-      "n_recent": 5
-    },
-    {
-      "pair": "STNG / NRIX",
-      "baseline": 0.418,
-      "recent": -0.689,
-      "delta": -1.107,
-      "n_base": 24,
-      "n_recent": 5
-    },
-    {
-      "pair": "KNSA / TRMD",
-      "baseline": 0.467,
-      "recent": -0.638,
-      "delta": -1.105,
-      "n_base": 24,
-      "n_recent": 5
-    },
-    {
-      "pair": "ASND / STNG",
-      "baseline": 0.296,
-      "recent": -0.802,
-      "delta": -1.098,
+      "pair": "KNSA / TEN",
+      "baseline": 0.582,
+      "recent": -0.663,
+      "delta": -1.245,
       "n_base": 24,
       "n_recent": 5
     },
     {
       "pair": "TEN / NRIX",
       "baseline": 0.75,
-      "recent": -0.327,
-      "delta": -1.077,
+      "recent": -0.47,
+      "delta": -1.22,
       "n_base": 24,
       "n_recent": 5
     },
     {
-      "pair": "INSW / ASND",
-      "baseline": 0.489,
-      "recent": -0.581,
-      "delta": -1.07,
+      "pair": "KNSA / TRMD",
+      "baseline": 0.467,
+      "recent": -0.73,
+      "delta": -1.197,
+      "n_base": 24,
+      "n_recent": 5
+    },
+    {
+      "pair": "ASND / FRO",
+      "baseline": 0.479,
+      "recent": -0.713,
+      "delta": -1.192,
+      "n_base": 24,
+      "n_recent": 5
+    },
+    {
+      "pair": "STNG / NRIX",
+      "baseline": 0.418,
+      "recent": -0.768,
+      "delta": -1.186,
+      "n_base": 24,
+      "n_recent": 5
+    },
+    {
+      "pair": "ASND / CMBT",
+      "baseline": 0.78,
+      "recent": -0.398,
+      "delta": -1.178,
+      "n_base": 18,
+      "n_recent": 5
+    },
+    {
+      "pair": "INSW / KNSA",
+      "baseline": 0.547,
+      "recent": -0.628,
+      "delta": -1.175,
       "n_base": 24,
       "n_recent": 5
     }
   ],
-  "note": "5-day window against a 25-day baseline. A short baseline makes correlation noisy; this is a prompt to look, not a signal to trade.",
-  "baseline_days": 25
+  "note": "5-day window against a 26-day baseline. A short baseline makes correlation noisy; this is a prompt to look, not a signal to trade.",
+  "baseline_days": 26
 }
