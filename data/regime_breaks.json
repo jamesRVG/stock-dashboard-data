@@ -1,25 +1,25 @@
 {
   "date": "2026-12-04",
-  "refreshed": "2026-12-04 14:14",
+  "refreshed": "2026-12-04 21:10",
   "recent_days": 5,
   "min_delta": 0.6,
   "macro_pairs": [
     {
       "pair": "Gold vs 10Y yield",
-      "baseline": -0.077,
+      "baseline": -0.083,
       "recent": 0.837,
-      "delta": 0.914,
+      "delta": 0.92,
       "flip": false,
-      "n_base": 26,
+      "n_base": 25,
       "n_recent": 5
     },
     {
       "pair": "S&P vs VIX",
-      "baseline": -0.004,
-      "recent": -0.907,
-      "delta": -0.903,
+      "baseline": 0.005,
+      "recent": -0.816,
+      "delta": -0.821,
       "flip": false,
-      "n_base": 26,
+      "n_base": 25,
       "n_recent": 5
     }
   ],
@@ -81,7 +81,7 @@
       "n_recent": 5
     },
     {
-      "pair": "KNSA / TEN",
+      "pair": "TEN / KNSA",
       "baseline": 0.485,
       "recent": -0.675,
       "delta": -1.16,
@@ -89,7 +89,7 @@
       "n_recent": 5
     },
     {
-      "pair": "KNSA / FRO",
+      "pair": "FRO / KNSA",
       "baseline": 0.431,
       "recent": -0.728,
       "delta": -1.159,
@@ -113,7 +113,7 @@
       "n_recent": 5
     },
     {
-      "pair": "KNSA / TRMD",
+      "pair": "TRMD / KNSA",
       "baseline": 0.336,
       "recent": -0.748,
       "delta": -1.084,
@@ -121,6 +121,6 @@
       "n_recent": 5
     }
   ],
-  "note": "5-day window against a 26-day baseline. A short baseline makes correlation noisy; this is a prompt to look, not a signal to trade.",
-  "baseline_days": 26
+  "note": "5-day window against a 25-day baseline. A short baseline makes correlation noisy; this is a prompt to look, not a signal to trade.",
+  "baseline_days": 25
 }
