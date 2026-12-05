@@ -1798,7 +1798,7 @@
   "FIW": 1,
   "NLR": 1,
   "LUNR": 1,
-  "HGRAF": 86,
+  "HGRAF": 87,
   "TCEHY": 1,
   "WELL": 1,
   "PLD": 1,
@@ -1823,63 +1823,12 @@
   "LITP": 2,
   "NGLOY": 1,
   "CAT": 1,
-  "INCY": 36,
+  "INCY": 37,
   "EWZS": 1,
-  "SLVP": 23,
+  "SLVP": 24,
   "VCLT": 1,
   "ARM": 1,
-  "AAPL": 2,
-  "BRK-B": 2,
-  "JNJ": 2,
-  "ABBV": 2,
-  "KO": 2,
-  "PANW": 2,
-  "MRK": 2,
-  "BAC/PQ": 1,
-  "FCX": 2,
-  "EXC": 2,
-  "LNG": 2,
-  "CDNA": 2,
-  "AMGN": 2,
-  "TGTX": 2,
-  "CIBR": 2,
-  "KNSA": 2,
-  "GH": 2,
-  "VRTX": 2,
-  "EXEL": 2,
-  "QLYS": 2,
-  "RNW": 2,
-  "CGAU": 2,
-  "GEO": 2,
-  "SLDE": 2,
-  "DLLL": 2,
-  "YOU": 2,
-  "CRUS": 2,
-  "ADBE": 2,
-  "SM": 2,
-  "REGN": 2,
-  "RPRX": 2,
-  "TGT": 2,
-  "ASO": 2,
-  "VDC": 2,
-  "XLV": 2,
-  "PDBC": 2,
-  "MRVL": 2,
-  "BBH": 2,
-  "FCEL": 2,
-  "BLDP": 2,
-  "HYDR": 2,
-  "RKLB": 2,
-  "RDW": 2,
-  "CHRD": 1,
-  "LLY": 1,
-  "JPM": 1,
-  "CICHF": 1,
-  "EWT": 1,
-  "IYW": 1,
-  "AES": 1,
-  "AIQ": 1,
-  "AIS": 1
+  "BAC/PQ": 1
  },
  "history": [
   {
@@ -2840,8 +2789,8 @@
   "URA": 1,
   "NLR": 1,
   "LUNR": 1,
-  "UFOD": 86,
-  "HGRAF": 82,
+  "UFOD": 87,
+  "HGRAF": 83,
   "TCEHY": 1,
   "WELL": 1,
   "PLD": 1,
@@ -2879,65 +2828,14 @@
   "VCLT": 1,
   "NLY": 3,
   "SPY": 15,
-  "CPER": 18,
-  "COPP": 15,
+  "CPER": 19,
+  "COPP": 16,
   "ARM": 1,
   "NUBD": 3,
   "BAC": 2,
-  "VGT": 3,
-  "CRDO": 2,
-  "JPM/PD": 2,
-  "JPM/PK": 2,
-  "JPM/PC": 2,
-  "JPM/PL": 2,
-  "BAC/PQ": 1,
-  "ORCL/PD": 2,
-  "NFLX": 2,
-  "SAP": 2,
-  "RIO": 2,
-  "FCX": 2,
-  "EQIX": 2,
-  "SGOV": 2,
-  "EWT": 2,
-  "PYLD": 2,
-  "IUSB": 2,
-  "USFR": 2,
-  "SPTI": 2,
-  "KLMN": 2,
-  "USCA": 2,
-  "NUDM": 2,
-  "DBA": 2,
-  "TDTT": 2,
-  "TDTF": 2,
-  "PDBA": 2,
-  "EXC": 2,
-  "RSPT": 2,
-  "CIBR": 2,
-  "IYW": 2,
-  "PCG": 2,
-  "CRUS": 2,
-  "ETOR": 2,
-  "ADBE": 2,
-  "VOX": 2,
-  "DGRW": 2,
-  "VNQI": 2,
-  "PDBC": 2,
-  "AIQ": 2,
-  "UPRO": 2,
-  "AIS": 2,
-  "CHAT": 2,
-  "MRVL": 2,
-  "GLW": 2,
-  "ARKK": 2,
-  "IBKR": 2,
-  "FCEL": 2,
-  "BLDP": 2,
-  "HYDR": 2,
-  "RKLB": 2,
-  "RDW": 2,
-  "JPM": 1,
-  "AES": 1,
-  "IGPT": 1
+  "VGT": 4,
+  "CRDO": 3,
+  "BAC/PQ": 1
  },
  "watch": {
   "TNEYF": {
@@ -3006,9 +2904,13 @@
     {
      "date": "2026-12-04",
      "price": 8.92
+    },
+    {
+     "date": "2026-12-05",
+     "price": 8.92
     }
    ],
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "exchange": "OTC",
    "otc": true,
    "scores": {
@@ -3040,10 +2942,6 @@
    "industry": "Precious Metals",
    "name": "ALKEF",
    "track": [
-    {
-     "date": "2026-08-29",
-     "price": 1.3249
-    },
     {
      "date": "2026-09-01",
      "price": 1.3148
@@ -3399,6 +3297,10 @@
     {
      "date": "2026-12-04",
      "price": 1.192
+    },
+    {
+     "date": "2026-12-05",
+     "price": 1.2
     }
    ],
    "last_seen": "2026-09-10",
@@ -3422,7 +3324,7 @@
     "rev_growth": 410.93191495755883,
     "mom12": 72.10526315789474
    },
-   "ret_since_entry": -0.1299,
+   "ret_since_entry": -0.1241,
    "verified": true,
    "verified_pe": 14.7074
   },
@@ -3464,6 +3366,10 @@
     {
      "date": "2026-12-04",
      "price": 5.6
+    },
+    {
+     "date": "2026-12-05",
+     "price": 5.65
     }
    ],
    "last_seen": "2026-12-03",
@@ -3487,7 +3393,7 @@
     "rev_growth": 168.73836537808276,
     "mom12": 577.2151898734177
    },
-   "ret_since_entry": 0.3642,
+   "ret_since_entry": 0.3764,
    "verified": true,
    "verified_pe": 2018.8984
   },
@@ -3641,14 +3547,18 @@
     {
      "date": "2026-12-04",
      "price": 11.7565
+    },
+    {
+     "date": "2026-12-05",
+     "price": 11.7565
     }
    ],
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "exchange": "OTC",
    "otc": true,
    "scores": {
-    "hybrid": 7.72,
-    "pe_heavy": 7.9
+    "hybrid": 7.74,
+    "pe_heavy": 7.94
    },
    "gates": {
     "E": true,
@@ -3981,7 +3891,7 @@
    "verified": true,
    "verified_pe": 14.7611,
    "no_price_since": "2026-11-02",
-   "missed_sweeps": 3
+   "missed_sweeps": 4
   },
   "DAVE": {
    "first_seen": "2026-08-07",
@@ -3990,10 +3900,6 @@
    "industry": "Major Banks",
    "name": "DAVE",
    "track": [
-    {
-     "date": "2026-08-29",
-     "price": 378.55
-    },
     {
      "date": "2026-09-01",
      "price": 340.64
@@ -4349,6 +4255,10 @@
     {
      "date": "2026-12-04",
      "price": 226.97
+    },
+    {
+     "date": "2026-12-05",
+     "price": 227.17
     }
    ],
    "last_seen": "2026-08-08",
@@ -4372,7 +4282,7 @@
     "rev_growth": 48.60190476190476,
     "mom12": 57.461245109207084
    },
-   "ret_since_entry": -0.2861,
+   "ret_since_entry": -0.2855,
    "verified": true,
    "verified_pe": 20.641
   },
@@ -4442,9 +4352,13 @@
     {
      "date": "2026-12-04",
      "price": 54.605
+    },
+    {
+     "date": "2026-12-05",
+     "price": 54.56
     }
    ],
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "exchange": "NYSE",
    "otc": false,
    "scores": {
@@ -4456,16 +4370,16 @@
     "E2": true
    },
    "metrics": {
-    "pe": 12.562981709421374,
+    "pe": 12.552628551708272,
     "roe": 13.093949084682603,
     "roic": 9.25827012783535,
     "gross_margin": 43.4075273168758,
-    "pfcf": 8.328907228915662,
+    "pfcf": 8.322043373493976,
     "de": 0.292296999884165,
     "rev_growth": -7.908467501490756,
-    "mom12": 28.482352941176465
+    "mom12": 28.3764705882353
    },
-   "ret_since_entry": 0.0131,
+   "ret_since_entry": 0.0122,
    "verified": true,
    "verified_pe": 6.5121
   },
@@ -4476,10 +4390,6 @@
    "industry": "Packaged Software",
    "name": "FFIV",
    "track": [
-    {
-     "date": "2026-08-29",
-     "price": 394.24
-    },
     {
      "date": "2026-09-01",
      "price": 395.72
@@ -4835,6 +4745,10 @@
     {
      "date": "2026-12-04",
      "price": 395.55
+    },
+    {
+     "date": "2026-12-05",
+     "price": 395.9
     }
    ],
    "last_seen": "2026-10-28",
@@ -4858,7 +4772,7 @@
     "rev_growth": 9.411847165429723,
     "mom12": 51.30434782608695
    },
-   "ret_since_entry": 0.0284,
+   "ret_since_entry": 0.0293,
    "verified": true,
    "verified_pe": 32.4248
   },
@@ -4876,30 +4790,34 @@
     {
      "date": "2026-12-04",
      "price": 122.78
+    },
+    {
+     "date": "2026-12-05",
+     "price": 122.7
     }
    ],
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "exchange": "AMEX",
    "otc": false,
    "scores": {
-    "hybrid": 7.14,
-    "pe_heavy": 7.54
+    "hybrid": 7.13,
+    "pe_heavy": 7.5
    },
    "gates": {
     "E": true,
     "E2": false
    },
    "metrics": {
-    "pe": 13.949108609753504,
+    "pe": 13.940019762312712,
     "roe": 25.237274407592803,
     "roic": 21.5476274913114,
     "gross_margin": 16.1263871426229,
-    "pfcf": 13.310803902130356,
+    "pfcf": 13.3021309561117,
     "de": 0.17272244247353602,
     "rev_growth": 16.07776053579427,
-    "mom12": 27.31231854002489
+    "mom12": 27.22936540854418
    },
-   "ret_since_entry": -0.0106,
+   "ret_since_entry": -0.0113,
    "verified": true,
    "verified_pe": 13.8745
   },
@@ -4910,10 +4828,6 @@
    "industry": "Medical Specialties",
    "name": "ILMN",
    "track": [
-    {
-     "date": "2026-08-29",
-     "price": 215.59
-    },
     {
      "date": "2026-09-01",
      "price": 207.13
@@ -5269,30 +5183,34 @@
     {
      "date": "2026-12-04",
      "price": 209.88
+    },
+    {
+     "date": "2026-12-05",
+     "price": 210.75
     }
    ],
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "exchange": "NASDAQ",
    "otc": false,
    "scores": {
-    "hybrid": 7.09,
-    "pe_heavy": 5.99
+    "hybrid": 7.12,
+    "pe_heavy": 6.0
    },
    "gates": {
     "E": true,
     "E2": true
    },
    "metrics": {
-    "pe": 36.05875783867365,
+    "pe": 36.20822953354523,
     "roe": 32.3923271806008,
     "roic": 19.3429868165118,
     "gross_margin": 68.2959048877147,
-    "pfcf": 30.578543046357616,
+    "pfcf": 30.705298013245034,
     "de": 0.7354531001589829,
     "rev_growth": 5.997666277712952,
-    "mom12": 65.15580736543909
+    "mom12": 65.84041548630783
    },
-   "ret_since_entry": 0.0919,
+   "ret_since_entry": 0.0964,
    "verified": true,
    "verified_pe": 34.9204
   },
@@ -5554,6 +5472,10 @@
     {
      "date": "2026-12-04",
      "price": 102.28
+    },
+    {
+     "date": "2026-12-05",
+     "price": 102.3
     }
    ],
    "last_seen": "2026-12-03",
@@ -5577,7 +5499,7 @@
     "rev_growth": -0.703698816906364,
     "mom12": 14.29052537045353
    },
-   "ret_since_entry": -0.0122,
+   "ret_since_entry": -0.012,
    "verified": true,
    "verified_pe": 10.7213
   },
@@ -5623,6 +5545,10 @@
     {
      "date": "2026-12-04",
      "price": 298.79
+    },
+    {
+     "date": "2026-12-05",
+     "price": 297.68
     }
    ],
    "last_seen": "2026-11-27",
@@ -5646,7 +5572,7 @@
     "rev_growth": 36.680737925678045,
     "mom12": -6.634612281777406
    },
-   "ret_since_entry": 0.0327,
+   "ret_since_entry": 0.0289,
    "verified": true,
    "verified_pe": 14.16
   },
@@ -5657,10 +5583,6 @@
    "industry": "Engineering & Construction",
    "name": "FIX",
    "track": [
-    {
-     "date": "2026-08-29",
-     "price": 1518.73
-    },
     {
      "date": "2026-09-01",
      "price": 1554.37
@@ -6016,6 +5938,10 @@
     {
      "date": "2026-12-04",
      "price": 1183.21
+    },
+    {
+     "date": "2026-12-05",
+     "price": 1183.17
     }
    ],
    "last_seen": "2026-08-08",
@@ -6085,6 +6011,10 @@
     {
      "date": "2026-12-04",
      "price": 60.0175
+    },
+    {
+     "date": "2026-12-05",
+     "price": 60.02
     }
    ],
    "last_seen": "2026-11-27",
@@ -6108,7 +6038,7 @@
     "rev_growth": 4.226491405460061,
     "mom12": 20.330514988470405
    },
-   "ret_since_entry": -0.0416,
+   "ret_since_entry": -0.0415,
    "verified": true,
    "verified_pe": 7.6717
   },
@@ -6119,10 +6049,6 @@
    "industry": "Information Technology Services",
    "name": "FTNT",
    "track": [
-    {
-     "date": "2026-08-29",
-     "price": 166
-    },
     {
      "date": "2026-09-01",
      "price": 161.85
@@ -6478,6 +6404,10 @@
     {
      "date": "2026-12-04",
      "price": 178.25
+    },
+    {
+     "date": "2026-12-05",
+     "price": 178.25
     }
    ],
    "last_seen": "2026-10-28",
@@ -6771,6 +6701,10 @@
     {
      "date": "2026-12-04",
      "price": 88.16
+    },
+    {
+     "date": "2026-12-05",
+     "price": 88.28
     }
    ],
    "last_seen": "2026-10-28",
@@ -6794,7 +6728,7 @@
     "rev_growth": 8.587977755105864,
     "mom12": 13.221087496549838
    },
-   "ret_since_entry": 0.3285,
+   "ret_since_entry": 0.3303,
    "verified": true,
    "verified_pe": 37.9623
   },
@@ -6805,10 +6739,6 @@
    "industry": "Finance/Rental/Leasing",
    "name": "SYF",
    "track": [
-    {
-     "date": "2026-08-29",
-     "price": 78.05
-    },
     {
      "date": "2026-09-01",
      "price": 76.62
@@ -7164,6 +7094,10 @@
     {
      "date": "2026-12-04",
      "price": 66.12
+    },
+    {
+     "date": "2026-12-05",
+     "price": 66.01
     }
    ],
    "last_seen": "2026-11-27",
@@ -7187,7 +7121,7 @@
     "rev_growth": -1.8008199698998393,
     "mom12": -8.335556148306214
    },
-   "ret_since_entry": -0.1587,
+   "ret_since_entry": -0.1601,
    "verified": true,
    "verified_pe": 7.276
   },
@@ -7198,10 +7132,6 @@
    "industry": "Packaged Software",
    "name": "DLO",
    "track": [
-    {
-     "date": "2026-08-29",
-     "price": 15.03
-    },
     {
      "date": "2026-09-01",
      "price": 14.83
@@ -7557,6 +7487,10 @@
     {
      "date": "2026-12-04",
      "price": 12.2
+    },
+    {
+     "date": "2026-12-05",
+     "price": 12.235
     }
    ],
    "last_seen": "2026-10-06",
@@ -7580,7 +7514,7 @@
     "rev_growth": 57.02655064033165,
     "mom12": 4.310344827586205
    },
-   "ret_since_entry": -0.1531,
+   "ret_since_entry": -0.1506,
    "verified": true,
    "verified_pe": 22.1108
   },
@@ -7626,6 +7560,10 @@
     {
      "date": "2026-12-04",
      "price": 23.16
+    },
+    {
+     "date": "2026-12-05",
+     "price": 23.13
     }
    ],
    "last_seen": "2026-11-27",
@@ -7649,7 +7587,7 @@
     "rev_growth": 3.057084578165877,
     "mom12": 22.071392659627957
    },
-   "ret_since_entry": -0.0461,
+   "ret_since_entry": -0.0474,
    "verified": true,
    "verified_pe": 9.7195
   },
@@ -7660,10 +7598,6 @@
    "industry": "Finance/Rental/Leasing",
    "name": "BFH",
    "track": [
-    {
-     "date": "2026-08-29",
-     "price": 105.74
-    },
     {
      "date": "2026-09-01",
      "price": 102.05
@@ -8019,6 +7953,10 @@
     {
      "date": "2026-12-04",
      "price": 85.625
+    },
+    {
+     "date": "2026-12-05",
+     "price": 85.4
     }
    ],
    "last_seen": "2026-11-27",
@@ -8042,7 +7980,7 @@
     "rev_growth": 2.416595380667237,
     "mom12": 42.627222562844885
    },
-   "ret_since_entry": -0.2095,
+   "ret_since_entry": -0.2116,
    "verified": true,
    "verified_pe": 7.3874
   },
@@ -8204,6 +8142,10 @@
     {
      "date": "2026-12-04",
      "price": 269.44
+    },
+    {
+     "date": "2026-12-05",
+     "price": 268.6
     }
    ],
    "last_seen": "2026-12-03",
@@ -8227,7 +8169,7 @@
     "rev_growth": 14.553756745446206,
     "mom12": 30.591259640102837
    },
-   "ret_since_entry": 0.0914,
+   "ret_since_entry": 0.088,
    "verified": true,
    "verified_pe": 21.4869
   },
@@ -8369,9 +8311,13 @@
     {
      "date": "2026-12-04",
      "price": 66.7
+    },
+    {
+     "date": "2026-12-05",
+     "price": 66.63
     }
    ],
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "exchange": "NASDAQ",
    "otc": false,
    "scores": {
@@ -8383,16 +8329,16 @@
     "E2": false
    },
    "metrics": {
-    "pe": 14.645580122890426,
+    "pe": 14.63020994884841,
     "roe": 13.2859528851517,
     "roic": 6.216838607453,
     "gross_margin": 22.6423573527959,
-    "pfcf": 4.491766492409275,
+    "pfcf": 4.487052494591154,
     "de": 1.10673059322354,
     "rev_growth": 28.508010591479138,
-    "mom12": 79.06040268456377
+    "mom12": 78.8724832214765
    },
-   "ret_since_entry": -0.0256,
+   "ret_since_entry": -0.0266,
    "verified": true,
    "verified_pe": 54.9705
   },
@@ -8674,6 +8620,10 @@
     {
      "date": "2026-12-04",
      "price": 137.19
+    },
+    {
+     "date": "2026-12-05",
+     "price": 137.19
     }
    ],
    "last_seen": "2026-09-29",
@@ -8708,10 +8658,6 @@
    "industry": "Specialty Stores",
    "name": "WSM",
    "track": [
-    {
-     "date": "2026-08-29",
-     "price": 235.09
-    },
     {
      "date": "2026-09-01",
      "price": 222.12
@@ -9067,6 +9013,10 @@
     {
      "date": "2026-12-04",
      "price": 193.62
+    },
+    {
+     "date": "2026-12-05",
+     "price": 193.32
     }
    ],
    "last_seen": "2026-12-03",
@@ -9090,190 +9040,9 @@
     "rev_growth": 2.5482105763403378,
     "mom12": 8.284916201117326
    },
-   "ret_since_entry": -0.1857,
+   "ret_since_entry": -0.1869,
    "verified": true,
    "verified_pe": 26.5178
-  },
-  "TECK": {
-   "first_seen": "2026-10-29",
-   "entry_price": 63.72,
-   "sector": "Metals & Mining",
-   "industry": "Other Metals/Minerals",
-   "name": "TECK",
-   "track": [
-    {
-     "date": "2026-10-29",
-     "price": 63.72
-    },
-    {
-     "date": "2026-10-30",
-     "price": 60.61
-    },
-    {
-     "date": "2026-10-31",
-     "price": 60.61
-    },
-    {
-     "date": "2026-11-01",
-     "price": 60.61
-    },
-    {
-     "date": "2026-11-02",
-     "price": 62.74
-    },
-    {
-     "date": "2026-11-03",
-     "price": 61.81
-    },
-    {
-     "date": "2026-11-04",
-     "price": 64.46
-    },
-    {
-     "date": "2026-11-05",
-     "price": 59.91
-    },
-    {
-     "date": "2026-11-06",
-     "price": 60.46
-    },
-    {
-     "date": "2026-11-07",
-     "price": 60.46
-    },
-    {
-     "date": "2026-11-08",
-     "price": 60.46
-    },
-    {
-     "date": "2026-11-09",
-     "price": 64.67
-    },
-    {
-     "date": "2026-11-10",
-     "price": 62.85
-    },
-    {
-     "date": "2026-11-11",
-     "price": 63.67
-    },
-    {
-     "date": "2026-11-12",
-     "price": 61.19
-    },
-    {
-     "date": "2026-11-13",
-     "price": 60.19
-    },
-    {
-     "date": "2026-11-14",
-     "price": 60.19
-    },
-    {
-     "date": "2026-11-15",
-     "price": 60.19
-    },
-    {
-     "date": "2026-11-16",
-     "price": 57.16
-    },
-    {
-     "date": "2026-11-17",
-     "price": 56.08
-    },
-    {
-     "date": "2026-11-18",
-     "price": 52.43
-    },
-    {
-     "date": "2026-11-19",
-     "price": 51.58
-    },
-    {
-     "date": "2026-11-20",
-     "price": 48.495
-    },
-    {
-     "date": "2026-11-21",
-     "price": 48.495
-    },
-    {
-     "date": "2026-11-22",
-     "price": 48.495
-    },
-    {
-     "date": "2026-11-23",
-     "price": 48.495
-    },
-    {
-     "date": "2026-11-24",
-     "price": 50.47
-    },
-    {
-     "date": "2026-11-25",
-     "price": 51.55
-    },
-    {
-     "date": "2026-11-26",
-     "price": 51.55
-    },
-    {
-     "date": "2026-11-27",
-     "price": 53.97
-    },
-    {
-     "date": "2026-11-28",
-     "price": 53.97
-    },
-    {
-     "date": "2026-11-29",
-     "price": 53.97
-    },
-    {
-     "date": "2026-11-30",
-     "price": 53.97
-    },
-    {
-     "date": "2026-12-01",
-     "price": 54.72
-    },
-    {
-     "date": "2026-12-02",
-     "price": 56.7
-    },
-    {
-     "date": "2026-12-03",
-     "price": 57.31
-    },
-    {
-     "date": "2026-12-04",
-     "price": 56.7
-    }
-   ],
-   "last_seen": "2026-12-04",
-   "exchange": "NYSE",
-   "otc": false,
-   "scores": {
-    "hybrid": 6.77,
-    "pe_heavy": 7.48
-   },
-   "gates": {
-    "E": true,
-    "E2": true
-   },
-   "metrics": {
-    "pe": 10.415099752105748,
-    "roe": 14.0818514547673,
-    "roic": 10.5290800530739,
-    "gross_margin": 38.1802552403624,
-    "pfcf": 19.087691755988406,
-    "de": 0.334635818337618,
-    "rev_growth": 41.094200846176,
-    "mom12": 26.336898395721924
-   },
-   "ret_since_entry": -0.1102,
-   "verified": true,
-   "verified_pe": 34.0317
   },
   "PRG": {
    "first_seen": "2026-08-07",
@@ -9282,10 +9051,6 @@
    "industry": "Finance/Rental/Leasing",
    "name": "PRG",
    "track": [
-    {
-     "date": "2026-08-29",
-     "price": 39.1
-    },
     {
      "date": "2026-09-01",
      "price": 37.6
@@ -9641,6 +9406,10 @@
     {
      "date": "2026-12-04",
      "price": 45.3
+    },
+    {
+     "date": "2026-12-05",
+     "price": 44.83
     }
    ],
    "last_seen": "2026-08-08",
@@ -9664,7 +9433,7 @@
     "rev_growth": 4.5217328457924175,
     "mom12": 34.4524631314716
    },
-   "ret_since_entry": 0.0572,
+   "ret_since_entry": 0.0462,
    "verified": true,
    "verified_pe": 11.6369
   },
@@ -10018,6 +9787,10 @@
     {
      "date": "2026-12-04",
      "price": 2.338
+    },
+    {
+     "date": "2026-12-05",
+     "price": 2.35
     }
    ],
    "last_seen": "2026-09-20",
@@ -10041,9 +9814,194 @@
     "rev_growth": 56.77869854114393,
     "mom12": 72.92817679558009
    },
-   "ret_since_entry": -0.2625,
+   "ret_since_entry": -0.2587,
    "verified": true,
    "verified_pe": 29.4241
+  },
+  "TECK": {
+   "first_seen": "2026-10-29",
+   "entry_price": 63.72,
+   "sector": "Metals & Mining",
+   "industry": "Other Metals/Minerals",
+   "name": "TECK",
+   "track": [
+    {
+     "date": "2026-10-29",
+     "price": 63.72
+    },
+    {
+     "date": "2026-10-30",
+     "price": 60.61
+    },
+    {
+     "date": "2026-10-31",
+     "price": 60.61
+    },
+    {
+     "date": "2026-11-01",
+     "price": 60.61
+    },
+    {
+     "date": "2026-11-02",
+     "price": 62.74
+    },
+    {
+     "date": "2026-11-03",
+     "price": 61.81
+    },
+    {
+     "date": "2026-11-04",
+     "price": 64.46
+    },
+    {
+     "date": "2026-11-05",
+     "price": 59.91
+    },
+    {
+     "date": "2026-11-06",
+     "price": 60.46
+    },
+    {
+     "date": "2026-11-07",
+     "price": 60.46
+    },
+    {
+     "date": "2026-11-08",
+     "price": 60.46
+    },
+    {
+     "date": "2026-11-09",
+     "price": 64.67
+    },
+    {
+     "date": "2026-11-10",
+     "price": 62.85
+    },
+    {
+     "date": "2026-11-11",
+     "price": 63.67
+    },
+    {
+     "date": "2026-11-12",
+     "price": 61.19
+    },
+    {
+     "date": "2026-11-13",
+     "price": 60.19
+    },
+    {
+     "date": "2026-11-14",
+     "price": 60.19
+    },
+    {
+     "date": "2026-11-15",
+     "price": 60.19
+    },
+    {
+     "date": "2026-11-16",
+     "price": 57.16
+    },
+    {
+     "date": "2026-11-17",
+     "price": 56.08
+    },
+    {
+     "date": "2026-11-18",
+     "price": 52.43
+    },
+    {
+     "date": "2026-11-19",
+     "price": 51.58
+    },
+    {
+     "date": "2026-11-20",
+     "price": 48.495
+    },
+    {
+     "date": "2026-11-21",
+     "price": 48.495
+    },
+    {
+     "date": "2026-11-22",
+     "price": 48.495
+    },
+    {
+     "date": "2026-11-23",
+     "price": 48.495
+    },
+    {
+     "date": "2026-11-24",
+     "price": 50.47
+    },
+    {
+     "date": "2026-11-25",
+     "price": 51.55
+    },
+    {
+     "date": "2026-11-26",
+     "price": 51.55
+    },
+    {
+     "date": "2026-11-27",
+     "price": 53.97
+    },
+    {
+     "date": "2026-11-28",
+     "price": 53.97
+    },
+    {
+     "date": "2026-11-29",
+     "price": 53.97
+    },
+    {
+     "date": "2026-11-30",
+     "price": 53.97
+    },
+    {
+     "date": "2026-12-01",
+     "price": 54.72
+    },
+    {
+     "date": "2026-12-02",
+     "price": 56.7
+    },
+    {
+     "date": "2026-12-03",
+     "price": 57.31
+    },
+    {
+     "date": "2026-12-04",
+     "price": 56.7
+    },
+    {
+     "date": "2026-12-05",
+     "price": 56.74
+    }
+   ],
+   "last_seen": "2026-12-05",
+   "exchange": "NYSE",
+   "otc": false,
+   "scores": {
+    "hybrid": 6.75,
+    "pe_heavy": 7.46
+   },
+   "gates": {
+    "E": true,
+    "E2": true
+   },
+   "metrics": {
+    "pe": 10.42244726515838,
+    "roe": 14.0818514547673,
+    "roic": 10.5290800530739,
+    "gross_margin": 38.1802552403624,
+    "pfcf": 19.10115749973161,
+    "de": 0.334635818337618,
+    "rev_growth": 41.094200846176,
+    "mom12": 26.42602495543672
+   },
+   "ret_since_entry": -0.1095,
+   "verified": true,
+   "verified_pe": 34.0317
   },
   "GPRE": {
    "first_seen": "2026-09-08",
@@ -10383,6 +10341,10 @@
     {
      "date": "2026-12-04",
      "price": 12.49
+    },
+    {
+     "date": "2026-12-05",
+     "price": 12.44
     }
    ],
    "last_seen": "2026-10-30",
@@ -10406,7 +10368,7 @@
     "rev_growth": -21.509563806896367,
     "mom12": 39.756097560975604
    },
-   "ret_since_entry": -0.2159,
+   "ret_since_entry": -0.2191,
    "verified": true,
    "verified_pe": 8.7378
   },
@@ -10644,6 +10606,10 @@
     {
      "date": "2026-12-04",
      "price": 8.22
+    },
+    {
+     "date": "2026-12-05",
+     "price": 8.22
     }
    ],
    "last_seen": "2026-11-24",
@@ -10678,10 +10644,6 @@
    "industry": "Packaged Software",
    "name": "NTCT",
    "track": [
-    {
-     "date": "2026-08-29",
-     "price": 39.06
-    },
     {
      "date": "2026-09-01",
      "price": 38
@@ -11037,6 +10999,10 @@
     {
      "date": "2026-12-04",
      "price": 36.7575
+    },
+    {
+     "date": "2026-12-05",
+     "price": 36.8
     }
    ],
    "last_seen": "2026-10-06",
@@ -11060,7 +11026,7 @@
     "rev_growth": 5.785034874068857,
     "mom12": 55.47169811320756
    },
-   "ret_since_entry": -0.0438,
+   "ret_since_entry": -0.0427,
    "verified": true,
    "verified_pe": 29.566
   },
@@ -11306,6 +11272,10 @@
     {
      "date": "2026-12-04",
      "price": 186.32
+    },
+    {
+     "date": "2026-12-05",
+     "price": 186.6
     }
    ],
    "last_seen": "2026-10-28",
@@ -11329,7 +11299,7 @@
     "rev_growth": 11.039536214731376,
     "mom12": 11.660429387433517
    },
-   "ret_since_entry": 0.2641,
+   "ret_since_entry": 0.266,
    "verified": true,
    "verified_pe": 28.4167
   },
@@ -11340,10 +11310,6 @@
    "industry": "Packaged Software",
    "name": "PTC",
    "track": [
-    {
-     "date": "2026-08-29",
-     "price": 157.15
-    },
     {
      "date": "2026-09-01",
      "price": 152.81
@@ -11699,6 +11665,10 @@
     {
      "date": "2026-12-04",
      "price": 196.5505
+    },
+    {
+     "date": "2026-12-05",
+     "price": 196.5
     }
    ],
    "last_seen": "2026-10-28",
@@ -11722,7 +11692,7 @@
     "rev_growth": 19.498312687248834,
     "mom12": -5.748462395273381
    },
-   "ret_since_entry": 0.3307,
+   "ret_since_entry": 0.3303,
    "verified": true,
    "verified_pe": 13.1123
   },
@@ -11768,6 +11738,10 @@
     {
      "date": "2026-12-04",
      "price": 142.575
+    },
+    {
+     "date": "2026-12-05",
+     "price": 142.78
     }
    ],
    "last_seen": "2026-11-27",
@@ -11791,7 +11765,7 @@
     "rev_growth": 3.9449896504272552,
     "mom12": 29.615894039735092
    },
-   "ret_since_entry": -0.0287,
+   "ret_since_entry": -0.0273,
    "verified": true,
    "verified_pe": 8.8506
   },
@@ -11925,6 +11899,10 @@
     {
      "date": "2026-12-04",
      "price": 162.43
+    },
+    {
+     "date": "2026-12-05",
+     "price": 161.97
     }
    ],
    "last_seen": "2026-12-03",
@@ -11948,7 +11926,7 @@
     "rev_growth": -2.6262899984192583,
     "mom12": -1.2404915155061467
    },
-   "ret_since_entry": -0.0122,
+   "ret_since_entry": -0.015,
    "verified": true,
    "verified_pe": 18.7844
   },
@@ -11959,10 +11937,6 @@
    "industry": "Electronic Production Equipment",
    "name": "PLAB",
    "track": [
-    {
-     "date": "2026-08-29",
-     "price": 27.73
-    },
     {
      "date": "2026-09-01",
      "price": 27.33
@@ -12318,6 +12292,10 @@
     {
      "date": "2026-12-04",
      "price": 26.32
+    },
+    {
+     "date": "2026-12-05",
+     "price": 26.33
     }
    ],
    "last_seen": "2026-12-03",
@@ -12341,7 +12319,7 @@
     "rev_growth": 1.2463908277969333,
     "mom12": 18.494027303754255
    },
-   "ret_since_entry": -0.1594,
+   "ret_since_entry": -0.1591,
    "verified": true,
    "verified_pe": 12.5093
   },
@@ -12352,10 +12330,6 @@
    "industry": "Information Technology Services",
    "name": "PEGA",
    "track": [
-    {
-     "date": "2026-08-29",
-     "price": 36.17
-    },
     {
      "date": "2026-09-01",
      "price": 36.68
@@ -12711,6 +12685,10 @@
     {
      "date": "2026-12-04",
      "price": 29.155
+    },
+    {
+     "date": "2026-12-05",
+     "price": 29.25
     }
    ],
    "last_seen": "2026-10-28",
@@ -12734,7 +12712,7 @@
     "rev_growth": 0.9259232534310826,
     "mom12": -47.28358208955224
    },
-   "ret_since_entry": -0.1095,
+   "ret_since_entry": -0.1066,
    "verified": true,
    "verified_pe": 16.3905
   },
@@ -12745,10 +12723,6 @@
    "industry": "Investment Banks/Brokers",
    "name": "PIPR",
    "track": [
-    {
-     "date": "2026-08-29",
-     "price": 75.61
-    },
     {
      "date": "2026-09-01",
      "price": 74.49
@@ -13104,6 +13078,10 @@
     {
      "date": "2026-12-04",
      "price": 62.075
+    },
+    {
+     "date": "2026-12-05",
+     "price": 61.92
     }
    ],
    "last_seen": "2026-11-27",
@@ -13127,7 +13105,7 @@
     "rev_growth": 19.697075835829043,
     "mom12": -23.24506352364916
    },
-   "ret_since_entry": -0.17,
+   "ret_since_entry": -0.1721,
    "verified": true,
    "verified_pe": 18.7253
   },
@@ -13173,6 +13151,10 @@
     {
      "date": "2026-12-04",
      "price": 29.71
+    },
+    {
+     "date": "2026-12-05",
+     "price": 29.62
     }
    ],
    "last_seen": "2026-11-27",
@@ -13196,7 +13178,7 @@
     "rev_growth": 13.226761037492734,
     "mom12": 28.44299141806294
    },
-   "ret_since_entry": -0.0547,
+   "ret_since_entry": -0.0576,
    "verified": true,
    "verified_pe": 11.1409
   },
@@ -13442,6 +13424,10 @@
     {
      "date": "2026-12-04",
      "price": 80.005
+    },
+    {
+     "date": "2026-12-05",
+     "price": 80.06
     }
    ],
    "last_seen": "2026-10-28",
@@ -13465,7 +13451,7 @@
     "rev_growth": 16.180880938443646,
     "mom12": 18.29596412556053
    },
-   "ret_since_entry": -0.157,
+   "ret_since_entry": -0.1565,
    "verified": true,
    "verified_pe": 26.2562
   },
@@ -13755,6 +13741,10 @@
     {
      "date": "2026-12-04",
      "price": 28.855
+    },
+    {
+     "date": "2026-12-05",
+     "price": 28.86
     }
    ],
    "last_seen": "2026-10-06",
@@ -13778,7 +13768,7 @@
     "rev_growth": 8.315889962252253,
     "mom12": 23.686818632309222
    },
-   "ret_since_entry": 0.1802,
+   "ret_since_entry": 0.1804,
    "verified": true,
    "verified_pe": 21.3131
   },
@@ -14024,6 +14014,10 @@
     {
      "date": "2026-12-04",
      "price": 179.965
+    },
+    {
+     "date": "2026-12-05",
+     "price": 180.23
     }
    ],
    "last_seen": "2026-10-28",
@@ -14047,7 +14041,7 @@
     "rev_growth": 11.229811148802591,
     "mom12": -6.2976505367978834
    },
-   "ret_since_entry": -0.2168,
+   "ret_since_entry": -0.2157,
    "verified": true,
    "verified_pe": 19.9907
   },
@@ -14058,10 +14052,6 @@
    "industry": "Biotechnology",
    "name": "MGTX",
    "track": [
-    {
-     "date": "2026-08-29",
-     "price": 13.82
-    },
     {
      "date": "2026-09-01",
      "price": 14.19
@@ -14417,6 +14407,10 @@
     {
      "date": "2026-12-04",
      "price": 9.17
+    },
+    {
+     "date": "2026-12-05",
+     "price": 9.18
     }
    ],
    "last_seen": "2026-10-12",
@@ -14440,7 +14434,7 @@
     "rev_growth": 948.3450694938945,
     "mom12": 20.521541950113384
    },
-   "ret_since_entry": -0.3021,
+   "ret_since_entry": -0.3014,
    "verified": true,
    "verified_pe": null
   },
@@ -14722,6 +14716,10 @@
     {
      "date": "2026-12-04",
      "price": 788
+    },
+    {
+     "date": "2026-12-05",
+     "price": 785.17
     }
    ],
    "last_seen": "2026-09-29",
@@ -14745,9 +14743,50 @@
     "rev_growth": 12.851175362437548,
     "mom12": 57.15405339211364
    },
-   "ret_since_entry": -0.1749,
+   "ret_since_entry": -0.1779,
    "verified": true,
    "verified_pe": 26.606
+  },
+  "NUE": {
+   "first_seen": "2026-12-04",
+   "entry_price": 274.16,
+   "sector": "Metals & Mining",
+   "industry": "Steel",
+   "name": "NUE",
+   "track": [
+    {
+     "date": "2026-12-04",
+     "price": 274.16
+    },
+    {
+     "date": "2026-12-05",
+     "price": 274.16
+    }
+   ],
+   "last_seen": "2026-12-05",
+   "exchange": "NYSE",
+   "otc": false,
+   "scores": {
+    "hybrid": 6.54,
+    "pe_heavy": 6.71
+   },
+   "gates": {
+    "E": true,
+    "E2": false
+   },
+   "metrics": {
+    "pe": 17.454638059463935,
+    "roe": 16.4429453202083,
+    "roic": 12.6493795343418,
+    "gross_margin": 17.2860490870226,
+    "pfcf": 23.383021820917985,
+    "de": 0.31094647319275803,
+    "rev_growth": 21.785904714110966,
+    "mom12": 67.17073170731709
+   },
+   "ret_since_entry": 0.0,
+   "verified": true,
+   "verified_pe": 16.2772
   },
   "LIVN": {
    "first_seen": "2026-11-28",
@@ -14783,9 +14822,13 @@
     {
      "date": "2026-12-04",
      "price": 98.43
+    },
+    {
+     "date": "2026-12-05",
+     "price": 98.1
     }
    ],
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "exchange": "NASDAQ",
    "otc": false,
    "scores": {
@@ -14797,55 +14840,18 @@
     "E2": false
    },
    "metrics": {
-    "pe": 28.265801338196024,
+    "pe": 28.17103638399908,
     "roe": 15.5020695441152,
     "roic": 12.0075519194462,
     "gross_margin": 68.191304890261,
-    "pfcf": 43.76658742646318,
+    "pfcf": 43.61985397273227,
     "de": 0.260242363551157,
     "rev_growth": 11.71007878825619,
-    "mom12": 55.79297245963914
+    "mom12": 55.27065527065526
    },
-   "ret_since_entry": 0.0352,
+   "ret_since_entry": 0.0318,
    "verified": true,
    "verified_pe": 26.5076
-  },
-  "NUE": {
-   "first_seen": "2026-12-04",
-   "entry_price": 274.16,
-   "sector": "Metals & Mining",
-   "industry": "Steel",
-   "name": "NUE",
-   "track": [
-    {
-     "date": "2026-12-04",
-     "price": 274.16
-    }
-   ],
-   "last_seen": "2026-12-04",
-   "exchange": "NYSE",
-   "otc": false,
-   "scores": {
-    "hybrid": 6.52,
-    "pe_heavy": 6.67
-   },
-   "gates": {
-    "E": true,
-    "E2": false
-   },
-   "metrics": {
-    "pe": 17.454638059463935,
-    "roe": 16.4429453202083,
-    "roic": 12.6493795343418,
-    "gross_margin": 17.2860490870226,
-    "pfcf": 23.383021820917985,
-    "de": 0.31094647319275803,
-    "rev_growth": 21.785904714110966,
-    "mom12": 67.17073170731709
-   },
-   "ret_since_entry": 0.0,
-   "verified": true,
-   "verified_pe": 16.2772
   },
   "EZPW": {
    "first_seen": "2026-08-07",
@@ -14854,10 +14860,6 @@
    "industry": "Finance/Rental/Leasing",
    "name": "EZPW",
    "track": [
-    {
-     "date": "2026-08-29",
-     "price": 33
-    },
     {
      "date": "2026-09-01",
      "price": 31.8
@@ -15213,6 +15215,10 @@
     {
      "date": "2026-12-04",
      "price": 24.435
+    },
+    {
+     "date": "2026-12-05",
+     "price": 24.3
     }
    ],
    "last_seen": "2026-08-08",
@@ -15236,7 +15242,7 @@
     "rev_growth": 28.606968404682398,
     "mom12": 80.23255813953487
    },
-   "ret_since_entry": -0.1242,
+   "ret_since_entry": -0.129,
    "verified": true,
    "verified_pe": 11.9262
   },
@@ -15247,10 +15253,6 @@
    "industry": "Packaged Software",
    "name": "PATH",
    "track": [
-    {
-     "date": "2026-08-29",
-     "price": 18.15
-    },
     {
      "date": "2026-09-01",
      "price": 18.14
@@ -15606,6 +15608,10 @@
     {
      "date": "2026-12-04",
      "price": 10.365
+    },
+    {
+     "date": "2026-12-05",
+     "price": 10.44
     }
    ],
    "last_seen": "2026-10-28",
@@ -15629,7 +15635,7 @@
     "rev_growth": 14.980579974890606,
     "mom12": -16.483516483516485
    },
-   "ret_since_entry": -0.3113,
+   "ret_since_entry": -0.3063,
    "verified": true,
    "verified_pe": 23.8164
   },
@@ -15971,6 +15977,10 @@
     {
      "date": "2026-12-04",
      "price": 276.375
+    },
+    {
+     "date": "2026-12-05",
+     "price": 276.65
     }
    ],
    "last_seen": "2026-10-28",
@@ -15994,7 +16004,7 @@
     "rev_growth": 13.897297010249057,
     "mom12": -52.18859629969286
    },
-   "ret_since_entry": -0.1334,
+   "ret_since_entry": -0.1326,
    "verified": true,
    "verified_pe": 19.9312
   },
@@ -16308,6 +16318,10 @@
     {
      "date": "2026-12-04",
      "price": 174.81
+    },
+    {
+     "date": "2026-12-05",
+     "price": 174.54
     }
    ],
    "last_seen": "2026-10-28",
@@ -16331,7 +16345,7 @@
     "rev_growth": 6.657126774889287,
     "mom12": 1.932367149758454
    },
-   "ret_since_entry": 0.1097,
+   "ret_since_entry": 0.108,
    "verified": true,
    "verified_pe": 21.6059
   },
@@ -16445,9 +16459,13 @@
     {
      "date": "2026-12-04",
      "price": 48.96
+    },
+    {
+     "date": "2026-12-05",
+     "price": 48.36
     }
    ],
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "exchange": "NASDAQ",
    "otc": false,
    "scores": {
@@ -16459,16 +16477,16 @@
     "E2": false
    },
    "metrics": {
-    "pe": 5.982404692082112,
+    "pe": 5.909090909090909,
     "roe": 92.1451274691224,
     "roic": 91.9131336470558,
     "gross_margin": null,
     "pfcf": null,
     "de": 0.00207206854057285,
     "rev_growth": null,
-    "mom12": 108.87372013651877
+    "mom12": 106.31399317406142
    },
-   "ret_since_entry": 0.0045,
+   "ret_since_entry": -0.0078,
    "verified": true,
    "verified_pe": null
   },
@@ -16782,6 +16800,10 @@
     {
      "date": "2026-12-04",
      "price": 4.365
+    },
+    {
+     "date": "2026-12-05",
+     "price": 4.36
     }
    ],
    "last_seen": "2026-09-17",
@@ -16805,7 +16827,7 @@
     "rev_growth": 1078.7752983941552,
     "mom12": 15.814696485623017
    },
-   "ret_since_entry": -0.1356,
+   "ret_since_entry": -0.1366,
    "verified": true,
    "verified_pe": 6.5494
   },
@@ -17123,6 +17145,10 @@
     {
      "date": "2026-12-04",
      "price": 241.4443
+    },
+    {
+     "date": "2026-12-05",
+     "price": 241.85
     }
    ],
    "last_seen": "2026-10-28",
@@ -17146,7 +17172,7 @@
     "rev_growth": 18.699680996506153,
     "mom12": -22.738152225945434
    },
-   "ret_since_entry": 0.066,
+   "ret_since_entry": 0.0678,
    "verified": true,
    "verified_pe": 28.3511
   },
@@ -17157,10 +17183,6 @@
    "industry": "Apparel/Footwear Retail",
    "name": "GAP",
    "track": [
-    {
-     "date": "2026-08-29",
-     "price": 23.48
-    },
     {
      "date": "2026-09-01",
      "price": 22
@@ -17516,6 +17538,10 @@
     {
      "date": "2026-12-04",
      "price": 21.515
+    },
+    {
+     "date": "2026-12-05",
+     "price": 21.49
     }
    ],
    "last_seen": "2026-12-03",
@@ -17539,7 +17565,7 @@
     "rev_growth": 0.7592119903135022,
     "mom12": -19.019316493313525
    },
-   "ret_since_entry": -0.0837,
+   "ret_since_entry": -0.0848,
    "verified": true,
    "verified_pe": 7.5457
   },
@@ -17553,9 +17579,13 @@
     {
      "date": "2026-12-04",
      "price": 84.69
+    },
+    {
+     "date": "2026-12-05",
+     "price": 84.7
     }
    ],
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "exchange": "NASDAQ",
    "otc": false,
    "scores": {
@@ -17567,16 +17597,16 @@
     "E2": false
    },
    "metrics": {
-    "pe": 7.335770216894185,
+    "pe": 7.3366364077333515,
     "roe": 14.624169986719801,
     "roic": 11.6425611097014,
     "gross_margin": 49.0182382615444,
-    "pfcf": 7.990756673452768,
+    "pfcf": 7.991700203583062,
     "de": 0.23948717948717899,
     "rev_growth": 19.64899247841025,
-    "mom12": -31.14074314984958
+    "mom12": -31.1326124075128
    },
-   "ret_since_entry": -0.0163,
+   "ret_since_entry": -0.0161,
    "verified": true,
    "verified_pe": 7.2223
   },
@@ -17742,6 +17772,10 @@
     {
      "date": "2026-12-04",
      "price": 387.56
+    },
+    {
+     "date": "2026-12-05",
+     "price": 387.49
     }
    ],
    "last_seen": "2026-10-28",
@@ -17765,7 +17799,7 @@
     "rev_growth": 28.517033702316745,
     "mom12": -58.562081198265666
    },
-   "ret_since_entry": 0.4867,
+   "ret_since_entry": 0.4864,
    "verified": true,
    "verified_pe": 19.7864
   },
@@ -17899,6 +17933,10 @@
     {
      "date": "2026-12-04",
      "price": 124.34
+    },
+    {
+     "date": "2026-12-05",
+     "price": 124.19
     }
    ],
    "last_seen": "2026-11-27",
@@ -17922,7 +17960,7 @@
     "rev_growth": 16.68394457767545,
     "mom12": 17.889447236180903
    },
-   "ret_since_entry": -0.0863,
+   "ret_since_entry": -0.0874,
    "verified": true,
    "verified_pe": 9.8924
   },
@@ -18088,6 +18126,10 @@
     {
      "date": "2026-12-04",
      "price": 257.03
+    },
+    {
+     "date": "2026-12-05",
+     "price": 256.63
     }
    ],
    "last_seen": "2026-10-28",
@@ -18111,7 +18153,7 @@
     "rev_growth": 6.473769593625947,
     "mom12": -5.72482360487492
    },
-   "ret_since_entry": 0.0839,
+   "ret_since_entry": 0.0822,
    "verified": true,
    "verified_pe": 17.0536
   },
@@ -18357,6 +18399,10 @@
     {
      "date": "2026-12-04",
      "price": 14.915
+    },
+    {
+     "date": "2026-12-05",
+     "price": 14.97
     }
    ],
    "last_seen": "2026-10-28",
@@ -18380,7 +18426,7 @@
     "rev_growth": 11.610294249386358,
     "mom12": -75.89675460239134
    },
-   "ret_since_entry": 0.245,
+   "ret_since_entry": 0.2496,
    "verified": true,
    "verified_pe": 13.8
   },
@@ -18394,30 +18440,34 @@
     {
      "date": "2026-12-04",
      "price": 7.49
+    },
+    {
+     "date": "2026-12-05",
+     "price": 7.47
     }
    ],
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "exchange": "OTC",
    "otc": true,
    "scores": {
-    "hybrid": 6.36,
-    "pe_heavy": 5.98
+    "hybrid": 6.37,
+    "pe_heavy": 6.02
    },
    "gates": {
     "E": true,
     "E2": false
    },
    "metrics": {
-    "pe": 24.52278223766099,
+    "pe": 24.4573008431679,
     "roe": 37.5380693602597,
     "roic": 35.3812466672525,
     "gross_margin": 47.5097137391019,
-    "pfcf": 52.70331154032797,
+    "pfcf": 52.56258173648197,
     "de": 0.103391639768534,
     "rev_growth": 224.5064859409303,
-    "mom12": 33.750000000000014
+    "mom12": 33.392857142857146
    },
-   "ret_since_entry": 0.0,
+   "ret_since_entry": -0.0027,
    "verified": true,
    "verified_pe": 22.426
   },
@@ -18431,9 +18481,13 @@
     {
      "date": "2026-12-04",
      "price": 28.605
+    },
+    {
+     "date": "2026-12-05",
+     "price": 28.56
     }
    ],
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "exchange": "NYSE",
    "otc": false,
    "scores": {
@@ -18445,16 +18499,16 @@
     "E2": true
    },
    "metrics": {
-    "pe": 14.759300345699398,
+    "pe": 14.73608172952892,
     "roe": 22.3935531593506,
     "roic": 8.51356141635305,
     "gross_margin": 48.6484929556049,
-    "pfcf": 16.51147441740647,
+    "pfcf": 16.485499365884593,
     "de": 1.47205368156424,
     "rev_growth": 3.7332862688747124,
-    "mom12": 16.375101708706275
+    "mom12": 16.192026037428807
    },
-   "ret_since_entry": -0.0023,
+   "ret_since_entry": -0.0038,
    "verified": true,
    "verified_pe": 14.6337
   }
@@ -18474,7 +18528,7 @@
   "NTCT": 0,
   "PEGA": 0,
   "PTC": 0,
-  "ILMN": 1,
+  "ILMN": 2,
   "MGTX": 0,
   "PLAB": 0,
   "FFIV": 0,
@@ -18515,7 +18569,7 @@
   "FFBC": 0,
   "NLST": 0,
   "LIVN": 0,
-  "IMO": 4,
+  "IMO": 5,
   "EXE": 0,
   "AROC": 0,
   "NUE": 0,
@@ -19170,7 +19224,7 @@
   "FIW": "2026-09-03",
   "NLR": "2026-09-03",
   "LUNR": "2026-09-03",
-  "HGRAF": "2026-12-04",
+  "HGRAF": "2026-12-05",
   "TCEHY": "2026-09-10",
   "WELL": "2026-09-10",
   "PLD": "2026-09-10",
@@ -19195,67 +19249,16 @@
   "LITP": "2026-09-27",
   "NGLOY": "2026-10-08",
   "CAT": "2026-10-29",
-  "INCY": "2026-12-04",
+  "INCY": "2026-12-05",
   "INTC": "2026-11-01",
   "DOCN": "2026-11-04",
   "EWZS": "2026-11-05",
-  "SLVP": "2026-12-04",
+  "SLVP": "2026-12-05",
   "VCLT": "2026-11-13",
   "NLY": "2026-11-16",
   "SPY": "2026-12-01",
   "ARM": "2026-11-25",
-  "AAPL": "2026-12-04",
-  "BRK-B": "2026-12-04",
-  "JNJ": "2026-12-04",
-  "ABBV": "2026-12-04",
-  "KO": "2026-12-04",
-  "PANW": "2026-12-04",
-  "MRK": "2026-12-04",
-  "BAC/PQ": "2026-12-03",
-  "FCX": "2026-12-04",
-  "EXC": "2026-12-04",
-  "LNG": "2026-12-04",
-  "CDNA": "2026-12-04",
-  "AMGN": "2026-12-04",
-  "TGTX": "2026-12-04",
-  "CIBR": "2026-12-04",
-  "KNSA": "2026-12-04",
-  "GH": "2026-12-04",
-  "VRTX": "2026-12-04",
-  "EXEL": "2026-12-04",
-  "QLYS": "2026-12-04",
-  "RNW": "2026-12-04",
-  "CGAU": "2026-12-04",
-  "GEO": "2026-12-04",
-  "SLDE": "2026-12-04",
-  "DLLL": "2026-12-04",
-  "YOU": "2026-12-04",
-  "CRUS": "2026-12-04",
-  "ADBE": "2026-12-04",
-  "SM": "2026-12-04",
-  "REGN": "2026-12-04",
-  "RPRX": "2026-12-04",
-  "TGT": "2026-12-04",
-  "ASO": "2026-12-04",
-  "VDC": "2026-12-04",
-  "XLV": "2026-12-04",
-  "PDBC": "2026-12-04",
-  "MRVL": "2026-12-04",
-  "BBH": "2026-12-04",
-  "FCEL": "2026-12-04",
-  "BLDP": "2026-12-04",
-  "HYDR": "2026-12-04",
-  "RKLB": "2026-12-04",
-  "RDW": "2026-12-04",
-  "CHRD": "2026-12-04",
-  "LLY": "2026-12-04",
-  "JPM": "2026-12-04",
-  "CICHF": "2026-12-04",
-  "EWT": "2026-12-04",
-  "IYW": "2026-12-04",
-  "AES": "2026-12-04",
-  "AIQ": "2026-12-04",
-  "AIS": "2026-12-04"
+  "BAC/PQ": "2026-12-03"
  },
  "_weak_streak_day": {
   "BABA": "2026-08-08",
@@ -19426,8 +19429,8 @@
   "URA": "2026-09-03",
   "NLR": "2026-09-03",
   "LUNR": "2026-09-03",
-  "UFOD": "2026-12-04",
-  "HGRAF": "2026-12-04",
+  "UFOD": "2026-12-05",
+  "HGRAF": "2026-12-05",
   "TCEHY": "2026-09-10",
   "WELL": "2026-09-10",
   "PLD": "2026-09-10",
@@ -19465,65 +19468,14 @@
   "VCLT": "2026-11-13",
   "NLY": "2026-11-16",
   "SPY": "2026-12-01",
-  "CPER": "2026-12-04",
-  "COPP": "2026-12-04",
+  "CPER": "2026-12-05",
+  "COPP": "2026-12-05",
   "ARM": "2026-11-25",
   "NUBD": "2026-11-30",
   "BAC": "2026-12-03",
-  "VGT": "2026-12-04",
-  "CRDO": "2026-12-04",
-  "JPM/PD": "2026-12-04",
-  "JPM/PK": "2026-12-04",
-  "JPM/PC": "2026-12-04",
-  "JPM/PL": "2026-12-04",
-  "BAC/PQ": "2026-12-03",
-  "ORCL/PD": "2026-12-04",
-  "NFLX": "2026-12-04",
-  "SAP": "2026-12-04",
-  "RIO": "2026-12-04",
-  "FCX": "2026-12-04",
-  "EQIX": "2026-12-04",
-  "SGOV": "2026-12-04",
-  "EWT": "2026-12-04",
-  "PYLD": "2026-12-04",
-  "IUSB": "2026-12-04",
-  "USFR": "2026-12-04",
-  "SPTI": "2026-12-04",
-  "KLMN": "2026-12-04",
-  "USCA": "2026-12-04",
-  "NUDM": "2026-12-04",
-  "DBA": "2026-12-04",
-  "TDTT": "2026-12-04",
-  "TDTF": "2026-12-04",
-  "PDBA": "2026-12-04",
-  "EXC": "2026-12-04",
-  "RSPT": "2026-12-04",
-  "CIBR": "2026-12-04",
-  "IYW": "2026-12-04",
-  "PCG": "2026-12-04",
-  "CRUS": "2026-12-04",
-  "ETOR": "2026-12-04",
-  "ADBE": "2026-12-04",
-  "VOX": "2026-12-04",
-  "DGRW": "2026-12-04",
-  "VNQI": "2026-12-04",
-  "PDBC": "2026-12-04",
-  "AIQ": "2026-12-04",
-  "UPRO": "2026-12-04",
-  "AIS": "2026-12-04",
-  "CHAT": "2026-12-04",
-  "MRVL": "2026-12-04",
-  "GLW": "2026-12-04",
-  "ARKK": "2026-12-04",
-  "IBKR": "2026-12-04",
-  "FCEL": "2026-12-04",
-  "BLDP": "2026-12-04",
-  "HYDR": "2026-12-04",
-  "RKLB": "2026-12-04",
-  "RDW": "2026-12-04",
-  "JPM": "2026-12-04",
-  "AES": "2026-12-04",
-  "IGPT": "2026-12-04"
+  "VGT": "2026-12-05",
+  "CRDO": "2026-12-05",
+  "BAC/PQ": "2026-12-03"
  },
  "user_requested": {
   "IONQ": {
