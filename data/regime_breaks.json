@@ -1,23 +1,23 @@
 {
   "date": "2026-12-08",
-  "refreshed": "2026-12-08 14:11",
+  "refreshed": "2026-12-08 23:45",
   "recent_days": 5,
   "min_delta": 0.6,
   "macro_pairs": [
     {
       "pair": "Oil vs S&P",
       "baseline": -0.101,
-      "recent": 0.983,
-      "delta": 1.084,
+      "recent": 0.982,
+      "delta": 1.083,
       "flip": false,
       "n_base": 27,
       "n_recent": 5
     },
     {
-      "pair": "S&P vs 10Y yield",
-      "baseline": -0.255,
-      "recent": 0.383,
-      "delta": 0.638,
+      "pair": "Gold vs Dollar",
+      "baseline": -0.058,
+      "recent": 0.552,
+      "delta": 0.61,
       "flip": false,
       "n_base": 27,
       "n_recent": 5
@@ -41,14 +41,6 @@
       "n_recent": 5
     },
     {
-      "pair": "NBIX / EPOL",
-      "baseline": 0.797,
-      "recent": -0.984,
-      "delta": -1.781,
-      "n_base": 14,
-      "n_recent": 5
-    },
-    {
       "pair": "CDNA / EXEL",
       "baseline": 0.836,
       "recent": -0.922,
@@ -65,14 +57,6 @@
       "n_recent": 5
     },
     {
-      "pair": "FBT / EPOL",
-      "baseline": 0.725,
-      "recent": -0.962,
-      "delta": -1.687,
-      "n_base": 14,
-      "n_recent": 5
-    },
-    {
       "pair": "CDNA / AMGN",
       "baseline": 0.793,
       "recent": -0.875,
@@ -81,7 +65,7 @@
       "n_recent": 5
     },
     {
-      "pair": "XBI / CDNA",
+      "pair": "CDNA / XBI",
       "baseline": 0.735,
       "recent": -0.915,
       "delta": -1.65,
@@ -97,11 +81,11 @@
       "n_recent": 5
     },
     {
-      "pair": "ETON / EPOL",
-      "baseline": 0.628,
-      "recent": -0.947,
-      "delta": -1.575,
-      "n_base": 14,
+      "pair": "CMBT / VCTR",
+      "baseline": 0.622,
+      "recent": -0.951,
+      "delta": -1.573,
+      "n_base": 20,
       "n_recent": 5
     },
     {
@@ -117,6 +101,22 @@
       "baseline": 0.644,
       "recent": -0.892,
       "delta": -1.536,
+      "n_base": 24,
+      "n_recent": 5
+    },
+    {
+      "pair": "FBT / CMBT",
+      "baseline": 0.844,
+      "recent": -0.634,
+      "delta": -1.478,
+      "n_base": 20,
+      "n_recent": 5
+    },
+    {
+      "pair": "CDNA / ETON",
+      "baseline": 0.473,
+      "recent": -0.994,
+      "delta": -1.467,
       "n_base": 24,
       "n_recent": 5
     }
