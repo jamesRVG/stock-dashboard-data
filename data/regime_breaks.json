@@ -1,32 +1,14 @@
 {
   "date": "2026-12-10",
-  "refreshed": "2026-12-10 09:33",
+  "refreshed": "2026-12-10 23:09",
   "recent_days": 5,
   "min_delta": 0.6,
   "macro_pairs": [
     {
       "pair": "S&P vs 10Y yield",
       "baseline": -0.282,
-      "recent": 1.0,
-      "delta": 1.282,
-      "flip": false,
-      "n_base": 26,
-      "n_recent": 5
-    },
-    {
-      "pair": "Copper vs S&P",
-      "baseline": 0.356,
-      "recent": -0.743,
-      "delta": -1.099,
-      "flip": false,
-      "n_base": 26,
-      "n_recent": 5
-    },
-    {
-      "pair": "Oil vs S&P",
-      "baseline": 0.132,
-      "recent": 0.872,
-      "delta": 0.74,
+      "recent": 0.851,
+      "delta": 1.133,
       "flip": false,
       "n_base": 26,
       "n_recent": 5
@@ -34,17 +16,44 @@
     {
       "pair": "S&P vs Gold",
       "baseline": 0.277,
-      "recent": -0.393,
-      "delta": -0.67,
+      "recent": -0.774,
+      "delta": -1.051,
       "flip": false,
+      "n_base": 26,
+      "n_recent": 5
+    },
+    {
+      "pair": "Gold vs 10Y yield",
+      "baseline": 0.112,
+      "recent": -0.902,
+      "delta": -1.014,
+      "flip": false,
+      "n_base": 26,
+      "n_recent": 5
+    },
+    {
+      "pair": "S&P vs VIX",
+      "baseline": -0.401,
+      "recent": 0.41,
+      "delta": 0.811,
+      "flip": true,
       "n_base": 26,
       "n_recent": 5
     },
     {
       "pair": "Gold vs Dollar",
       "baseline": 0.011,
-      "recent": 0.674,
-      "delta": 0.663,
+      "recent": 0.802,
+      "delta": 0.791,
+      "flip": false,
+      "n_base": 26,
+      "n_recent": 5
+    },
+    {
+      "pair": "Copper vs S&P",
+      "baseline": 0.356,
+      "recent": -0.426,
+      "delta": -0.782,
       "flip": false,
       "n_base": 26,
       "n_recent": 5
@@ -60,91 +69,91 @@
       "n_recent": 5
     },
     {
-      "pair": "VHT / LLY",
-      "baseline": 0.926,
-      "recent": -1.0,
-      "delta": -1.926,
-      "n_base": 18,
-      "n_recent": 5
-    },
-    {
-      "pair": "FBT / CDNA",
+      "pair": "CDNA / FBT",
       "baseline": 0.899,
-      "recent": -1.0,
-      "delta": -1.899,
-      "n_base": 24,
-      "n_recent": 5
-    },
-    {
-      "pair": "AMGN / LLY",
-      "baseline": 0.897,
-      "recent": -1.0,
-      "delta": -1.897,
+      "recent": -0.982,
+      "delta": -1.881,
       "n_base": 24,
       "n_recent": 5
     },
     {
       "pair": "CMBT / NBIX",
       "baseline": 0.875,
-      "recent": -1.0,
-      "delta": -1.875,
+      "recent": -0.997,
+      "delta": -1.872,
       "n_base": 22,
-      "n_recent": 5
-    },
-    {
-      "pair": "FBT / REGN",
-      "baseline": 0.864,
-      "recent": -1.0,
-      "delta": -1.864,
-      "n_base": 24,
-      "n_recent": 5
-    },
-    {
-      "pair": "CDNA / NBIX",
-      "baseline": 0.845,
-      "recent": -1.0,
-      "delta": -1.845,
-      "n_base": 24,
-      "n_recent": 5
-    },
-    {
-      "pair": "KNSA / REGN",
-      "baseline": 0.843,
-      "recent": -1.0,
-      "delta": -1.843,
-      "n_base": 24,
       "n_recent": 5
     },
     {
       "pair": "CDNA / ARKG",
       "baseline": 0.841,
-      "recent": -1.0,
-      "delta": -1.841,
+      "recent": -0.998,
+      "delta": -1.839,
       "n_base": 19,
       "n_recent": 5
     },
     {
       "pair": "FBT / CMBT",
       "baseline": 0.839,
-      "recent": -1.0,
-      "delta": -1.839,
+      "recent": -0.999,
+      "delta": -1.838,
       "n_base": 22,
+      "n_recent": 5
+    },
+    {
+      "pair": "CDNA / NBIX",
+      "baseline": 0.845,
+      "recent": -0.988,
+      "delta": -1.833,
+      "n_base": 24,
+      "n_recent": 5
+    },
+    {
+      "pair": "FBT / REGN",
+      "baseline": 0.864,
+      "recent": -0.964,
+      "delta": -1.828,
+      "n_base": 24,
       "n_recent": 5
     },
     {
       "pair": "REGN / NBIX",
       "baseline": 0.837,
-      "recent": -1.0,
-      "delta": -1.837,
+      "recent": -0.972,
+      "delta": -1.809,
       "n_base": 24,
       "n_recent": 5
     },
     {
-      "pair": "TNK / VHT",
-      "baseline": 0.825,
-      "recent": -1.0,
-      "delta": -1.825,
-      "n_base": 18,
+      "pair": "CDNA / AMGN",
+      "baseline": 0.783,
+      "recent": -0.996,
+      "delta": -1.779,
+      "n_base": 24,
+      "n_recent": 5
+    },
+    {
+      "pair": "EXEL / REGN",
+      "baseline": 0.779,
+      "recent": -0.998,
+      "delta": -1.777,
+      "n_base": 24,
+      "n_recent": 5
+    },
+    {
+      "pair": "CMBT / AMGN",
+      "baseline": 0.812,
+      "recent": -0.952,
+      "delta": -1.764,
+      "n_base": 22,
+      "n_recent": 5
+    },
+    {
+      "pair": "EXEL / CMBT",
+      "baseline": 0.794,
+      "recent": -0.969,
+      "delta": -1.763,
+      "n_base": 22,
       "n_recent": 5
     }
   ],
