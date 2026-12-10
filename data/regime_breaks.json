@@ -1,43 +1,52 @@
 {
   "date": "2026-12-10",
-  "refreshed": "2026-12-10 07:04",
+  "refreshed": "2026-12-10 09:33",
   "recent_days": 5,
   "min_delta": 0.6,
   "macro_pairs": [
     {
       "pair": "S&P vs 10Y yield",
-      "baseline": -0.252,
+      "baseline": -0.282,
       "recent": 1.0,
-      "delta": 1.252,
+      "delta": 1.282,
       "flip": false,
-      "n_base": 27,
+      "n_base": 26,
       "n_recent": 5
     },
     {
       "pair": "Copper vs S&P",
-      "baseline": 0.394,
+      "baseline": 0.356,
       "recent": -0.743,
-      "delta": -1.137,
+      "delta": -1.099,
       "flip": false,
-      "n_base": 27,
+      "n_base": 26,
       "n_recent": 5
     },
     {
       "pair": "Oil vs S&P",
-      "baseline": -0.013,
+      "baseline": 0.132,
       "recent": 0.872,
-      "delta": 0.885,
+      "delta": 0.74,
       "flip": false,
-      "n_base": 27,
+      "n_base": 26,
       "n_recent": 5
     },
     {
       "pair": "S&P vs Gold",
-      "baseline": 0.312,
+      "baseline": 0.277,
       "recent": -0.393,
-      "delta": -0.705,
+      "delta": -0.67,
       "flip": false,
-      "n_base": 27,
+      "n_base": 26,
+      "n_recent": 5
+    },
+    {
+      "pair": "Gold vs Dollar",
+      "baseline": 0.011,
+      "recent": 0.674,
+      "delta": 0.663,
+      "flip": false,
+      "n_base": 26,
       "n_recent": 5
     }
   ],
@@ -59,7 +68,7 @@
       "n_recent": 5
     },
     {
-      "pair": "CDNA / FBT",
+      "pair": "FBT / CDNA",
       "baseline": 0.899,
       "recent": -1.0,
       "delta": -1.899,
@@ -67,7 +76,7 @@
       "n_recent": 5
     },
     {
-      "pair": "LLY / AMGN",
+      "pair": "AMGN / LLY",
       "baseline": 0.897,
       "recent": -1.0,
       "delta": -1.897,
@@ -139,6 +148,6 @@
       "n_recent": 5
     }
   ],
-  "note": "5-day window against a 27-day baseline. A short baseline makes correlation noisy; this is a prompt to look, not a signal to trade.",
-  "baseline_days": 27
+  "note": "5-day window against a 26-day baseline. A short baseline makes correlation noisy; this is a prompt to look, not a signal to trade.",
+  "baseline_days": 26
 }
