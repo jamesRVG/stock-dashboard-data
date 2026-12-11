@@ -1,6 +1,6 @@
 {
   "date": "2026-12-11",
-  "refreshed": "2026-12-11 06:03",
+  "refreshed": "2026-12-11 08:38",
   "recent_days": 5,
   "min_delta": 0.6,
   "macro_pairs": [
@@ -52,8 +52,8 @@
     {
       "pair": "Gold vs Dollar",
       "baseline": -0.008,
-      "recent": 0.648,
-      "delta": 0.656,
+      "recent": 0.854,
+      "delta": 0.862,
       "flip": false,
       "n_base": 26,
       "n_recent": 5
@@ -62,97 +62,97 @@
   "ticker_pairs": [
     {
       "pair": "CMBT / NBIX",
-      "baseline": 0.875,
+      "baseline": 0.902,
       "recent": -0.927,
-      "delta": -1.802,
+      "delta": -1.829,
       "n_base": 22,
       "n_recent": 5
     },
     {
       "pair": "REGN / NBIX",
-      "baseline": 0.837,
+      "baseline": 0.845,
       "recent": -0.955,
-      "delta": -1.792,
+      "delta": -1.8,
       "n_base": 24,
       "n_recent": 5
     },
     {
+      "pair": "REGN / ETON",
+      "baseline": 0.81,
+      "recent": -0.903,
+      "delta": -1.713,
+      "n_base": 24,
+      "n_recent": 5
+    },
+    {
+      "pair": "LPG / XBI",
+      "baseline": 0.733,
+      "recent": -0.975,
+      "delta": -1.708,
+      "n_base": 16,
+      "n_recent": 5
+    },
+    {
       "pair": "LPG / NBIX",
-      "baseline": 0.649,
+      "baseline": 0.685,
       "recent": -0.996,
-      "delta": -1.645,
+      "delta": -1.681,
       "n_base": 24,
       "n_recent": 5
     },
     {
       "pair": "TEN / NBIX",
-      "baseline": 0.708,
+      "baseline": 0.742,
       "recent": -0.937,
-      "delta": -1.645,
+      "delta": -1.679,
       "n_base": 24,
       "n_recent": 5
     },
     {
       "pair": "EXEL / REGN",
-      "baseline": 0.779,
+      "baseline": 0.782,
       "recent": -0.846,
-      "delta": -1.625,
+      "delta": -1.628,
       "n_base": 24,
       "n_recent": 5
     },
     {
-      "pair": "PTGX / LPG",
-      "baseline": 0.729,
-      "recent": -0.866,
-      "delta": -1.595,
-      "n_base": 24,
+      "pair": "XBI / CMBT",
+      "baseline": 0.861,
+      "recent": -0.765,
+      "delta": -1.626,
+      "n_base": 16,
       "n_recent": 5
     },
     {
       "pair": "EXEL / CMBT",
-      "baseline": 0.794,
+      "baseline": 0.807,
       "recent": -0.798,
-      "delta": -1.592,
+      "delta": -1.605,
       "n_base": 22,
       "n_recent": 5
     },
     {
-      "pair": "REGN / ETON",
-      "baseline": 0.664,
-      "recent": -0.903,
-      "delta": -1.567,
+      "pair": "PTGX / LPG",
+      "baseline": 0.737,
+      "recent": -0.866,
+      "delta": -1.603,
+      "n_base": 24,
+      "n_recent": 5
+    },
+    {
+      "pair": "INSW / NBIX",
+      "baseline": 0.718,
+      "recent": -0.837,
+      "delta": -1.555,
       "n_base": 24,
       "n_recent": 5
     },
     {
       "pair": "LPG / PURR",
-      "baseline": 0.56,
+      "baseline": 0.576,
       "recent": -0.977,
-      "delta": -1.537,
-      "n_base": 24,
-      "n_recent": 5
-    },
-    {
-      "pair": "CDNA / NBIX",
-      "baseline": 0.845,
-      "recent": -0.618,
-      "delta": -1.463,
-      "n_base": 24,
-      "n_recent": 5
-    },
-    {
-      "pair": "TNK / ETON",
-      "baseline": 0.551,
-      "recent": -0.895,
-      "delta": -1.446,
-      "n_base": 24,
-      "n_recent": 5
-    },
-    {
-      "pair": "PTGX / TRMD",
-      "baseline": 0.495,
-      "recent": -0.948,
-      "delta": -1.443,
+      "delta": -1.553,
       "n_base": 24,
       "n_recent": 5
     }
