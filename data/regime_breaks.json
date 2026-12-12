@@ -1,16 +1,16 @@
 {
   "date": "2026-12-12",
-  "refreshed": "2026-12-12 00:57",
+  "refreshed": "2026-12-12 06:05",
   "recent_days": 5,
   "min_delta": 0.6,
   "macro_pairs": [
     {
       "pair": "S&P vs 10Y yield",
-      "baseline": -0.281,
+      "baseline": -0.282,
       "recent": 0.862,
-      "delta": 1.143,
+      "delta": 1.144,
       "flip": false,
-      "n_base": 27,
+      "n_base": 26,
       "n_recent": 5
     },
     {
@@ -19,126 +19,126 @@
       "recent": 0.583,
       "delta": 1.068,
       "flip": true,
-      "n_base": 27,
+      "n_base": 26,
       "n_recent": 5
     },
     {
       "pair": "Copper vs S&P",
-      "baseline": 0.357,
+      "baseline": 0.389,
       "recent": -0.448,
-      "delta": -0.805,
+      "delta": -0.837,
       "flip": false,
-      "n_base": 27,
+      "n_base": 26,
       "n_recent": 5
     },
     {
-      "pair": "Gold vs Dollar",
-      "baseline": 0.015,
-      "recent": 0.708,
-      "delta": 0.693,
+      "pair": "S&P vs Gold",
+      "baseline": 0.339,
+      "recent": -0.296,
+      "delta": -0.635,
       "flip": false,
-      "n_base": 27,
+      "n_base": 26,
       "n_recent": 5
     }
   ],
   "ticker_pairs": [
     {
       "pair": "NBIX / CMBT",
-      "baseline": 0.902,
-      "recent": -0.927,
-      "delta": -1.829,
+      "baseline": 0.911,
+      "recent": -0.94,
+      "delta": -1.851,
       "n_base": 22,
       "n_recent": 5
     },
     {
       "pair": "NBIX / REGN",
-      "baseline": 0.845,
-      "recent": -0.955,
-      "delta": -1.8,
-      "n_base": 24,
-      "n_recent": 5
-    },
-    {
-      "pair": "ETON / REGN",
-      "baseline": 0.81,
-      "recent": -0.903,
-      "delta": -1.713,
+      "baseline": 0.86,
+      "recent": -0.909,
+      "delta": -1.769,
       "n_base": 24,
       "n_recent": 5
     },
     {
       "pair": "LPG / XBI",
-      "baseline": 0.733,
-      "recent": -0.975,
-      "delta": -1.708,
+      "baseline": 0.788,
+      "recent": -0.907,
+      "delta": -1.695,
       "n_base": 16,
       "n_recent": 5
     },
     {
-      "pair": "LPG / NBIX",
-      "baseline": 0.685,
-      "recent": -0.996,
-      "delta": -1.681,
+      "pair": "ETON / REGN",
+      "baseline": 0.815,
+      "recent": -0.876,
+      "delta": -1.691,
       "n_base": 24,
       "n_recent": 5
     },
     {
-      "pair": "NBIX / TEN",
-      "baseline": 0.742,
-      "recent": -0.937,
-      "delta": -1.679,
+      "pair": "CMBT / XBI",
+      "baseline": 0.867,
+      "recent": -0.804,
+      "delta": -1.671,
+      "n_base": 16,
+      "n_recent": 5
+    },
+    {
+      "pair": "PTGX / LPG",
+      "baseline": 0.795,
+      "recent": -0.863,
+      "delta": -1.658,
+      "n_base": 24,
+      "n_recent": 5
+    },
+    {
+      "pair": "LPG / NBIX",
+      "baseline": 0.717,
+      "recent": -0.933,
+      "delta": -1.65,
       "n_base": 24,
       "n_recent": 5
     },
     {
       "pair": "EXEL / REGN",
-      "baseline": 0.782,
-      "recent": -0.846,
-      "delta": -1.628,
+      "baseline": 0.793,
+      "recent": -0.85,
+      "delta": -1.643,
       "n_base": 24,
       "n_recent": 5
     },
     {
-      "pair": "XBI / CMBT",
-      "baseline": 0.861,
-      "recent": -0.765,
-      "delta": -1.626,
-      "n_base": 16,
+      "pair": "NBIX / TEN",
+      "baseline": 0.779,
+      "recent": -0.841,
+      "delta": -1.62,
+      "n_base": 24,
       "n_recent": 5
     },
     {
-      "pair": "EXEL / CMBT",
-      "baseline": 0.807,
-      "recent": -0.798,
-      "delta": -1.605,
+      "pair": "ETON / CMBT",
+      "baseline": 0.678,
+      "recent": -0.883,
+      "delta": -1.561,
       "n_base": 22,
       "n_recent": 5
     },
     {
-      "pair": "PTGX / LPG",
-      "baseline": 0.737,
-      "recent": -0.866,
-      "delta": -1.603,
-      "n_base": 24,
+      "pair": "LPG / KRYS",
+      "baseline": 0.739,
+      "recent": -0.817,
+      "delta": -1.556,
+      "n_base": 19,
       "n_recent": 5
     },
     {
-      "pair": "INSW / NBIX",
-      "baseline": 0.718,
-      "recent": -0.837,
-      "delta": -1.555,
-      "n_base": 24,
-      "n_recent": 5
-    },
-    {
-      "pair": "LPG / PURR",
-      "baseline": 0.576,
-      "recent": -0.977,
-      "delta": -1.553,
+      "pair": "PTGX / TRMD",
+      "baseline": 0.559,
+      "recent": -0.986,
+      "delta": -1.545,
       "n_base": 24,
       "n_recent": 5
     }
   ],
-  "note": "5-day window against a 27-day baseline. A short baseline makes correlation noisy; this is a prompt to look, not a signal to trade.",
-  "baseline_days": 27
+  "note": "5-day window against a 26-day baseline. A short baseline makes correlation noisy; this is a prompt to look, not a signal to trade.",
+  "baseline_days": 26
 }
