@@ -1,43 +1,43 @@
 {
-  "date": "2026-12-12",
-  "refreshed": "2026-12-12 11:07",
+  "date": "2026-12-13",
+  "refreshed": "2026-12-13 23:10",
   "recent_days": 5,
   "min_delta": 0.6,
   "macro_pairs": [
     {
       "pair": "S&P vs 10Y yield",
-      "baseline": -0.282,
-      "recent": 0.862,
-      "delta": 1.144,
+      "baseline": -0.256,
+      "recent": 1.0,
+      "delta": 1.256,
       "flip": false,
-      "n_base": 26,
+      "n_base": 27,
       "n_recent": 5
     },
     {
       "pair": "S&P vs VIX",
-      "baseline": -0.485,
-      "recent": 0.583,
-      "delta": 1.068,
+      "baseline": -0.434,
+      "recent": 0.641,
+      "delta": 1.075,
       "flip": true,
-      "n_base": 26,
+      "n_base": 27,
       "n_recent": 5
     },
     {
       "pair": "Copper vs S&P",
-      "baseline": 0.389,
-      "recent": -0.448,
-      "delta": -0.837,
+      "baseline": 0.365,
+      "recent": -0.577,
+      "delta": -0.942,
       "flip": false,
-      "n_base": 26,
+      "n_base": 27,
       "n_recent": 5
     },
     {
       "pair": "S&P vs Gold",
-      "baseline": 0.339,
-      "recent": -0.296,
-      "delta": -0.635,
+      "baseline": 0.331,
+      "recent": -0.286,
+      "delta": -0.617,
       "flip": false,
-      "n_base": 26,
+      "n_base": 27,
       "n_recent": 5
     }
   ],
@@ -139,6 +139,6 @@
       "n_recent": 5
     }
   ],
-  "note": "5-day window against a 26-day baseline. A short baseline makes correlation noisy; this is a prompt to look, not a signal to trade.",
-  "baseline_days": 26
+  "note": "5-day window against a 27-day baseline. A short baseline makes correlation noisy; this is a prompt to look, not a signal to trade.",
+  "baseline_days": 27
 }

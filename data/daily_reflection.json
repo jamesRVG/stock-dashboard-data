@@ -1,28 +1,12 @@
 {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "movers_up": [],
   "movers_down": [],
-  "signal_changes": [
-    {
-      "ticker": "EOG",
-      "from": "Buy",
-      "to": "Hold"
-    },
-    {
-      "ticker": "IXC",
-      "from": "Buy",
-      "to": "Hold"
-    },
-    {
-      "ticker": "IEO",
-      "from": "Buy",
-      "to": "Hold"
-    }
-  ],
+  "signal_changes": [],
   "generated": "rule_based",
   "market_context": "Normal conditions",
   "bearish_tech_pct": 0.154,
   "market_pullback": false,
   "resilient_hold_count": 240,
-  "short_reflection": "Signal changes: EOG (Buy to Hold), IXC (Buy to Hold), IEO (Buy to Hold)."
+  "short_reflection": "No major score moves vs prior session."
 }
