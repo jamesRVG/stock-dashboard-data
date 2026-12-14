@@ -1,41 +1,32 @@
 {
-  "date": "2026-12-13",
-  "refreshed": "2026-12-13 23:10",
+  "date": "2026-12-14",
+  "refreshed": "2026-12-14 05:16",
   "recent_days": 5,
   "min_delta": 0.6,
   "macro_pairs": [
     {
       "pair": "S&P vs 10Y yield",
-      "baseline": -0.256,
+      "baseline": -0.263,
       "recent": 1.0,
-      "delta": 1.256,
+      "delta": 1.263,
       "flip": false,
       "n_base": 27,
       "n_recent": 5
     },
     {
       "pair": "S&P vs VIX",
-      "baseline": -0.434,
+      "baseline": -0.456,
       "recent": 0.641,
-      "delta": 1.075,
+      "delta": 1.097,
       "flip": true,
       "n_base": 27,
       "n_recent": 5
     },
     {
       "pair": "Copper vs S&P",
-      "baseline": 0.365,
-      "recent": -0.577,
-      "delta": -0.942,
-      "flip": false,
-      "n_base": 27,
-      "n_recent": 5
-    },
-    {
-      "pair": "S&P vs Gold",
-      "baseline": 0.331,
-      "recent": -0.286,
-      "delta": -0.617,
+      "baseline": 0.361,
+      "recent": -0.55,
+      "delta": -0.911,
       "flip": false,
       "n_base": 27,
       "n_recent": 5
@@ -43,98 +34,98 @@
   ],
   "ticker_pairs": [
     {
+      "pair": "EXEL / ETON",
+      "baseline": 0.652,
+      "recent": -0.969,
+      "delta": -1.621,
+      "n_base": 24,
+      "n_recent": 5
+    },
+    {
+      "pair": "NBIX / XBI",
+      "baseline": 0.789,
+      "recent": -0.83,
+      "delta": -1.619,
+      "n_base": 16,
+      "n_recent": 5
+    },
+    {
+      "pair": "PTGX / EXEL",
+      "baseline": 0.753,
+      "recent": -0.86,
+      "delta": -1.613,
+      "n_base": 24,
+      "n_recent": 5
+    },
+    {
+      "pair": "FBT / NBIX",
+      "baseline": 0.869,
+      "recent": -0.716,
+      "delta": -1.585,
+      "n_base": 24,
+      "n_recent": 5
+    },
+    {
+      "pair": "NBIX / AMGN",
+      "baseline": 0.786,
+      "recent": -0.699,
+      "delta": -1.485,
+      "n_base": 24,
+      "n_recent": 5
+    },
+    {
+      "pair": "EXEL / NBIX",
+      "baseline": 0.812,
+      "recent": -0.669,
+      "delta": -1.481,
+      "n_base": 24,
+      "n_recent": 5
+    },
+    {
+      "pair": "PTGX / PURR",
+      "baseline": 0.434,
+      "recent": -0.997,
+      "delta": -1.431,
+      "n_base": 24,
+      "n_recent": 5
+    },
+    {
       "pair": "NBIX / CMBT",
-      "baseline": 0.911,
-      "recent": -0.94,
-      "delta": -1.851,
+      "baseline": 0.431,
+      "recent": -1.0,
+      "delta": -1.431,
       "n_base": 22,
-      "n_recent": 5
-    },
-    {
-      "pair": "NBIX / REGN",
-      "baseline": 0.86,
-      "recent": -0.909,
-      "delta": -1.769,
-      "n_base": 24,
-      "n_recent": 5
-    },
-    {
-      "pair": "LPG / XBI",
-      "baseline": 0.788,
-      "recent": -0.907,
-      "delta": -1.695,
-      "n_base": 16,
-      "n_recent": 5
-    },
-    {
-      "pair": "ETON / REGN",
-      "baseline": 0.815,
-      "recent": -0.876,
-      "delta": -1.691,
-      "n_base": 24,
-      "n_recent": 5
-    },
-    {
-      "pair": "CMBT / XBI",
-      "baseline": 0.867,
-      "recent": -0.804,
-      "delta": -1.671,
-      "n_base": 16,
-      "n_recent": 5
-    },
-    {
-      "pair": "PTGX / LPG",
-      "baseline": 0.795,
-      "recent": -0.863,
-      "delta": -1.658,
-      "n_base": 24,
-      "n_recent": 5
-    },
-    {
-      "pair": "LPG / NBIX",
-      "baseline": 0.717,
-      "recent": -0.933,
-      "delta": -1.65,
-      "n_base": 24,
-      "n_recent": 5
-    },
-    {
-      "pair": "EXEL / REGN",
-      "baseline": 0.793,
-      "recent": -0.85,
-      "delta": -1.643,
-      "n_base": 24,
-      "n_recent": 5
-    },
-    {
-      "pair": "NBIX / TEN",
-      "baseline": 0.779,
-      "recent": -0.841,
-      "delta": -1.62,
-      "n_base": 24,
-      "n_recent": 5
-    },
-    {
-      "pair": "ETON / CMBT",
-      "baseline": 0.678,
-      "recent": -0.883,
-      "delta": -1.561,
-      "n_base": 22,
-      "n_recent": 5
-    },
-    {
-      "pair": "LPG / KRYS",
-      "baseline": 0.739,
-      "recent": -0.817,
-      "delta": -1.556,
-      "n_base": 19,
       "n_recent": 5
     },
     {
       "pair": "PTGX / TRMD",
-      "baseline": 0.559,
-      "recent": -0.986,
-      "delta": -1.545,
+      "baseline": 0.438,
+      "recent": -0.984,
+      "delta": -1.422,
+      "n_base": 24,
+      "n_recent": 5
+    },
+    {
+      "pair": "LLY / NBIX",
+      "baseline": 0.709,
+      "recent": -0.683,
+      "delta": -1.392,
+      "n_base": 24,
+      "n_recent": 5
+    },
+    {
+      "pair": "EXEL / ECO",
+      "baseline": -0.37,
+      "recent": 1.0,
+      "delta": 1.37,
+      "n_base": 24,
+      "n_recent": 5
+    },
+    {
+      "pair": "EXEL / DHT",
+      "baseline": -0.331,
+      "recent": 0.977,
+      "delta": 1.308,
       "n_base": 24,
       "n_recent": 5
     }
