@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T05:24:16.923525",
+  "generated_at": "2026-12-14T14:12:12.447003",
   "history_snapshots": 143,
   "signal_accuracy": {
     "1d": {
@@ -16,8 +16,8 @@
         "n": 10
       },
       "Buy": {
-        "win_pct": 0.109,
-        "avg_return": -0.0393,
+        "win_pct": 0.106,
+        "avg_return": -0.0394,
         "n": 340
       }
     },
@@ -55,7 +55,7 @@
   "category_performance": {
     "1d": {
       "Core": {
-        "avg_return": -0.0057,
+        "avg_return": -0.0059,
         "win_pct": 0.139,
         "n": 79
       },
@@ -107,8 +107,8 @@
         "n": 28
       },
       "Core": {
-        "avg_return": -0.034,
-        "win_pct": 0.168,
+        "avg_return": -0.0342,
+        "win_pct": 0.163,
         "n": 202
       },
       "PrecMet / Commod": {
@@ -248,8 +248,8 @@
     }
   },
   "score_correlation": {
-    "1d": -0.192,
-    "5d": -0.047,
+    "1d": -0.186,
+    "5d": -0.044,
     "20d": -0.324,
     "60d": -0.063
   },
@@ -257,7 +257,7 @@
     "macd": {
       "1d": {
         "bullish": {
-          "avg_return": -0.0048,
+          "avg_return": -0.0049,
           "win_pct": 0.181,
           "n": 105
         },
@@ -269,8 +269,8 @@
       },
       "5d": {
         "bullish": {
-          "avg_return": -0.0416,
-          "win_pct": 0.102,
+          "avg_return": -0.0418,
+          "win_pct": 0.098,
           "n": 295
         },
         "bearish": {
@@ -312,7 +312,7 @@
           "n": 2
         },
         "neutral": {
-          "avg_return": -0.0039,
+          "avg_return": -0.004,
           "win_pct": 0.159,
           "n": 145
         },
@@ -329,8 +329,8 @@
           "n": 3
         },
         "neutral": {
-          "avg_return": -0.0377,
-          "win_pct": 0.108,
+          "avg_return": -0.0378,
+          "win_pct": 0.104,
           "n": 316
         },
         "overbought": {
@@ -377,7 +377,7 @@
     "peg": {
       "1d": {
         "low": {
-          "avg_return": -0.0046,
+          "avg_return": -0.0047,
           "win_pct": 0.147,
           "n": 102
         },
@@ -394,8 +394,8 @@
       },
       "5d": {
         "low": {
-          "avg_return": -0.0379,
-          "win_pct": 0.103,
+          "avg_return": -0.038,
+          "win_pct": 0.098,
           "n": 234
         },
         "mid": {
@@ -458,8 +458,8 @@
     },
     "basis": "Score-to-return correlation is weak (<0.10) over 20 days; composite weighting may need review.",
     "score_correlation": {
-      "1d": -0.192,
-      "5d": -0.047,
+      "1d": -0.186,
+      "5d": -0.044,
       "20d": -0.324,
       "60d": -0.063
     }

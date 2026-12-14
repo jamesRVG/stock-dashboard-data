@@ -1,6 +1,6 @@
 {
   "date": "2026-12-14",
-  "refreshed": "2026-12-14 05:16",
+  "refreshed": "2026-12-14 14:12",
   "recent_days": 5,
   "min_delta": 0.6,
   "macro_pairs": [
@@ -34,6 +34,22 @@
   ],
   "ticker_pairs": [
     {
+      "pair": "CMBT / EPOL",
+      "baseline": 0.679,
+      "recent": -1.0,
+      "delta": -1.679,
+      "n_base": 14,
+      "n_recent": 3
+    },
+    {
+      "pair": "PURR / EPOL",
+      "baseline": 0.652,
+      "recent": -1.0,
+      "delta": -1.652,
+      "n_base": 16,
+      "n_recent": 3
+    },
+    {
       "pair": "EXEL / ETON",
       "baseline": 0.652,
       "recent": -0.969,
@@ -66,12 +82,20 @@
       "n_recent": 5
     },
     {
-      "pair": "NBIX / AMGN",
-      "baseline": 0.786,
-      "recent": -0.699,
-      "delta": -1.485,
-      "n_base": 24,
-      "n_recent": 5
+      "pair": "EXEL / EPOL",
+      "baseline": 0.557,
+      "recent": -1.0,
+      "delta": -1.557,
+      "n_base": 16,
+      "n_recent": 3
+    },
+    {
+      "pair": "TEN / EPOL",
+      "baseline": 0.533,
+      "recent": -1.0,
+      "delta": -1.533,
+      "n_base": 16,
+      "n_recent": 3
     },
     {
       "pair": "EXEL / NBIX",
@@ -80,6 +104,14 @@
       "delta": -1.481,
       "n_base": 24,
       "n_recent": 5
+    },
+    {
+      "pair": "INSW / EPOL",
+      "baseline": 0.481,
+      "recent": -1.0,
+      "delta": -1.481,
+      "n_base": 16,
+      "n_recent": 3
     },
     {
       "pair": "PTGX / PURR",
@@ -95,38 +127,6 @@
       "recent": -1.0,
       "delta": -1.431,
       "n_base": 22,
-      "n_recent": 5
-    },
-    {
-      "pair": "PTGX / TRMD",
-      "baseline": 0.438,
-      "recent": -0.984,
-      "delta": -1.422,
-      "n_base": 24,
-      "n_recent": 5
-    },
-    {
-      "pair": "LLY / NBIX",
-      "baseline": 0.709,
-      "recent": -0.683,
-      "delta": -1.392,
-      "n_base": 24,
-      "n_recent": 5
-    },
-    {
-      "pair": "EXEL / ECO",
-      "baseline": -0.37,
-      "recent": 1.0,
-      "delta": 1.37,
-      "n_base": 24,
-      "n_recent": 5
-    },
-    {
-      "pair": "EXEL / DHT",
-      "baseline": -0.331,
-      "recent": 0.977,
-      "delta": 1.308,
-      "n_base": 24,
       "n_recent": 5
     }
   ],
