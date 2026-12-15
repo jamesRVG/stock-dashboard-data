@@ -4,7 +4,47 @@
   "movers_down": [],
   "signal_changes": [
     {
+      "ticker": "NEM",
+      "from": "Buy",
+      "to": "Hold"
+    },
+    {
+      "ticker": "BTG",
+      "from": "Buy",
+      "to": "Hold"
+    },
+    {
+      "ticker": "AEM",
+      "from": "Buy",
+      "to": "Hold"
+    },
+    {
+      "ticker": "SSRM",
+      "from": "Buy",
+      "to": "Hold"
+    },
+    {
+      "ticker": "ABBV",
+      "from": "Buy",
+      "to": "Hold"
+    },
+    {
+      "ticker": "AU",
+      "from": "Buy",
+      "to": "Hold"
+    },
+    {
+      "ticker": "SMERY",
+      "from": "Buy",
+      "to": "Hold"
+    },
+    {
       "ticker": "EUFN",
+      "from": "Buy",
+      "to": "Hold"
+    },
+    {
+      "ticker": "EPOL",
       "from": "Buy",
       "to": "Hold"
     },
@@ -34,22 +74,17 @@
       "to": "Hold"
     },
     {
-      "ticker": "EPOL",
-      "from": "Buy",
-      "to": "Hold"
-    },
-    {
       "ticker": "GFI",
       "from": "Buy",
       "to": "Hold"
     },
     {
-      "ticker": "WPM",
+      "ticker": "BVN",
       "from": "Buy",
       "to": "Hold"
     },
     {
-      "ticker": "BVN",
+      "ticker": "WPM",
       "from": "Buy",
       "to": "Hold"
     },
@@ -61,8 +96,8 @@
   ],
   "generated": "rule_based",
   "market_context": "Normal conditions",
-  "bearish_tech_pct": 0.198,
+  "bearish_tech_pct": 0.227,
   "market_pullback": false,
-  "resilient_hold_count": 243,
-  "short_reflection": "Signal changes: EUFN (Buy to Hold), RGLD (Buy to Hold), AYA (Buy to Hold), CGAU (Buy to Hold)."
+  "resilient_hold_count": 242,
+  "short_reflection": "Signal changes: NEM (Buy to Hold), BTG (Buy to Hold), AEM (Buy to Hold), SSRM (Buy to Hold)."
 }

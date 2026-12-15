@@ -1,14 +1,14 @@
 {
   "date": "2026-12-15",
-  "refreshed": "2026-12-15 13:27",
+  "refreshed": "2026-12-15 15:31",
   "recent_days": 5,
   "min_delta": 0.6,
   "macro_pairs": [
     {
       "pair": "S&P vs 10Y yield",
       "baseline": -0.114,
-      "recent": 0.999,
-      "delta": 1.113,
+      "recent": 1.0,
+      "delta": 1.114,
       "flip": false,
       "n_base": 27,
       "n_recent": 5
@@ -16,8 +16,8 @@
     {
       "pair": "S&P vs VIX",
       "baseline": -0.309,
-      "recent": 0.738,
-      "delta": 1.047,
+      "recent": 0.602,
+      "delta": 0.911,
       "flip": false,
       "n_base": 27,
       "n_recent": 5
@@ -33,11 +33,27 @@
       "n_recent": 5
     },
     {
-      "pair": "FBT / EXEL",
+      "pair": "EXEL / FBT",
       "baseline": 0.78,
       "recent": -0.995,
       "delta": -1.775,
       "n_base": 24,
+      "n_recent": 5
+    },
+    {
+      "pair": "NBIX / XBI",
+      "baseline": 0.81,
+      "recent": -0.954,
+      "delta": -1.764,
+      "n_base": 16,
+      "n_recent": 5
+    },
+    {
+      "pair": "ETON / XBI",
+      "baseline": 0.76,
+      "recent": -0.972,
+      "delta": -1.732,
+      "n_base": 16,
       "n_recent": 5
     },
     {
@@ -54,6 +70,22 @@
       "recent": -0.815,
       "delta": -1.69,
       "n_base": 24,
+      "n_recent": 5
+    },
+    {
+      "pair": "FBT / XBI",
+      "baseline": 0.683,
+      "recent": -0.986,
+      "delta": -1.669,
+      "n_base": 16,
+      "n_recent": 5
+    },
+    {
+      "pair": "LPG / XBI",
+      "baseline": -0.791,
+      "recent": 0.874,
+      "delta": 1.665,
+      "n_base": 16,
       "n_recent": 5
     },
     {
@@ -86,38 +118,6 @@
       "recent": -0.913,
       "delta": -1.608,
       "n_base": 22,
-      "n_recent": 5
-    },
-    {
-      "pair": "INSW / KNSA",
-      "baseline": 0.581,
-      "recent": -0.997,
-      "delta": -1.578,
-      "n_base": 24,
-      "n_recent": 5
-    },
-    {
-      "pair": "AMGN / TEN",
-      "baseline": 0.707,
-      "recent": -0.87,
-      "delta": -1.577,
-      "n_base": 24,
-      "n_recent": 5
-    },
-    {
-      "pair": "EXEL / ETON",
-      "baseline": 0.695,
-      "recent": -0.874,
-      "delta": -1.569,
-      "n_base": 24,
-      "n_recent": 5
-    },
-    {
-      "pair": "CDNA / TEN",
-      "baseline": 0.591,
-      "recent": -0.945,
-      "delta": -1.536,
-      "n_base": 24,
       "n_recent": 5
     }
   ],
