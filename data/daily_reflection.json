@@ -4,35 +4,40 @@
   "movers_down": [],
   "signal_changes": [
     {
+      "ticker": "KRYS",
+      "from": "Buy",
+      "to": "Hold"
+    },
+    {
+      "ticker": "CSCO",
+      "from": "Buy",
+      "to": "Hold"
+    },
+    {
       "ticker": "ANET",
       "from": "Hold",
       "to": "Buy"
     },
     {
-      "ticker": "CMBT",
-      "from": "Buy",
-      "to": "Hold"
+      "ticker": "ABBV",
+      "from": "Hold",
+      "to": "Buy"
     },
     {
-      "ticker": "VCTR",
-      "from": "Buy",
-      "to": "Hold"
+      "ticker": "AMLX",
+      "from": "Hold",
+      "to": "Buy"
     },
     {
-      "ticker": "TEN",
-      "from": "Buy",
-      "to": "Hold"
-    },
-    {
-      "ticker": "VHT",
-      "from": "Buy",
-      "to": "Hold"
+      "ticker": "SMERY",
+      "from": "Hold",
+      "to": "Buy"
     }
   ],
   "generated": "rule_based",
   "market_context": "Normal conditions",
-  "bearish_tech_pct": 0.213,
+  "bearish_tech_pct": 0.221,
   "market_pullback": false,
-  "resilient_hold_count": 242,
-  "short_reflection": "Signal changes: ANET (Hold to Buy), CMBT (Buy to Hold), VCTR (Buy to Hold), TEN (Buy to Hold)."
+  "resilient_hold_count": 241,
+  "short_reflection": "Signal changes: KRYS (Buy to Hold), CSCO (Buy to Hold), ANET (Hold to Buy), ABBV (Hold to Buy)."
 }

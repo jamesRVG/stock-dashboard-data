@@ -1,25 +1,25 @@
 {
   "date": "2026-12-16",
-  "refreshed": "2026-12-16 14:12",
+  "refreshed": "2026-12-16 21:28",
   "recent_days": 5,
   "min_delta": 0.6,
   "macro_pairs": [
     {
-      "pair": "S&P vs 10Y yield",
-      "baseline": -0.066,
-      "recent": 0.947,
-      "delta": 1.013,
+      "pair": "S&P vs VIX",
+      "baseline": -0.282,
+      "recent": 0.623,
+      "delta": 0.905,
       "flip": false,
-      "n_base": 25,
+      "n_base": 24,
       "n_recent": 5
     },
     {
-      "pair": "S&P vs VIX",
-      "baseline": -0.304,
-      "recent": 0.649,
-      "delta": 0.953,
+      "pair": "S&P vs 10Y yield",
+      "baseline": -0.077,
+      "recent": 0.728,
+      "delta": 0.805,
       "flip": false,
-      "n_base": 25,
+      "n_base": 24,
       "n_recent": 5
     },
     {
@@ -28,35 +28,20 @@
       "recent": 0.009,
       "delta": -0.794,
       "flip": false,
-      "n_base": 25,
+      "n_base": 24,
+      "n_recent": 5
+    },
+    {
+      "pair": "Gold vs Dollar",
+      "baseline": 0.334,
+      "recent": -0.268,
+      "delta": -0.602,
+      "flip": false,
+      "n_base": 24,
       "n_recent": 5
     }
   ],
   "ticker_pairs": [
-    {
-      "pair": "KNSA / VHT",
-      "baseline": 0.795,
-      "recent": -0.934,
-      "delta": -1.729,
-      "n_base": 17,
-      "n_recent": 4
-    },
-    {
-      "pair": "KRYS / XBI",
-      "baseline": 0.709,
-      "recent": -0.968,
-      "delta": -1.677,
-      "n_base": 17,
-      "n_recent": 5
-    },
-    {
-      "pair": "FBT / KRYS",
-      "baseline": 0.929,
-      "recent": -0.654,
-      "delta": -1.583,
-      "n_base": 23,
-      "n_recent": 5
-    },
     {
       "pair": "KNSA / INSW",
       "baseline": 0.629,
@@ -66,11 +51,11 @@
       "n_recent": 5
     },
     {
-      "pair": "KRYS / AMGN",
-      "baseline": 0.805,
-      "recent": -0.69,
-      "delta": -1.495,
-      "n_base": 23,
+      "pair": "KNSA / CMBT",
+      "baseline": 0.704,
+      "recent": -0.818,
+      "delta": -1.522,
+      "n_base": 22,
       "n_recent": 5
     },
     {
@@ -122,14 +107,38 @@
       "n_recent": 5
     },
     {
+      "pair": "CDNA / CMBT",
+      "baseline": 0.788,
+      "recent": -0.638,
+      "delta": -1.426,
+      "n_base": 22,
+      "n_recent": 5
+    },
+    {
       "pair": "CDNA / EXEL",
       "baseline": 0.596,
       "recent": -0.823,
       "delta": -1.419,
       "n_base": 24,
       "n_recent": 5
+    },
+    {
+      "pair": "ETON / AMGN",
+      "baseline": 0.636,
+      "recent": -0.761,
+      "delta": -1.397,
+      "n_base": 24,
+      "n_recent": 5
+    },
+    {
+      "pair": "FBT / ETON",
+      "baseline": 0.614,
+      "recent": -0.771,
+      "delta": -1.385,
+      "n_base": 24,
+      "n_recent": 5
     }
   ],
-  "note": "5-day window against a 25-day baseline. A short baseline makes correlation noisy; this is a prompt to look, not a signal to trade.",
-  "baseline_days": 25
+  "note": "5-day window against a 24-day baseline. A short baseline makes correlation noisy; this is a prompt to look, not a signal to trade.",
+  "baseline_days": 24
 }
