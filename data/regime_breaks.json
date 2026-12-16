@@ -1,25 +1,25 @@
 {
   "date": "2026-12-16",
-  "refreshed": "2026-12-16 09:39",
+  "refreshed": "2026-12-16 14:12",
   "recent_days": 5,
   "min_delta": 0.6,
   "macro_pairs": [
     {
       "pair": "S&P vs 10Y yield",
-      "baseline": -0.115,
+      "baseline": -0.066,
       "recent": 0.947,
-      "delta": 1.062,
+      "delta": 1.013,
       "flip": false,
-      "n_base": 26,
+      "n_base": 25,
       "n_recent": 5
     },
     {
       "pair": "S&P vs VIX",
-      "baseline": -0.308,
+      "baseline": -0.304,
       "recent": 0.649,
-      "delta": 0.957,
+      "delta": 0.953,
       "flip": false,
-      "n_base": 26,
+      "n_base": 25,
       "n_recent": 5
     },
     {
@@ -28,7 +28,7 @@
       "recent": 0.009,
       "delta": -0.794,
       "flip": false,
-      "n_base": 26,
+      "n_base": 25,
       "n_recent": 5
     }
   ],
@@ -130,6 +130,6 @@
       "n_recent": 5
     }
   ],
-  "note": "5-day window against a 26-day baseline. A short baseline makes correlation noisy; this is a prompt to look, not a signal to trade.",
-  "baseline_days": 26
+  "note": "5-day window against a 25-day baseline. A short baseline makes correlation noisy; this is a prompt to look, not a signal to trade.",
+  "baseline_days": 25
 }
