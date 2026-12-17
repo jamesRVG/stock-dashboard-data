@@ -1,18 +1,9 @@
 {
   "date": "2026-12-17",
-  "refreshed": "2026-12-17 14:10",
+  "refreshed": "2026-12-17 18:29",
   "recent_days": 5,
   "min_delta": 0.6,
   "macro_pairs": [
-    {
-      "pair": "S&P vs VIX",
-      "baseline": -0.205,
-      "recent": 0.928,
-      "delta": 1.133,
-      "flip": false,
-      "n_base": 25,
-      "n_recent": 5
-    },
     {
       "pair": "Gold vs Silver",
       "baseline": 0.927,
@@ -25,17 +16,8 @@
     {
       "pair": "S&P vs 10Y yield",
       "baseline": -0.072,
-      "recent": 0.682,
-      "delta": 0.754,
-      "flip": false,
-      "n_base": 25,
-      "n_recent": 5
-    },
-    {
-      "pair": "Gold vs Dollar",
-      "baseline": 0.344,
-      "recent": -0.276,
-      "delta": -0.62,
+      "recent": 0.603,
+      "delta": 0.675,
       "flip": false,
       "n_base": 25,
       "n_recent": 5
@@ -115,14 +97,6 @@
       "n_recent": 5
     },
     {
-      "pair": "CDNA / VCTR",
-      "baseline": 0.873,
-      "recent": -0.743,
-      "delta": -1.616,
-      "n_base": 24,
-      "n_recent": 5
-    },
-    {
       "pair": "ETON / AMGN",
       "baseline": 0.629,
       "recent": -0.967,
@@ -136,6 +110,14 @@
       "recent": -0.755,
       "delta": -1.56,
       "n_base": 18,
+      "n_recent": 5
+    },
+    {
+      "pair": "KNSA / LLY",
+      "baseline": 0.845,
+      "recent": -0.712,
+      "delta": -1.557,
+      "n_base": 24,
       "n_recent": 5
     }
   ],
