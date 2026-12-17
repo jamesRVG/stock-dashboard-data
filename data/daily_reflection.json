@@ -1,43 +1,12 @@
 {
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "movers_up": [],
   "movers_down": [],
-  "signal_changes": [
-    {
-      "ticker": "KRYS",
-      "from": "Buy",
-      "to": "Hold"
-    },
-    {
-      "ticker": "CSCO",
-      "from": "Buy",
-      "to": "Hold"
-    },
-    {
-      "ticker": "ANET",
-      "from": "Hold",
-      "to": "Buy"
-    },
-    {
-      "ticker": "ABBV",
-      "from": "Hold",
-      "to": "Buy"
-    },
-    {
-      "ticker": "AMLX",
-      "from": "Hold",
-      "to": "Buy"
-    },
-    {
-      "ticker": "SMERY",
-      "from": "Hold",
-      "to": "Buy"
-    }
-  ],
+  "signal_changes": [],
   "generated": "rule_based",
   "market_context": "Normal conditions",
   "bearish_tech_pct": 0.221,
   "market_pullback": false,
   "resilient_hold_count": 241,
-  "short_reflection": "Signal changes: KRYS (Buy to Hold), CSCO (Buy to Hold), ANET (Hold to Buy), ABBV (Hold to Buy)."
+  "short_reflection": "No major score moves vs prior session."
 }
