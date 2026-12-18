@@ -1,126 +1,117 @@
 {
-  "date": "2026-12-17",
-  "refreshed": "2026-12-17 18:29",
+  "date": "2026-12-18",
+  "refreshed": "2026-12-18 00:29",
   "recent_days": 5,
   "min_delta": 0.6,
   "macro_pairs": [
     {
-      "pair": "Gold vs Silver",
-      "baseline": 0.927,
-      "recent": -0.029,
-      "delta": -0.956,
+      "pair": "Gold vs Dollar",
+      "baseline": 0.343,
+      "recent": -0.336,
+      "delta": -0.679,
       "flip": false,
-      "n_base": 25,
-      "n_recent": 5
-    },
-    {
-      "pair": "S&P vs 10Y yield",
-      "baseline": -0.072,
-      "recent": 0.603,
-      "delta": 0.675,
-      "flip": false,
-      "n_base": 25,
+      "n_base": 26,
       "n_recent": 5
     }
   ],
   "ticker_pairs": [
     {
-      "pair": "CDNA / AMGN",
-      "baseline": 0.801,
-      "recent": -0.977,
-      "delta": -1.778,
-      "n_base": 24,
-      "n_recent": 5
-    },
-    {
-      "pair": "KNSA / AMGN",
-      "baseline": 0.827,
-      "recent": -0.951,
-      "delta": -1.778,
-      "n_base": 24,
+      "pair": "DHT / UCBJF",
+      "baseline": 0.7,
+      "recent": -0.92,
+      "delta": -1.62,
+      "n_base": 18,
       "n_recent": 5
     },
     {
       "pair": "CDNA / LLY",
       "baseline": 0.791,
-      "recent": -0.969,
-      "delta": -1.76,
+      "recent": -0.818,
+      "delta": -1.609,
       "n_base": 24,
       "n_recent": 5
     },
     {
-      "pair": "FBT / NBIX",
-      "baseline": 0.828,
-      "recent": -0.91,
-      "delta": -1.738,
+      "pair": "ECO / UCBJF",
+      "baseline": 0.603,
+      "recent": -0.883,
+      "delta": -1.486,
+      "n_base": 18,
+      "n_recent": 5
+    },
+    {
+      "pair": "STNG / UCBJF",
+      "baseline": 0.562,
+      "recent": -0.894,
+      "delta": -1.456,
+      "n_base": 18,
+      "n_recent": 5
+    },
+    {
+      "pair": "PTGX / ECO",
+      "baseline": -0.492,
+      "recent": 0.948,
+      "delta": 1.44,
       "n_base": 24,
       "n_recent": 5
     },
     {
-      "pair": "REGN / KNSA",
-      "baseline": 0.735,
-      "recent": -0.998,
-      "delta": -1.733,
-      "n_base": 24,
+      "pair": "CMBT / UCBJF",
+      "baseline": 0.614,
+      "recent": -0.8,
+      "delta": -1.414,
+      "n_base": 18,
       "n_recent": 5
     },
     {
-      "pair": "CDNA / ASND",
-      "baseline": 0.706,
-      "recent": -0.998,
-      "delta": -1.704,
-      "n_base": 24,
+      "pair": "FRO / UCBJF",
+      "baseline": 0.562,
+      "recent": -0.843,
+      "delta": -1.405,
+      "n_base": 18,
       "n_recent": 5
     },
     {
-      "pair": "CDNA / REGN",
-      "baseline": 0.8,
+      "pair": "TNK / UCBJF",
+      "baseline": 0.504,
       "recent": -0.893,
-      "delta": -1.693,
-      "n_base": 24,
-      "n_recent": 5
-    },
-    {
-      "pair": "ASND / KNSA",
-      "baseline": 0.831,
-      "recent": -0.828,
-      "delta": -1.659,
-      "n_base": 24,
-      "n_recent": 5
-    },
-    {
-      "pair": "UCBJF / DHT",
-      "baseline": 0.7,
-      "recent": -0.929,
-      "delta": -1.629,
+      "delta": -1.397,
       "n_base": 18,
       "n_recent": 5
     },
     {
-      "pair": "ETON / AMGN",
-      "baseline": 0.629,
-      "recent": -0.967,
-      "delta": -1.596,
-      "n_base": 24,
-      "n_recent": 5
-    },
-    {
-      "pair": "NBIX / XBI",
-      "baseline": 0.805,
-      "recent": -0.755,
-      "delta": -1.56,
+      "pair": "TEN / UCBJF",
+      "baseline": 0.511,
+      "recent": -0.886,
+      "delta": -1.397,
       "n_base": 18,
       "n_recent": 5
     },
     {
-      "pair": "KNSA / LLY",
-      "baseline": 0.845,
-      "recent": -0.712,
-      "delta": -1.557,
+      "pair": "LPG / UCBJF",
+      "baseline": 0.476,
+      "recent": -0.881,
+      "delta": -1.357,
+      "n_base": 18,
+      "n_recent": 5
+    },
+    {
+      "pair": "EXEL / ECO",
+      "baseline": -0.425,
+      "recent": 0.906,
+      "delta": 1.331,
+      "n_base": 24,
+      "n_recent": 5
+    },
+    {
+      "pair": "EXEL / DHT",
+      "baseline": -0.417,
+      "recent": 0.911,
+      "delta": 1.328,
       "n_base": 24,
       "n_recent": 5
     }
   ],
-  "note": "5-day window against a 25-day baseline. A short baseline makes correlation noisy; this is a prompt to look, not a signal to trade.",
-  "baseline_days": 25
+  "note": "5-day window against a 26-day baseline. A short baseline makes correlation noisy; this is a prompt to look, not a signal to trade.",
+  "baseline_days": 26
 }
