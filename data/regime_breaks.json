@@ -1,9 +1,19 @@
 {
   "date": "2026-12-18",
-  "refreshed": "2026-12-18 14:15",
+  "refreshed": "2026-12-18 21:18",
   "recent_days": 5,
   "min_delta": 0.6,
-  "macro_pairs": [],
+  "macro_pairs": [
+    {
+      "pair": "S&P vs 10Y yield",
+      "baseline": -0.072,
+      "recent": 0.641,
+      "delta": 0.713,
+      "flip": false,
+      "n_base": 25,
+      "n_recent": 5
+    }
+  ],
   "ticker_pairs": [
     {
       "pair": "CDNA / LLY",
