@@ -1,19 +1,9 @@
 {
-  "date": "2026-12-18",
-  "refreshed": "2026-12-18 21:18",
+  "date": "2026-12-19",
+  "refreshed": "2026-12-19 00:24",
   "recent_days": 5,
   "min_delta": 0.6,
-  "macro_pairs": [
-    {
-      "pair": "S&P vs 10Y yield",
-      "baseline": -0.072,
-      "recent": 0.641,
-      "delta": 0.713,
-      "flip": false,
-      "n_base": 25,
-      "n_recent": 5
-    }
-  ],
+  "macro_pairs": [],
   "ticker_pairs": [
     {
       "pair": "CDNA / LLY",
@@ -72,6 +62,14 @@
       "n_recent": 5
     },
     {
+      "pair": "CDNA / VCTR",
+      "baseline": 0.878,
+      "recent": -0.414,
+      "delta": -1.292,
+      "n_base": 24,
+      "n_recent": 4
+    },
+    {
       "pair": "FBT / NBIX",
       "baseline": 0.822,
       "recent": -0.435,
@@ -96,22 +94,14 @@
       "n_recent": 5
     },
     {
-      "pair": "PURR / UCBJF",
-      "baseline": -0.459,
-      "recent": 0.693,
-      "delta": 1.152,
+      "pair": "ECO / XBI",
+      "baseline": -0.578,
+      "recent": 0.607,
+      "delta": 1.185,
       "n_base": 19,
-      "n_recent": 5
-    },
-    {
-      "pair": "CDNA / ASND",
-      "baseline": 0.734,
-      "recent": -0.395,
-      "delta": -1.129,
-      "n_base": 24,
       "n_recent": 5
     }
   ],
-  "note": "5-day window against a 25-day baseline. A short baseline makes correlation noisy; this is a prompt to look, not a signal to trade.",
-  "baseline_days": 25
+  "note": "5-day window against a 26-day baseline. A short baseline makes correlation noisy; this is a prompt to look, not a signal to trade.",
+  "baseline_days": 26
 }
