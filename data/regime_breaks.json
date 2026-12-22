@@ -1,107 +1,135 @@
 {
-  "date": "2026-12-21",
-  "refreshed": "2026-12-21 21:22",
+  "date": "2026-12-22",
+  "refreshed": "2026-12-22 02:43",
   "recent_days": 5,
   "min_delta": 0.6,
-  "macro_pairs": [],
-  "ticker_pairs": [
+  "macro_pairs": [
     {
-      "pair": "LLY / AMGN",
-      "baseline": 0.857,
-      "recent": -0.888,
-      "delta": -1.745,
-      "n_base": 24,
+      "pair": "Oil vs S&P",
+      "baseline": 0.067,
+      "recent": 0.984,
+      "delta": 0.917,
+      "flip": false,
+      "n_base": 28,
       "n_recent": 5
     },
     {
-      "pair": "REGN / LLY",
+      "pair": "Copper vs S&P",
+      "baseline": 0.193,
+      "recent": 0.907,
+      "delta": 0.714,
+      "flip": false,
+      "n_base": 28,
+      "n_recent": 5
+    },
+    {
+      "pair": "S&P vs VIX",
+      "baseline": -0.243,
+      "recent": -0.86,
+      "delta": -0.617,
+      "flip": false,
+      "n_base": 28,
+      "n_recent": 5
+    }
+  ],
+  "ticker_pairs": [
+    {
+      "pair": "LLY / REGN",
       "baseline": 0.804,
-      "recent": -0.892,
-      "delta": -1.696,
+      "recent": -0.904,
+      "delta": -1.708,
       "n_base": 24,
       "n_recent": 5
     },
     {
       "pair": "KNSA / LLY",
       "baseline": 0.816,
-      "recent": -0.876,
-      "delta": -1.692,
-      "n_base": 24,
-      "n_recent": 5
-    },
-    {
-      "pair": "ASND / LLY",
-      "baseline": 0.761,
-      "recent": -0.906,
-      "delta": -1.667,
-      "n_base": 24,
-      "n_recent": 5
-    },
-    {
-      "pair": "CMBT / LLY",
-      "baseline": 0.686,
-      "recent": -0.956,
-      "delta": -1.642,
-      "n_base": 24,
-      "n_recent": 5
-    },
-    {
-      "pair": "ECO / ETON",
-      "baseline": -0.7,
-      "recent": 0.91,
-      "delta": 1.61,
+      "recent": -0.784,
+      "delta": -1.6,
       "n_base": 24,
       "n_recent": 5
     },
     {
       "pair": "FRO / LLY",
       "baseline": 0.614,
-      "recent": -0.982,
-      "delta": -1.596,
+      "recent": -0.974,
+      "delta": -1.588,
       "n_base": 24,
       "n_recent": 5
     },
     {
       "pair": "TEN / LLY",
       "baseline": 0.598,
-      "recent": -0.98,
-      "delta": -1.578,
+      "recent": -0.945,
+      "delta": -1.543,
       "n_base": 24,
       "n_recent": 5
     },
     {
-      "pair": "EXEL / LLY",
-      "baseline": 0.602,
-      "recent": -0.936,
-      "delta": -1.538,
+      "pair": "LLY / AMGN",
+      "baseline": 0.857,
+      "recent": -0.673,
+      "delta": -1.53,
       "n_base": 24,
       "n_recent": 5
     },
     {
-      "pair": "DHT / ETON",
-      "baseline": -0.57,
-      "recent": 0.918,
-      "delta": 1.488,
+      "pair": "CMBT / LLY",
+      "baseline": 0.686,
+      "recent": -0.841,
+      "delta": -1.527,
       "n_base": 24,
       "n_recent": 5
     },
     {
       "pair": "TNK / LLY",
       "baseline": 0.518,
-      "recent": -0.945,
-      "delta": -1.463,
+      "recent": -0.943,
+      "delta": -1.461,
       "n_base": 24,
       "n_recent": 5
     },
     {
-      "pair": "STNG / ETON",
-      "baseline": -0.439,
-      "recent": 0.965,
-      "delta": 1.404,
+      "pair": "EXEL / LLY",
+      "baseline": 0.602,
+      "recent": -0.811,
+      "delta": -1.413,
+      "n_base": 24,
+      "n_recent": 5
+    },
+    {
+      "pair": "ASND / LLY",
+      "baseline": 0.761,
+      "recent": -0.604,
+      "delta": -1.365,
+      "n_base": 24,
+      "n_recent": 5
+    },
+    {
+      "pair": "NBIX / UCBJF",
+      "baseline": -0.52,
+      "recent": 0.804,
+      "delta": 1.324,
+      "n_base": 22,
+      "n_recent": 5
+    },
+    {
+      "pair": "STNG / LLY",
+      "baseline": 0.361,
+      "recent": -0.957,
+      "delta": -1.318,
+      "n_base": 24,
+      "n_recent": 5
+    },
+    {
+      "pair": "CDNA / ASND",
+      "baseline": 0.676,
+      "recent": -0.629,
+      "delta": -1.305,
       "n_base": 24,
       "n_recent": 5
     }
   ],
-  "note": "5-day window against a 27-day baseline. A short baseline makes correlation noisy; this is a prompt to look, not a signal to trade.",
-  "baseline_days": 27
+  "note": "5-day window against a 28-day baseline. A short baseline makes correlation noisy; this is a prompt to look, not a signal to trade.",
+  "baseline_days": 28
 }
