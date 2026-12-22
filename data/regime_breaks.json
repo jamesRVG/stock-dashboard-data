@@ -1,34 +1,43 @@
 {
   "date": "2026-12-22",
-  "refreshed": "2026-12-22 14:10",
+  "refreshed": "2026-12-22 19:40",
   "recent_days": 5,
   "min_delta": 0.6,
   "macro_pairs": [
     {
       "pair": "Oil vs S&P",
-      "baseline": 0.067,
-      "recent": 0.984,
-      "delta": 0.917,
+      "baseline": 0.13,
+      "recent": 0.982,
+      "delta": 0.852,
       "flip": false,
-      "n_base": 28,
+      "n_base": 27,
       "n_recent": 5
     },
     {
       "pair": "Copper vs S&P",
-      "baseline": 0.193,
-      "recent": 0.907,
-      "delta": 0.714,
+      "baseline": 0.004,
+      "recent": 0.819,
+      "delta": 0.815,
       "flip": false,
-      "n_base": 28,
+      "n_base": 27,
       "n_recent": 5
     },
     {
       "pair": "S&P vs VIX",
-      "baseline": -0.243,
-      "recent": -0.86,
-      "delta": -0.617,
+      "baseline": -0.102,
+      "recent": -0.817,
+      "delta": -0.715,
       "flip": false,
-      "n_base": 28,
+      "n_base": 27,
+      "n_recent": 5
+    },
+    {
+      "pair": "S&P vs Gold",
+      "baseline": -0.15,
+      "recent": 0.492,
+      "delta": 0.642,
+      "flip": false,
+      "n_base": 27,
       "n_recent": 5
     }
   ],
@@ -114,7 +123,7 @@
       "n_recent": 5
     },
     {
-      "pair": "LLY / REGN",
+      "pair": "REGN / LLY",
       "baseline": 0.803,
       "recent": -0.87,
       "delta": -1.673,
@@ -130,6 +139,6 @@
       "n_recent": 5
     }
   ],
-  "note": "5-day window against a 28-day baseline. A short baseline makes correlation noisy; this is a prompt to look, not a signal to trade.",
-  "baseline_days": 28
+  "note": "5-day window against a 27-day baseline. A short baseline makes correlation noisy; this is a prompt to look, not a signal to trade.",
+  "baseline_days": 27
 }
