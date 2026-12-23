@@ -1,12 +1,18 @@
 {
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "movers_up": [],
   "movers_down": [],
-  "signal_changes": [],
+  "signal_changes": [
+    {
+      "ticker": "HNGE",
+      "from": "Buy",
+      "to": "Hold"
+    }
+  ],
   "generated": "rule_based",
   "market_context": "Normal conditions",
-  "bearish_tech_pct": 0.222,
+  "bearish_tech_pct": 0.216,
   "market_pullback": false,
   "resilient_hold_count": 242,
-  "short_reflection": "No major score moves vs prior session."
+  "short_reflection": "Signal changes: HNGE (Buy to Hold)."
 }
