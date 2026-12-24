@@ -1,25 +1,16 @@
 {
   "date": "2026-12-24",
-  "refreshed": "2026-12-24 14:10",
+  "refreshed": "2026-12-24 19:08",
   "recent_days": 5,
   "min_delta": 0.6,
   "macro_pairs": [
     {
       "pair": "Copper vs Gold",
-      "baseline": 0.771,
+      "baseline": 0.756,
       "recent": -0.323,
-      "delta": -1.094,
+      "delta": -1.079,
       "flip": false,
-      "n_base": 27,
-      "n_recent": 5
-    },
-    {
-      "pair": "S&P vs 10Y yield",
-      "baseline": -0.049,
-      "recent": 0.694,
-      "delta": 0.743,
-      "flip": false,
-      "n_base": 27,
+      "n_base": 26,
       "n_recent": 5
     }
   ],
@@ -41,7 +32,7 @@
       "n_recent": 5
     },
     {
-      "pair": "STNG / CMBT",
+      "pair": "CMBT / STNG",
       "baseline": 0.867,
       "recent": -0.485,
       "delta": -1.352,
@@ -121,6 +112,6 @@
       "n_recent": 5
     }
   ],
-  "note": "5-day window against a 27-day baseline. A short baseline makes correlation noisy; this is a prompt to look, not a signal to trade.",
-  "baseline_days": 27
+  "note": "5-day window against a 26-day baseline. A short baseline makes correlation noisy; this is a prompt to look, not a signal to trade.",
+  "baseline_days": 26
 }
