@@ -1,6 +1,6 @@
 {
   "date": "2026-12-25",
-  "refreshed": "2026-12-25 01:22",
+  "refreshed": "2026-12-25 14:04",
   "recent_days": 5,
   "min_delta": 0.6,
   "macro_pairs": [
@@ -40,6 +40,14 @@
       "n_recent": 3
     },
     {
+      "pair": "TNK / RELY",
+      "baseline": 0.567,
+      "recent": -0.852,
+      "delta": -1.419,
+      "n_base": 18,
+      "n_recent": 5
+    },
+    {
       "pair": "UCBJF / NBIX",
       "baseline": -0.549,
       "recent": 0.852,
@@ -56,11 +64,27 @@
       "n_recent": 5
     },
     {
+      "pair": "TEN / RELY",
+      "baseline": 0.456,
+      "recent": -0.904,
+      "delta": -1.36,
+      "n_base": 18,
+      "n_recent": 5
+    },
+    {
       "pair": "LPG / ETON",
       "baseline": -0.615,
       "recent": 0.715,
       "delta": 1.33,
       "n_base": 24,
+      "n_recent": 5
+    },
+    {
+      "pair": "DHT / RELY",
+      "baseline": 0.475,
+      "recent": -0.833,
+      "delta": -1.308,
+      "n_base": 18,
       "n_recent": 5
     },
     {
@@ -80,36 +104,12 @@
       "n_recent": 5
     },
     {
-      "pair": "FBT / KNSA",
-      "baseline": 0.591,
-      "recent": -0.6,
-      "delta": -1.191,
-      "n_base": 24,
+      "pair": "FRO / RELY",
+      "baseline": 0.476,
+      "recent": -0.717,
+      "delta": -1.193,
+      "n_base": 18,
       "n_recent": 5
-    },
-    {
-      "pair": "TEN / CMBT",
-      "baseline": 0.896,
-      "recent": -0.274,
-      "delta": -1.17,
-      "n_base": 24,
-      "n_recent": 5
-    },
-    {
-      "pair": "ETON / NBIX",
-      "baseline": 0.594,
-      "recent": -0.523,
-      "delta": -1.117,
-      "n_base": 24,
-      "n_recent": 5
-    },
-    {
-      "pair": "CDNA / KRYS",
-      "baseline": 0.157,
-      "recent": -0.916,
-      "delta": -1.073,
-      "n_base": 24,
-      "n_recent": 3
     }
   ],
   "note": "5-day window against a 26-day baseline. A short baseline makes correlation noisy; this is a prompt to look, not a signal to trade.",

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T01:22:58.076114",
+  "generated_at": "2026-12-25T14:04:30.413133",
   "history_snapshots": 154,
   "signal_accuracy": {
     "1d": {
@@ -17,7 +17,7 @@
       },
       "Hold": {
         "win_pct": 0.857,
-        "avg_return": 0.0548,
+        "avg_return": 0.0549,
         "n": 28
       }
     },
@@ -97,7 +97,7 @@
     },
     "5d": {
       "Core": {
-        "avg_return": 0.0374,
+        "avg_return": 0.0375,
         "win_pct": 0.78,
         "n": 227
       },
@@ -260,7 +260,7 @@
   "score_correlation": {
     "1d": 0.005,
     "5d": -0.19,
-    "20d": -0.049,
+    "20d": -0.05,
     "60d": -0.094
   },
   "factor_analysis": {
@@ -284,7 +284,7 @@
           "n": 167
         },
         "bearish": {
-          "avg_return": 0.0381,
+          "avg_return": 0.0382,
           "win_pct": 0.781,
           "n": 183
         }
@@ -399,7 +399,7 @@
       },
       "5d": {
         "low": {
-          "avg_return": 0.0348,
+          "avg_return": 0.0349,
           "win_pct": 0.779,
           "n": 235
         },
@@ -416,7 +416,7 @@
       },
       "20d": {
         "low": {
-          "avg_return": 0.0277,
+          "avg_return": 0.0278,
           "win_pct": 0.575,
           "n": 1095
         },
@@ -465,16 +465,16 @@
     "score_correlation": {
       "1d": 0.005,
       "5d": -0.19,
-      "20d": -0.049,
+      "20d": -0.05,
       "60d": -0.094
     }
   },
   "statistical_insights": [
     "Meta-learner has 154 daily snapshots; accuracy estimates are becoming reliable.",
     "RSI oversold (<35) outperforming overbought (>65) by 9.6% over 5d. Confirm mean-reversion scoring is working.",
-    "Low-PEG stocks (<1) outperforming high-PEG (>3) by 2.6% over 5d. PEG factor is predictive.",
+    "Low-PEG stocks (<1) outperforming high-PEG (>3) by 2.7% over 5d. PEG factor is predictive.",
     "Low-PEG stocks (<1) outperforming high-PEG (>3) by 2.3% over 20d. PEG factor is predictive.",
-    "Top 5d categories: Energy (+4.1%), Core (+3.7%), Commod (+3.6%).",
+    "Top 5d categories: Energy (+4.1%), Core (+3.8%), Commod (+3.6%).",
     "Underperforming 5d: FixedInc (-1.7%), Health (0.6%).",
     "Top 20d categories: Core (+3.4%), PrecMet (+2.9%), Health (+2.6%).",
     "Underperforming 20d: Tech (-3.7%), Staples (-3.2%)."
