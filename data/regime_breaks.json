@@ -1,16 +1,16 @@
 {
-  "date": "2026-12-25",
-  "refreshed": "2026-12-25 18:59",
+  "date": "2026-12-26",
+  "refreshed": "2026-12-26 01:07",
   "recent_days": 5,
   "min_delta": 0.6,
   "macro_pairs": [
     {
-      "pair": "Copper vs Gold",
-      "baseline": 0.759,
-      "recent": -0.022,
-      "delta": -0.781,
+      "pair": "Gold vs Dollar",
+      "baseline": 0.284,
+      "recent": -0.364,
+      "delta": -0.648,
       "flip": false,
-      "n_base": 26,
+      "n_base": 27,
       "n_recent": 5
     }
   ],
@@ -112,6 +112,6 @@
       "n_recent": 5
     }
   ],
-  "note": "5-day window against a 26-day baseline. A short baseline makes correlation noisy; this is a prompt to look, not a signal to trade.",
-  "baseline_days": 26
+  "note": "5-day window against a 27-day baseline. A short baseline makes correlation noisy; this is a prompt to look, not a signal to trade.",
+  "baseline_days": 27
 }
