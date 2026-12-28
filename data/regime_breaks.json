@@ -1,23 +1,41 @@
 {
   "date": "2026-12-28",
-  "refreshed": "2026-12-28 14:13",
+  "refreshed": "2026-12-28 22:55",
   "recent_days": 5,
   "min_delta": 0.6,
   "macro_pairs": [
     {
       "pair": "Oil vs S&P",
       "baseline": 0.419,
-      "recent": -0.988,
-      "delta": -1.407,
+      "recent": -0.992,
+      "delta": -1.411,
       "flip": true,
+      "n_base": 28,
+      "n_recent": 5
+    },
+    {
+      "pair": "Gold vs 10Y yield",
+      "baseline": 0.046,
+      "recent": -0.9,
+      "delta": -0.946,
+      "flip": false,
       "n_base": 28,
       "n_recent": 5
     },
     {
       "pair": "Gold vs Dollar",
       "baseline": 0.253,
-      "recent": -0.655,
-      "delta": -0.908,
+      "recent": -0.673,
+      "delta": -0.926,
+      "flip": false,
+      "n_base": 28,
+      "n_recent": 5
+    },
+    {
+      "pair": "S&P vs 10Y yield",
+      "baseline": 0.322,
+      "recent": -0.397,
+      "delta": -0.719,
       "flip": false,
       "n_base": 28,
       "n_recent": 5
@@ -25,8 +43,8 @@
     {
       "pair": "S&P vs VIX",
       "baseline": -0.124,
-      "recent": -1.0,
-      "delta": -0.876,
+      "recent": -0.736,
+      "delta": -0.612,
       "flip": false,
       "n_base": 28,
       "n_recent": 5
@@ -34,98 +52,98 @@
   ],
   "ticker_pairs": [
     {
-      "pair": "ASND / KNSA",
-      "baseline": 0.818,
-      "recent": -0.907,
-      "delta": -1.725,
+      "pair": "FBT / ASND",
+      "baseline": 0.627,
+      "recent": -1.0,
+      "delta": -1.627,
       "n_base": 24,
       "n_recent": 5
     },
     {
-      "pair": "NBIX / UCBJF",
-      "baseline": -0.514,
-      "recent": 0.998,
-      "delta": 1.512,
+      "pair": "KNSA / LLY",
+      "baseline": 0.622,
+      "recent": -1.0,
+      "delta": -1.622,
       "n_base": 24,
       "n_recent": 5
     },
     {
-      "pair": "ASND / RELY",
-      "baseline": 0.435,
-      "recent": -0.991,
-      "delta": -1.426,
-      "n_base": 20,
+      "pair": "LPG / ETON",
+      "baseline": -0.557,
+      "recent": 1.0,
+      "delta": 1.557,
+      "n_base": 24,
       "n_recent": 5
     },
     {
-      "pair": "ASND / KRYS",
-      "baseline": 0.411,
-      "recent": -0.997,
-      "delta": -1.408,
-      "n_base": 22,
+      "pair": "FBT / KNSA",
+      "baseline": 0.551,
+      "recent": -1.0,
+      "delta": -1.551,
+      "n_base": 24,
+      "n_recent": 5
+    },
+    {
+      "pair": "ETON / ASND",
+      "baseline": 0.529,
+      "recent": -1.0,
+      "delta": -1.529,
+      "n_base": 24,
       "n_recent": 5
     },
     {
       "pair": "ETON / NBIX",
-      "baseline": 0.545,
-      "recent": -0.844,
-      "delta": -1.389,
+      "baseline": 0.526,
+      "recent": -1.0,
+      "delta": -1.526,
+      "n_base": 24,
+      "n_recent": 5
+    },
+    {
+      "pair": "ASND / LLY",
+      "baseline": 0.502,
+      "recent": -1.0,
+      "delta": -1.502,
+      "n_base": 24,
+      "n_recent": 5
+    },
+    {
+      "pair": "ARKG / ASND",
+      "baseline": 0.468,
+      "recent": -1.0,
+      "delta": -1.468,
       "n_base": 24,
       "n_recent": 5
     },
     {
       "pair": "EXEL / NBIX",
-      "baseline": 0.477,
-      "recent": -0.856,
-      "delta": -1.333,
+      "baseline": 0.461,
+      "recent": -1.0,
+      "delta": -1.461,
       "n_base": 24,
       "n_recent": 5
     },
     {
-      "pair": "CDNA / KNSA",
-      "baseline": 0.29,
-      "recent": -0.997,
-      "delta": -1.287,
-      "n_base": 24,
+      "pair": "NBIX / KRYS",
+      "baseline": 0.448,
+      "recent": -1.0,
+      "delta": -1.448,
+      "n_base": 22,
       "n_recent": 5
     },
     {
-      "pair": "CDNA / RELY",
-      "baseline": 0.31,
-      "recent": -0.975,
-      "delta": -1.285,
-      "n_base": 20,
+      "pair": "ASND / RELY",
+      "baseline": 0.431,
+      "recent": -1.0,
+      "delta": -1.431,
+      "n_base": 21,
       "n_recent": 5
     },
     {
       "pair": "ETON / KNSA",
-      "baseline": 0.438,
-      "recent": -0.841,
-      "delta": -1.279,
-      "n_base": 24,
-      "n_recent": 5
-    },
-    {
-      "pair": "ARKG / KNSA",
-      "baseline": 0.305,
-      "recent": -0.971,
-      "delta": -1.276,
-      "n_base": 24,
-      "n_recent": 5
-    },
-    {
-      "pair": "TRMD / ETON",
-      "baseline": -0.262,
-      "recent": 1.0,
-      "delta": 1.262,
-      "n_base": 24,
-      "n_recent": 5
-    },
-    {
-      "pair": "ASND / NBIX",
-      "baseline": 0.336,
-      "recent": -0.904,
-      "delta": -1.24,
+      "baseline": 0.429,
+      "recent": -1.0,
+      "delta": -1.429,
       "n_base": 24,
       "n_recent": 5
     }
