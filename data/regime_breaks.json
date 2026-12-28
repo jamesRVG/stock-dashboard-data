@@ -1,23 +1,32 @@
 {
-  "date": "2026-12-27",
-  "refreshed": "2026-12-27 19:01",
+  "date": "2026-12-28",
+  "refreshed": "2026-12-28 14:13",
   "recent_days": 5,
   "min_delta": 0.6,
   "macro_pairs": [
     {
-      "pair": "Gold vs 10Y yield",
-      "baseline": 0.073,
-      "recent": -0.746,
-      "delta": -0.819,
-      "flip": false,
+      "pair": "Oil vs S&P",
+      "baseline": 0.419,
+      "recent": -0.988,
+      "delta": -1.407,
+      "flip": true,
       "n_base": 28,
       "n_recent": 5
     },
     {
       "pair": "Gold vs Dollar",
-      "baseline": 0.287,
-      "recent": -0.495,
-      "delta": -0.782,
+      "baseline": 0.253,
+      "recent": -0.655,
+      "delta": -0.908,
+      "flip": false,
+      "n_base": 28,
+      "n_recent": 5
+    },
+    {
+      "pair": "S&P vs VIX",
+      "baseline": -0.124,
+      "recent": -1.0,
+      "delta": -0.876,
       "flip": false,
       "n_base": 28,
       "n_recent": 5
@@ -26,18 +35,26 @@
   "ticker_pairs": [
     {
       "pair": "ASND / KNSA",
-      "baseline": 0.852,
-      "recent": -0.713,
-      "delta": -1.565,
+      "baseline": 0.818,
+      "recent": -0.907,
+      "delta": -1.725,
       "n_base": 24,
       "n_recent": 5
     },
     {
-      "pair": "UCBJF / NBIX",
-      "baseline": -0.518,
-      "recent": 0.923,
-      "delta": 1.441,
+      "pair": "NBIX / UCBJF",
+      "baseline": -0.514,
+      "recent": 0.998,
+      "delta": 1.512,
       "n_base": 24,
+      "n_recent": 5
+    },
+    {
+      "pair": "ASND / RELY",
+      "baseline": 0.435,
+      "recent": -0.991,
+      "delta": -1.426,
+      "n_base": 20,
       "n_recent": 5
     },
     {
@@ -45,79 +62,71 @@
       "baseline": 0.411,
       "recent": -0.997,
       "delta": -1.408,
-      "n_base": 23,
-      "n_recent": 4
-    },
-    {
-      "pair": "TNK / RELY",
-      "baseline": 0.555,
-      "recent": -0.844,
-      "delta": -1.399,
-      "n_base": 19,
+      "n_base": 22,
       "n_recent": 5
     },
     {
-      "pair": "ETON / KNSA",
-      "baseline": 0.457,
-      "recent": -0.92,
-      "delta": -1.377,
+      "pair": "ETON / NBIX",
+      "baseline": 0.545,
+      "recent": -0.844,
+      "delta": -1.389,
+      "n_base": 24,
+      "n_recent": 5
+    },
+    {
+      "pair": "EXEL / NBIX",
+      "baseline": 0.477,
+      "recent": -0.856,
+      "delta": -1.333,
       "n_base": 24,
       "n_recent": 5
     },
     {
       "pair": "CDNA / KNSA",
-      "baseline": 0.367,
-      "recent": -0.989,
-      "delta": -1.356,
+      "baseline": 0.29,
+      "recent": -0.997,
+      "delta": -1.287,
       "n_base": 24,
       "n_recent": 5
     },
     {
-      "pair": "PURR / RELY",
-      "baseline": -0.408,
-      "recent": 0.888,
-      "delta": 1.296,
-      "n_base": 19,
+      "pair": "CDNA / RELY",
+      "baseline": 0.31,
+      "recent": -0.975,
+      "delta": -1.285,
+      "n_base": 20,
       "n_recent": 5
     },
     {
-      "pair": "CMBT / ARKG",
-      "baseline": 0.472,
-      "recent": -0.802,
-      "delta": -1.274,
+      "pair": "ETON / KNSA",
+      "baseline": 0.438,
+      "recent": -0.841,
+      "delta": -1.279,
       "n_base": 24,
       "n_recent": 5
     },
     {
-      "pair": "FRO / RELY",
-      "baseline": 0.482,
-      "recent": -0.787,
-      "delta": -1.269,
-      "n_base": 19,
-      "n_recent": 5
-    },
-    {
-      "pair": "EXEL / KNSA",
-      "baseline": 0.369,
-      "recent": -0.899,
-      "delta": -1.268,
+      "pair": "ARKG / KNSA",
+      "baseline": 0.305,
+      "recent": -0.971,
+      "delta": -1.276,
       "n_base": 24,
       "n_recent": 5
     },
     {
-      "pair": "TEN / RELY",
-      "baseline": 0.427,
-      "recent": -0.832,
-      "delta": -1.259,
-      "n_base": 19,
+      "pair": "TRMD / ETON",
+      "baseline": -0.262,
+      "recent": 1.0,
+      "delta": 1.262,
+      "n_base": 24,
       "n_recent": 5
     },
     {
-      "pair": "DHT / RELY",
-      "baseline": 0.467,
-      "recent": -0.787,
-      "delta": -1.254,
-      "n_base": 19,
+      "pair": "ASND / NBIX",
+      "baseline": 0.336,
+      "recent": -0.904,
+      "delta": -1.24,
+      "n_base": 24,
       "n_recent": 5
     }
   ],
