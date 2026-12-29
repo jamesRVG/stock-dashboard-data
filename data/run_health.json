@@ -2,15 +2,13 @@
   "ai_auth": "no_key",
   "price_history": {
     "grouped_refused": false,
-    "per_ticker_stopped": false,
+    "per_ticker_stopped": true,
     "answered": 364,
-    "grouped": 314,
-    "missing days": 41,
-    "providers list different days": 2,
-    "no dividend record yet": 3,
-    "new dividend": 3
+    "grouped": 320,
+    "missing days": 43,
+    "used without exact dividends": 40
   },
-  "elapsed_seconds": 212.8,
+  "elapsed_seconds": 249.9,
   "fetch_mode": "full",
-  "finished_utc": "2026-12-29T03:40:29Z"
+  "finished_utc": "2026-12-29T14:05:11Z"
 }
