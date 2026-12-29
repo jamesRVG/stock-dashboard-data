@@ -1,153 +1,171 @@
 {
-  "date": "2026-12-28",
-  "refreshed": "2026-12-28 22:55",
+  "date": "2026-12-29",
+  "refreshed": "2026-12-29 01:12",
   "recent_days": 5,
   "min_delta": 0.6,
   "macro_pairs": [
     {
-      "pair": "Oil vs S&P",
-      "baseline": 0.419,
-      "recent": -0.992,
-      "delta": -1.411,
-      "flip": true,
-      "n_base": 28,
-      "n_recent": 5
-    },
-    {
-      "pair": "Gold vs 10Y yield",
-      "baseline": 0.046,
-      "recent": -0.9,
-      "delta": -0.946,
-      "flip": false,
-      "n_base": 28,
-      "n_recent": 5
-    },
-    {
-      "pair": "Gold vs Dollar",
-      "baseline": 0.253,
-      "recent": -0.673,
-      "delta": -0.926,
-      "flip": false,
-      "n_base": 28,
-      "n_recent": 5
-    },
-    {
       "pair": "S&P vs 10Y yield",
-      "baseline": 0.322,
-      "recent": -0.397,
-      "delta": -0.719,
+      "baseline": 0.315,
+      "recent": -1.0,
+      "delta": -1.315,
       "flip": false,
-      "n_base": 28,
+      "n_base": 29,
       "n_recent": 5
     },
     {
       "pair": "S&P vs VIX",
-      "baseline": -0.124,
-      "recent": -0.736,
-      "delta": -0.612,
+      "baseline": -0.147,
+      "recent": 1.0,
+      "delta": 1.147,
       "flip": false,
-      "n_base": 28,
+      "n_base": 29,
+      "n_recent": 5
+    },
+    {
+      "pair": "Gold vs Dollar",
+      "baseline": 0.238,
+      "recent": -0.816,
+      "delta": -1.054,
+      "flip": false,
+      "n_base": 29,
+      "n_recent": 5
+    },
+    {
+      "pair": "S&P vs Gold",
+      "baseline": -0.114,
+      "recent": 0.9,
+      "delta": 1.014,
+      "flip": false,
+      "n_base": 29,
+      "n_recent": 5
+    },
+    {
+      "pair": "Gold vs 10Y yield",
+      "baseline": 0.045,
+      "recent": -0.9,
+      "delta": -0.945,
+      "flip": false,
+      "n_base": 29,
+      "n_recent": 5
+    },
+    {
+      "pair": "Oil vs S&P",
+      "baseline": 0.341,
+      "recent": -0.555,
+      "delta": -0.896,
+      "flip": false,
+      "n_base": 29,
+      "n_recent": 5
+    },
+    {
+      "pair": "Copper vs S&P",
+      "baseline": 0.044,
+      "recent": 0.906,
+      "delta": 0.862,
+      "flip": false,
+      "n_base": 29,
       "n_recent": 5
     }
   ],
   "ticker_pairs": [
     {
-      "pair": "FBT / ASND",
-      "baseline": 0.627,
+      "pair": "INSW / VHT",
+      "baseline": 0.729,
       "recent": -1.0,
-      "delta": -1.627,
-      "n_base": 24,
-      "n_recent": 5
+      "delta": -1.729,
+      "n_base": 16,
+      "n_recent": 4
     },
     {
-      "pair": "KNSA / LLY",
-      "baseline": 0.622,
+      "pair": "FRO / VHT",
+      "baseline": 0.696,
       "recent": -1.0,
-      "delta": -1.622,
-      "n_base": 24,
-      "n_recent": 5
+      "delta": -1.696,
+      "n_base": 16,
+      "n_recent": 4
+    },
+    {
+      "pair": "TEN / VHT",
+      "baseline": 0.623,
+      "recent": -1.0,
+      "delta": -1.623,
+      "n_base": 16,
+      "n_recent": 4
+    },
+    {
+      "pair": "TNK / VHT",
+      "baseline": 0.613,
+      "recent": -1.0,
+      "delta": -1.613,
+      "n_base": 16,
+      "n_recent": 4
+    },
+    {
+      "pair": "CMBT / VHT",
+      "baseline": 0.595,
+      "recent": -1.0,
+      "delta": -1.595,
+      "n_base": 16,
+      "n_recent": 4
     },
     {
       "pair": "LPG / ETON",
       "baseline": -0.557,
-      "recent": 1.0,
-      "delta": 1.557,
+      "recent": 0.919,
+      "delta": 1.476,
       "n_base": 24,
       "n_recent": 5
     },
     {
-      "pair": "FBT / KNSA",
-      "baseline": 0.551,
+      "pair": "STNG / VHT",
+      "baseline": 0.449,
       "recent": -1.0,
-      "delta": -1.551,
+      "delta": -1.449,
+      "n_base": 16,
+      "n_recent": 4
+    },
+    {
+      "pair": "DHT / VHT",
+      "baseline": 0.411,
+      "recent": -1.0,
+      "delta": -1.411,
+      "n_base": 16,
+      "n_recent": 4
+    },
+    {
+      "pair": "ECO / VHT",
+      "baseline": 0.331,
+      "recent": -1.0,
+      "delta": -1.331,
+      "n_base": 16,
+      "n_recent": 4
+    },
+    {
+      "pair": "TRMD / VHT",
+      "baseline": 0.318,
+      "recent": -1.0,
+      "delta": -1.318,
+      "n_base": 16,
+      "n_recent": 4
+    },
+    {
+      "pair": "ETON / REGN",
+      "baseline": -0.286,
+      "recent": 0.994,
+      "delta": 1.28,
       "n_base": 24,
       "n_recent": 5
     },
     {
-      "pair": "ETON / ASND",
-      "baseline": 0.529,
-      "recent": -1.0,
-      "delta": -1.529,
-      "n_base": 24,
-      "n_recent": 5
-    },
-    {
-      "pair": "ETON / NBIX",
-      "baseline": 0.526,
-      "recent": -1.0,
-      "delta": -1.526,
-      "n_base": 24,
-      "n_recent": 5
-    },
-    {
-      "pair": "ASND / LLY",
-      "baseline": 0.502,
-      "recent": -1.0,
-      "delta": -1.502,
-      "n_base": 24,
-      "n_recent": 5
-    },
-    {
-      "pair": "ARKG / ASND",
-      "baseline": 0.468,
-      "recent": -1.0,
-      "delta": -1.468,
-      "n_base": 24,
-      "n_recent": 5
-    },
-    {
-      "pair": "EXEL / NBIX",
-      "baseline": 0.461,
-      "recent": -1.0,
-      "delta": -1.461,
-      "n_base": 24,
-      "n_recent": 5
-    },
-    {
-      "pair": "NBIX / KRYS",
-      "baseline": 0.448,
-      "recent": -1.0,
-      "delta": -1.448,
-      "n_base": 22,
-      "n_recent": 5
-    },
-    {
-      "pair": "ASND / RELY",
-      "baseline": 0.431,
-      "recent": -1.0,
-      "delta": -1.431,
-      "n_base": 21,
-      "n_recent": 5
-    },
-    {
-      "pair": "ETON / KNSA",
-      "baseline": 0.429,
-      "recent": -1.0,
-      "delta": -1.429,
+      "pair": "CMBT / REGN",
+      "baseline": 0.597,
+      "recent": -0.674,
+      "delta": -1.271,
       "n_base": 24,
       "n_recent": 5
     }
   ],
-  "note": "5-day window against a 28-day baseline. A short baseline makes correlation noisy; this is a prompt to look, not a signal to trade.",
-  "baseline_days": 28
+  "note": "5-day window against a 29-day baseline. A short baseline makes correlation noisy; this is a prompt to look, not a signal to trade.",
+  "baseline_days": 29
 }
