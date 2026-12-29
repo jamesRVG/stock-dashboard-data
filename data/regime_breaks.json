@@ -1,68 +1,14 @@
 {
   "date": "2026-12-29",
-  "refreshed": "2026-12-29 14:05",
+  "refreshed": "2026-12-29 20:22",
   "recent_days": 5,
   "min_delta": 0.6,
   "macro_pairs": [
-    {
-      "pair": "S&P vs 10Y yield",
-      "baseline": 0.315,
-      "recent": -1.0,
-      "delta": -1.315,
-      "flip": false,
-      "n_base": 28,
-      "n_recent": 5
-    },
-    {
-      "pair": "S&P vs VIX",
-      "baseline": -0.146,
-      "recent": 1.0,
-      "delta": 1.146,
-      "flip": false,
-      "n_base": 28,
-      "n_recent": 5
-    },
-    {
-      "pair": "Gold vs Dollar",
-      "baseline": 0.239,
-      "recent": -0.815,
-      "delta": -1.054,
-      "flip": false,
-      "n_base": 28,
-      "n_recent": 5
-    },
-    {
-      "pair": "S&P vs Gold",
-      "baseline": -0.112,
-      "recent": 0.9,
-      "delta": 1.012,
-      "flip": false,
-      "n_base": 28,
-      "n_recent": 5
-    },
     {
       "pair": "Gold vs 10Y yield",
       "baseline": 0.047,
       "recent": -0.9,
       "delta": -0.947,
-      "flip": false,
-      "n_base": 28,
-      "n_recent": 5
-    },
-    {
-      "pair": "Oil vs S&P",
-      "baseline": 0.362,
-      "recent": -0.555,
-      "delta": -0.917,
-      "flip": false,
-      "n_base": 28,
-      "n_recent": 5
-    },
-    {
-      "pair": "Copper vs S&P",
-      "baseline": 0.055,
-      "recent": 0.906,
-      "delta": 0.851,
       "flip": false,
       "n_base": 28,
       "n_recent": 5
@@ -94,7 +40,7 @@
       "n_recent": 5
     },
     {
-      "pair": "TRMD / LPG",
+      "pair": "LPG / TRMD",
       "baseline": 0.788,
       "recent": -1.0,
       "delta": -1.788,
