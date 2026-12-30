@@ -1895,7 +1895,9 @@
   "REGN": 2,
   "DBC": 2,
   "FBT": 2,
-  "RDW": 1
+  "RDW": 1,
+  "GH": 1,
+  "VRTX": 1
  },
  "history": [
   {
@@ -2983,14 +2985,14 @@
   "HYDR": 2,
   "RKLB": 2,
   "TFPM": 2,
-  "ESGE": 2,
   "ESML": 2,
   "ARIS": 2,
   "DBC": 2,
   "RING": 2,
   "VTI": 2,
   "VOO": 2,
-  "RDW": 1
+  "RDW": 1,
+  "EMXC": 1
  },
  "watch": {
   "TNEYF": {
@@ -3169,8 +3171,8 @@
    "exchange": "OTC",
    "otc": true,
    "scores": {
-    "hybrid": 8.5,
-    "pe_heavy": 8.42
+    "hybrid": 8.45,
+    "pe_heavy": 8.46
    },
    "gates": {
     "E": true,
@@ -3843,8 +3845,8 @@
    "exchange": "OTC",
    "otc": true,
    "scores": {
-    "hybrid": 7.96,
-    "pe_heavy": 8.21
+    "hybrid": 7.86,
+    "pe_heavy": 8.17
    },
    "gates": {
     "E": true,
@@ -3863,203 +3865,6 @@
    "ret_since_entry": -0.1922,
    "verified": true,
    "verified_pe": 17.4506
-  },
-  "OXY": {
-   "first_seen": "2026-11-20",
-   "entry_price": 53.9,
-   "sector": "Energy",
-   "industry": "Integrated Oil",
-   "name": "OXY",
-   "track": [
-    {
-     "date": "2026-11-20",
-     "price": 53.9
-    },
-    {
-     "date": "2026-11-21",
-     "price": 53.9
-    },
-    {
-     "date": "2026-11-22",
-     "price": 53.9
-    },
-    {
-     "date": "2026-11-23",
-     "price": 53.9
-    },
-    {
-     "date": "2026-11-24",
-     "price": 53.38
-    },
-    {
-     "date": "2026-11-25",
-     "price": 53.95
-    },
-    {
-     "date": "2026-11-26",
-     "price": 53.95
-    },
-    {
-     "date": "2026-11-27",
-     "price": 54.17
-    },
-    {
-     "date": "2026-11-28",
-     "price": 54.17
-    },
-    {
-     "date": "2026-11-29",
-     "price": 54.17
-    },
-    {
-     "date": "2026-11-30",
-     "price": 54.17
-    },
-    {
-     "date": "2026-12-01",
-     "price": 55.13
-    },
-    {
-     "date": "2026-12-02",
-     "price": 56.495
-    },
-    {
-     "date": "2026-12-03",
-     "price": 54.975
-    },
-    {
-     "date": "2026-12-04",
-     "price": 54.605
-    },
-    {
-     "date": "2026-12-05",
-     "price": 54.56
-    },
-    {
-     "date": "2026-12-06",
-     "price": 54.56
-    },
-    {
-     "date": "2026-12-07",
-     "price": 54.56
-    },
-    {
-     "date": "2026-12-08",
-     "price": 54.42
-    },
-    {
-     "date": "2026-12-09",
-     "price": 54.42
-    },
-    {
-     "date": "2026-12-10",
-     "price": 52.58
-    },
-    {
-     "date": "2026-12-11",
-     "price": 52.58
-    },
-    {
-     "date": "2026-12-12",
-     "price": 50.11
-    },
-    {
-     "date": "2026-12-13",
-     "price": 50.11
-    },
-    {
-     "date": "2026-12-14",
-     "price": 50.11
-    },
-    {
-     "date": "2026-12-15",
-     "price": 48.78
-    },
-    {
-     "date": "2026-12-16",
-     "price": 48.34
-    },
-    {
-     "date": "2026-12-17",
-     "price": 49.33
-    },
-    {
-     "date": "2026-12-18",
-     "price": 50.14
-    },
-    {
-     "date": "2026-12-19",
-     "price": 50.14
-    },
-    {
-     "date": "2026-12-20",
-     "price": 50.14
-    },
-    {
-     "date": "2026-12-21",
-     "price": 50.98
-    },
-    {
-     "date": "2026-12-22",
-     "price": 52.52
-    },
-    {
-     "date": "2026-12-23",
-     "price": 52.1
-    },
-    {
-     "date": "2026-12-24",
-     "price": 52.54
-    },
-    {
-     "date": "2026-12-25",
-     "price": 52.54
-    },
-    {
-     "date": "2026-12-26",
-     "price": 52.54
-    },
-    {
-     "date": "2026-12-27",
-     "price": 52.54
-    },
-    {
-     "date": "2026-12-28",
-     "price": 53.06
-    },
-    {
-     "date": "2026-12-29",
-     "price": 53.4799
-    },
-    {
-     "date": "2026-12-30",
-     "price": 53.34
-    }
-   ],
-   "last_seen": "2026-12-30",
-   "exchange": "NYSE",
-   "otc": false,
-   "scores": {
-    "hybrid": 7.69,
-    "pe_heavy": 8.04
-   },
-   "gates": {
-    "E": false,
-    "E2": true
-   },
-   "metrics": {
-    "pe": 12.271942942597494,
-    "roe": 13.093949084682603,
-    "roic": 9.25827012783535,
-    "gross_margin": 43.4075273168758,
-    "pfcf": 8.135956626506024,
-    "de": 0.292296999884165,
-    "rev_growth": -7.908467501490756,
-    "mom12": 33.050636068845094
-   },
-   "ret_since_entry": -0.0104,
-   "verified": true,
-   "verified_pe": 6.5121
   },
   "RAMP": {
    "first_seen": "2026-08-08",
@@ -4374,7 +4179,204 @@
    "verified": true,
    "verified_pe": 14.7611,
    "no_price_since": "2026-11-02",
-   "missed_sweeps": 70
+   "missed_sweeps": 71
+  },
+  "OXY": {
+   "first_seen": "2026-11-20",
+   "entry_price": 53.9,
+   "sector": "Energy",
+   "industry": "Integrated Oil",
+   "name": "OXY",
+   "track": [
+    {
+     "date": "2026-11-20",
+     "price": 53.9
+    },
+    {
+     "date": "2026-11-21",
+     "price": 53.9
+    },
+    {
+     "date": "2026-11-22",
+     "price": 53.9
+    },
+    {
+     "date": "2026-11-23",
+     "price": 53.9
+    },
+    {
+     "date": "2026-11-24",
+     "price": 53.38
+    },
+    {
+     "date": "2026-11-25",
+     "price": 53.95
+    },
+    {
+     "date": "2026-11-26",
+     "price": 53.95
+    },
+    {
+     "date": "2026-11-27",
+     "price": 54.17
+    },
+    {
+     "date": "2026-11-28",
+     "price": 54.17
+    },
+    {
+     "date": "2026-11-29",
+     "price": 54.17
+    },
+    {
+     "date": "2026-11-30",
+     "price": 54.17
+    },
+    {
+     "date": "2026-12-01",
+     "price": 55.13
+    },
+    {
+     "date": "2026-12-02",
+     "price": 56.495
+    },
+    {
+     "date": "2026-12-03",
+     "price": 54.975
+    },
+    {
+     "date": "2026-12-04",
+     "price": 54.605
+    },
+    {
+     "date": "2026-12-05",
+     "price": 54.56
+    },
+    {
+     "date": "2026-12-06",
+     "price": 54.56
+    },
+    {
+     "date": "2026-12-07",
+     "price": 54.56
+    },
+    {
+     "date": "2026-12-08",
+     "price": 54.42
+    },
+    {
+     "date": "2026-12-09",
+     "price": 54.42
+    },
+    {
+     "date": "2026-12-10",
+     "price": 52.58
+    },
+    {
+     "date": "2026-12-11",
+     "price": 52.58
+    },
+    {
+     "date": "2026-12-12",
+     "price": 50.11
+    },
+    {
+     "date": "2026-12-13",
+     "price": 50.11
+    },
+    {
+     "date": "2026-12-14",
+     "price": 50.11
+    },
+    {
+     "date": "2026-12-15",
+     "price": 48.78
+    },
+    {
+     "date": "2026-12-16",
+     "price": 48.34
+    },
+    {
+     "date": "2026-12-17",
+     "price": 49.33
+    },
+    {
+     "date": "2026-12-18",
+     "price": 50.14
+    },
+    {
+     "date": "2026-12-19",
+     "price": 50.14
+    },
+    {
+     "date": "2026-12-20",
+     "price": 50.14
+    },
+    {
+     "date": "2026-12-21",
+     "price": 50.98
+    },
+    {
+     "date": "2026-12-22",
+     "price": 52.52
+    },
+    {
+     "date": "2026-12-23",
+     "price": 52.1
+    },
+    {
+     "date": "2026-12-24",
+     "price": 52.54
+    },
+    {
+     "date": "2026-12-25",
+     "price": 52.54
+    },
+    {
+     "date": "2026-12-26",
+     "price": 52.54
+    },
+    {
+     "date": "2026-12-27",
+     "price": 52.54
+    },
+    {
+     "date": "2026-12-28",
+     "price": 53.06
+    },
+    {
+     "date": "2026-12-29",
+     "price": 53.4799
+    },
+    {
+     "date": "2026-12-30",
+     "price": 53.34
+    }
+   ],
+   "last_seen": "2026-12-30",
+   "exchange": "NYSE",
+   "otc": false,
+   "scores": {
+    "hybrid": 7.57,
+    "pe_heavy": 7.97
+   },
+   "gates": {
+    "E": false,
+    "E2": true
+   },
+   "metrics": {
+    "pe": 12.271942942597494,
+    "roe": 13.093949084682603,
+    "roic": 9.25827012783535,
+    "gross_margin": 43.4075273168758,
+    "pfcf": 8.135956626506024,
+    "de": 0.292296999884165,
+    "rev_growth": -7.908467501490756,
+    "mom12": 33.050636068845094
+   },
+   "ret_since_entry": -0.0104,
+   "verified": true,
+   "verified_pe": 6.5121
   },
   "DAVE": {
    "first_seen": "2026-08-07",
@@ -7862,399 +7864,6 @@
    "verified": true,
    "verified_pe": 22.1108
   },
-  "ILMN": {
-   "first_seen": "2026-08-10",
-   "entry_price": 192.22,
-   "sector": "Healthcare",
-   "industry": "Medical Specialties",
-   "name": "ILMN",
-   "track": [
-    {
-     "date": "2026-09-30",
-     "price": 273.68
-    },
-    {
-     "date": "2026-10-01",
-     "price": 265.72
-    },
-    {
-     "date": "2026-10-02",
-     "price": 273.04
-    },
-    {
-     "date": "2026-10-03",
-     "price": 273.04
-    },
-    {
-     "date": "2026-10-04",
-     "price": 273.04
-    },
-    {
-     "date": "2026-10-05",
-     "price": 293.69
-    },
-    {
-     "date": "2026-10-06",
-     "price": 273.54
-    },
-    {
-     "date": "2026-10-07",
-     "price": 267.76
-    },
-    {
-     "date": "2026-10-08",
-     "price": 264.57
-    },
-    {
-     "date": "2026-10-09",
-     "price": 278.17
-    },
-    {
-     "date": "2026-10-10",
-     "price": 278.17
-    },
-    {
-     "date": "2026-10-11",
-     "price": 278.17
-    },
-    {
-     "date": "2026-10-12",
-     "price": 276.67
-    },
-    {
-     "date": "2026-10-13",
-     "price": 271.175
-    },
-    {
-     "date": "2026-10-14",
-     "price": 271.76
-    },
-    {
-     "date": "2026-10-15",
-     "price": 267.93
-    },
-    {
-     "date": "2026-10-16",
-     "price": 262.54
-    },
-    {
-     "date": "2026-10-18",
-     "price": 262.54
-    },
-    {
-     "date": "2026-10-19",
-     "price": 262.66
-    },
-    {
-     "date": "2026-10-20",
-     "price": 267.93
-    },
-    {
-     "date": "2026-10-21",
-     "price": 282.86
-    },
-    {
-     "date": "2026-10-22",
-     "price": 269.4
-    },
-    {
-     "date": "2026-10-23",
-     "price": 269.42
-    },
-    {
-     "date": "2026-10-25",
-     "price": 269.42
-    },
-    {
-     "date": "2026-10-26",
-     "price": 271.04
-    },
-    {
-     "date": "2026-10-27",
-     "price": 279.47
-    },
-    {
-     "date": "2026-10-28",
-     "price": 288.79
-    },
-    {
-     "date": "2026-10-29",
-     "price": 290.06
-    },
-    {
-     "date": "2026-10-30",
-     "price": 235.99
-    },
-    {
-     "date": "2026-10-31",
-     "price": 235.99
-    },
-    {
-     "date": "2026-11-01",
-     "price": 235.99
-    },
-    {
-     "date": "2026-11-02",
-     "price": 226.58
-    },
-    {
-     "date": "2026-11-03",
-     "price": 238.21
-    },
-    {
-     "date": "2026-11-04",
-     "price": 226.54
-    },
-    {
-     "date": "2026-11-05",
-     "price": 208
-    },
-    {
-     "date": "2026-11-06",
-     "price": 213.13
-    },
-    {
-     "date": "2026-11-07",
-     "price": 213.13
-    },
-    {
-     "date": "2026-11-08",
-     "price": 213.13
-    },
-    {
-     "date": "2026-11-09",
-     "price": 220.78
-    },
-    {
-     "date": "2026-11-10",
-     "price": 214.91
-    },
-    {
-     "date": "2026-11-11",
-     "price": 212.93
-    },
-    {
-     "date": "2026-11-12",
-     "price": 209.55
-    },
-    {
-     "date": "2026-11-13",
-     "price": 207.01
-    },
-    {
-     "date": "2026-11-14",
-     "price": 207.01
-    },
-    {
-     "date": "2026-11-15",
-     "price": 207.01
-    },
-    {
-     "date": "2026-11-16",
-     "price": 198
-    },
-    {
-     "date": "2026-11-17",
-     "price": 202.61
-    },
-    {
-     "date": "2026-11-18",
-     "price": 210.01
-    },
-    {
-     "date": "2026-11-19",
-     "price": 200.655
-    },
-    {
-     "date": "2026-11-20",
-     "price": 192.82
-    },
-    {
-     "date": "2026-11-21",
-     "price": 192.82
-    },
-    {
-     "date": "2026-11-22",
-     "price": 192.82
-    },
-    {
-     "date": "2026-11-23",
-     "price": 192.82
-    },
-    {
-     "date": "2026-11-24",
-     "price": 204.52
-    },
-    {
-     "date": "2026-11-25",
-     "price": 200.39
-    },
-    {
-     "date": "2026-11-26",
-     "price": 200.39
-    },
-    {
-     "date": "2026-11-27",
-     "price": 205.74
-    },
-    {
-     "date": "2026-11-28",
-     "price": 205.74
-    },
-    {
-     "date": "2026-11-29",
-     "price": 205.74
-    },
-    {
-     "date": "2026-11-30",
-     "price": 205.74
-    },
-    {
-     "date": "2026-12-01",
-     "price": 212.99
-    },
-    {
-     "date": "2026-12-02",
-     "price": 216.765
-    },
-    {
-     "date": "2026-12-03",
-     "price": 217.185
-    },
-    {
-     "date": "2026-12-04",
-     "price": 209.88
-    },
-    {
-     "date": "2026-12-05",
-     "price": 210.75
-    },
-    {
-     "date": "2026-12-06",
-     "price": 210.75
-    },
-    {
-     "date": "2026-12-07",
-     "price": 210.75
-    },
-    {
-     "date": "2026-12-08",
-     "price": 215.36
-    },
-    {
-     "date": "2026-12-09",
-     "price": 215.36
-    },
-    {
-     "date": "2026-12-10",
-     "price": 201.6
-    },
-    {
-     "date": "2026-12-11",
-     "price": 201.6
-    },
-    {
-     "date": "2026-12-12",
-     "price": 198.65
-    },
-    {
-     "date": "2026-12-13",
-     "price": 198.65
-    },
-    {
-     "date": "2026-12-14",
-     "price": 198.65
-    },
-    {
-     "date": "2026-12-15",
-     "price": 208.19
-    },
-    {
-     "date": "2026-12-16",
-     "price": 224.83
-    },
-    {
-     "date": "2026-12-17",
-     "price": 230.9
-    },
-    {
-     "date": "2026-12-18",
-     "price": 233.47
-    },
-    {
-     "date": "2026-12-19",
-     "price": 233.47
-    },
-    {
-     "date": "2026-12-20",
-     "price": 233.47
-    },
-    {
-     "date": "2026-12-21",
-     "price": 237.82
-    },
-    {
-     "date": "2026-12-22",
-     "price": 233.085
-    },
-    {
-     "date": "2026-12-23",
-     "price": 231.83
-    },
-    {
-     "date": "2026-12-24",
-     "price": 232.75
-    },
-    {
-     "date": "2026-12-25",
-     "price": 232.75
-    },
-    {
-     "date": "2026-12-26",
-     "price": 232.75
-    },
-    {
-     "date": "2026-12-27",
-     "price": 232.75
-    },
-    {
-     "date": "2026-12-28",
-     "price": 234.18
-    },
-    {
-     "date": "2026-12-29",
-     "price": 234.46
-    },
-    {
-     "date": "2026-12-30",
-     "price": 234.54
-    }
-   ],
-   "last_seen": "2026-12-30",
-   "exchange": "NASDAQ",
-   "otc": false,
-   "scores": {
-    "hybrid": 6.88,
-    "pe_heavy": 5.55
-   },
-   "gates": {
-    "E": false,
-    "E2": true
-   },
-   "metrics": {
-    "pe": 40.29550725882656,
-    "roe": 32.3923271806008,
-    "roic": 19.3429868165118,
-    "gross_margin": 68.2959048877147,
-    "pfcf": 34.17139072847682,
-    "de": 0.7354531001589829,
-    "rev_growth": 5.997666277712952,
-    "mom12": 74.06857651773785
-   },
-   "ret_since_entry": 0.2202,
-   "verified": true,
-   "verified_pe": 34.9204
-  },
   "FBP": {
    "first_seen": "2026-11-26",
    "entry_price": 24.28,
@@ -9213,6 +8822,399 @@
    "ret_since_entry": -0.2805,
    "verified": true,
    "verified_pe": 18.0864
+  },
+  "ILMN": {
+   "first_seen": "2026-08-10",
+   "entry_price": 192.22,
+   "sector": "Healthcare",
+   "industry": "Medical Specialties",
+   "name": "ILMN",
+   "track": [
+    {
+     "date": "2026-09-30",
+     "price": 273.68
+    },
+    {
+     "date": "2026-10-01",
+     "price": 265.72
+    },
+    {
+     "date": "2026-10-02",
+     "price": 273.04
+    },
+    {
+     "date": "2026-10-03",
+     "price": 273.04
+    },
+    {
+     "date": "2026-10-04",
+     "price": 273.04
+    },
+    {
+     "date": "2026-10-05",
+     "price": 293.69
+    },
+    {
+     "date": "2026-10-06",
+     "price": 273.54
+    },
+    {
+     "date": "2026-10-07",
+     "price": 267.76
+    },
+    {
+     "date": "2026-10-08",
+     "price": 264.57
+    },
+    {
+     "date": "2026-10-09",
+     "price": 278.17
+    },
+    {
+     "date": "2026-10-10",
+     "price": 278.17
+    },
+    {
+     "date": "2026-10-11",
+     "price": 278.17
+    },
+    {
+     "date": "2026-10-12",
+     "price": 276.67
+    },
+    {
+     "date": "2026-10-13",
+     "price": 271.175
+    },
+    {
+     "date": "2026-10-14",
+     "price": 271.76
+    },
+    {
+     "date": "2026-10-15",
+     "price": 267.93
+    },
+    {
+     "date": "2026-10-16",
+     "price": 262.54
+    },
+    {
+     "date": "2026-10-18",
+     "price": 262.54
+    },
+    {
+     "date": "2026-10-19",
+     "price": 262.66
+    },
+    {
+     "date": "2026-10-20",
+     "price": 267.93
+    },
+    {
+     "date": "2026-10-21",
+     "price": 282.86
+    },
+    {
+     "date": "2026-10-22",
+     "price": 269.4
+    },
+    {
+     "date": "2026-10-23",
+     "price": 269.42
+    },
+    {
+     "date": "2026-10-25",
+     "price": 269.42
+    },
+    {
+     "date": "2026-10-26",
+     "price": 271.04
+    },
+    {
+     "date": "2026-10-27",
+     "price": 279.47
+    },
+    {
+     "date": "2026-10-28",
+     "price": 288.79
+    },
+    {
+     "date": "2026-10-29",
+     "price": 290.06
+    },
+    {
+     "date": "2026-10-30",
+     "price": 235.99
+    },
+    {
+     "date": "2026-10-31",
+     "price": 235.99
+    },
+    {
+     "date": "2026-11-01",
+     "price": 235.99
+    },
+    {
+     "date": "2026-11-02",
+     "price": 226.58
+    },
+    {
+     "date": "2026-11-03",
+     "price": 238.21
+    },
+    {
+     "date": "2026-11-04",
+     "price": 226.54
+    },
+    {
+     "date": "2026-11-05",
+     "price": 208
+    },
+    {
+     "date": "2026-11-06",
+     "price": 213.13
+    },
+    {
+     "date": "2026-11-07",
+     "price": 213.13
+    },
+    {
+     "date": "2026-11-08",
+     "price": 213.13
+    },
+    {
+     "date": "2026-11-09",
+     "price": 220.78
+    },
+    {
+     "date": "2026-11-10",
+     "price": 214.91
+    },
+    {
+     "date": "2026-11-11",
+     "price": 212.93
+    },
+    {
+     "date": "2026-11-12",
+     "price": 209.55
+    },
+    {
+     "date": "2026-11-13",
+     "price": 207.01
+    },
+    {
+     "date": "2026-11-14",
+     "price": 207.01
+    },
+    {
+     "date": "2026-11-15",
+     "price": 207.01
+    },
+    {
+     "date": "2026-11-16",
+     "price": 198
+    },
+    {
+     "date": "2026-11-17",
+     "price": 202.61
+    },
+    {
+     "date": "2026-11-18",
+     "price": 210.01
+    },
+    {
+     "date": "2026-11-19",
+     "price": 200.655
+    },
+    {
+     "date": "2026-11-20",
+     "price": 192.82
+    },
+    {
+     "date": "2026-11-21",
+     "price": 192.82
+    },
+    {
+     "date": "2026-11-22",
+     "price": 192.82
+    },
+    {
+     "date": "2026-11-23",
+     "price": 192.82
+    },
+    {
+     "date": "2026-11-24",
+     "price": 204.52
+    },
+    {
+     "date": "2026-11-25",
+     "price": 200.39
+    },
+    {
+     "date": "2026-11-26",
+     "price": 200.39
+    },
+    {
+     "date": "2026-11-27",
+     "price": 205.74
+    },
+    {
+     "date": "2026-11-28",
+     "price": 205.74
+    },
+    {
+     "date": "2026-11-29",
+     "price": 205.74
+    },
+    {
+     "date": "2026-11-30",
+     "price": 205.74
+    },
+    {
+     "date": "2026-12-01",
+     "price": 212.99
+    },
+    {
+     "date": "2026-12-02",
+     "price": 216.765
+    },
+    {
+     "date": "2026-12-03",
+     "price": 217.185
+    },
+    {
+     "date": "2026-12-04",
+     "price": 209.88
+    },
+    {
+     "date": "2026-12-05",
+     "price": 210.75
+    },
+    {
+     "date": "2026-12-06",
+     "price": 210.75
+    },
+    {
+     "date": "2026-12-07",
+     "price": 210.75
+    },
+    {
+     "date": "2026-12-08",
+     "price": 215.36
+    },
+    {
+     "date": "2026-12-09",
+     "price": 215.36
+    },
+    {
+     "date": "2026-12-10",
+     "price": 201.6
+    },
+    {
+     "date": "2026-12-11",
+     "price": 201.6
+    },
+    {
+     "date": "2026-12-12",
+     "price": 198.65
+    },
+    {
+     "date": "2026-12-13",
+     "price": 198.65
+    },
+    {
+     "date": "2026-12-14",
+     "price": 198.65
+    },
+    {
+     "date": "2026-12-15",
+     "price": 208.19
+    },
+    {
+     "date": "2026-12-16",
+     "price": 224.83
+    },
+    {
+     "date": "2026-12-17",
+     "price": 230.9
+    },
+    {
+     "date": "2026-12-18",
+     "price": 233.47
+    },
+    {
+     "date": "2026-12-19",
+     "price": 233.47
+    },
+    {
+     "date": "2026-12-20",
+     "price": 233.47
+    },
+    {
+     "date": "2026-12-21",
+     "price": 237.82
+    },
+    {
+     "date": "2026-12-22",
+     "price": 233.085
+    },
+    {
+     "date": "2026-12-23",
+     "price": 231.83
+    },
+    {
+     "date": "2026-12-24",
+     "price": 232.75
+    },
+    {
+     "date": "2026-12-25",
+     "price": 232.75
+    },
+    {
+     "date": "2026-12-26",
+     "price": 232.75
+    },
+    {
+     "date": "2026-12-27",
+     "price": 232.75
+    },
+    {
+     "date": "2026-12-28",
+     "price": 234.18
+    },
+    {
+     "date": "2026-12-29",
+     "price": 234.46
+    },
+    {
+     "date": "2026-12-30",
+     "price": 234.54
+    }
+   ],
+   "last_seen": "2026-12-30",
+   "exchange": "NASDAQ",
+   "otc": false,
+   "scores": {
+    "hybrid": 6.8,
+    "pe_heavy": 5.51
+   },
+   "gates": {
+    "E": false,
+    "E2": true
+   },
+   "metrics": {
+    "pe": 40.29550725882656,
+    "roe": 32.3923271806008,
+    "roic": 19.3429868165118,
+    "gross_margin": 68.2959048877147,
+    "pfcf": 34.17139072847682,
+    "de": 0.7354531001589829,
+    "rev_growth": 5.997666277712952,
+    "mom12": 74.06857651773785
+   },
+   "ret_since_entry": 0.2202,
+   "verified": true,
+   "verified_pe": 34.9204
   },
   "NXPI": {
    "first_seen": "2026-10-28",
@@ -10558,6 +10560,43 @@
    "verified": true,
    "verified_pe": 54.9705
   },
+  "TTC": {
+   "first_seen": "2026-12-30",
+   "entry_price": 91.79,
+   "sector": "Industrials",
+   "industry": "Trucks/Construction/Farm Machinery",
+   "name": "TTC",
+   "track": [
+    {
+     "date": "2026-12-30",
+     "price": 91.79
+    }
+   ],
+   "last_seen": "2026-12-30",
+   "exchange": "NYSE",
+   "otc": false,
+   "scores": {
+    "hybrid": 6.76,
+    "pe_heavy": 6.6
+   },
+   "gates": {
+    "E": true,
+    "E2": true
+   },
+   "metrics": {
+    "pe": 22.953812298382058,
+    "roe": 27.650198832085405,
+    "roic": 16.283387484704,
+    "gross_margin": 33.9499052484139,
+    "pfcf": 13.783718616769304,
+    "de": 0.782585949177877,
+    "rev_growth": 7.671494156002573,
+    "mom12": 15.677378701953387
+   },
+   "ret_since_entry": 0.0,
+   "verified": true,
+   "verified_pe": 23.5416
+  },
   "GPRE": {
    "first_seen": "2026-09-08",
    "entry_price": 15.93,
@@ -11219,7 +11258,7 @@
    "ret_since_entry": -0.0416,
    "verified": true,
    "verified_pe": 25.4177,
-   "missed_sweeps": 64,
+   "missed_sweeps": 65,
    "no_price_since": "2026-12-06"
   },
   "NTCT": {
@@ -12554,67 +12593,6 @@
    "verified": true,
    "verified_pe": 8.8506
   },
-  "CRLFF": {
-   "first_seen": "2026-12-24",
-   "entry_price": 7.755,
-   "sector": "Energy",
-   "industry": "Oil & Gas Production",
-   "name": "CRLFF",
-   "track": [
-    {
-     "date": "2026-12-24",
-     "price": 7.77
-    },
-    {
-     "date": "2026-12-25",
-     "price": 7.77
-    },
-    {
-     "date": "2026-12-26",
-     "price": 7.77
-    },
-    {
-     "date": "2026-12-27",
-     "price": 7.77
-    },
-    {
-     "date": "2026-12-28",
-     "price": 7.78
-    },
-    {
-     "date": "2026-12-29",
-     "price": 7.7875
-    },
-    {
-     "date": "2026-12-30",
-     "price": 7.7875
-    }
-   ],
-   "last_seen": "2026-12-30",
-   "exchange": "OTC",
-   "otc": true,
-   "scores": {
-    "hybrid": 6.69,
-    "pe_heavy": 6.83
-   },
-   "gates": {
-    "E": true,
-    "E2": true
-   },
-   "metrics": {
-    "pe": 18.89989115361562,
-    "roe": 11.3740331669925,
-    "roic": 9.69789602537484,
-    "gross_margin": 42.2912389865735,
-    "pfcf": 17.183643720419084,
-    "de": 0.115048688786634,
-    "rev_growth": 35.993249382908395,
-    "mom12": 22.16728768698065
-   },
-   "ret_since_entry": 0.0042,
-   "verified": true,
-   "verified_pe": 18.3572
-  },
   "PEGA": {
    "first_seen": "2026-08-08",
    "entry_price": 32.74,
@@ -13008,6 +12986,67 @@
    "verified": true,
    "verified_pe": 16.3905
   },
+  "CRLFF": {
+   "first_seen": "2026-12-24",
+   "entry_price": 7.755,
+   "sector": "Energy",
+   "industry": "Oil & Gas Production",
+   "name": "CRLFF",
+   "track": [
+    {
+     "date": "2026-12-24",
+     "price": 7.77
+    },
+    {
+     "date": "2026-12-25",
+     "price": 7.77
+    },
+    {
+     "date": "2026-12-26",
+     "price": 7.77
+    },
+    {
+     "date": "2026-12-27",
+     "price": 7.77
+    },
+    {
+     "date": "2026-12-28",
+     "price": 7.78
+    },
+    {
+     "date": "2026-12-29",
+     "price": 7.7875
+    },
+    {
+     "date": "2026-12-30",
+     "price": 7.7875
+    }
+   ],
+   "last_seen": "2026-12-30",
+   "exchange": "OTC",
+   "otc": true,
+   "scores": {
+    "hybrid": 6.67,
+    "pe_heavy": 6.94
+   },
+   "gates": {
+    "E": true,
+    "E2": true
+   },
+   "metrics": {
+    "pe": 18.89989115361562,
+    "roe": 11.3740331669925,
+    "roic": 9.69789602537484,
+    "gross_margin": 42.2912389865735,
+    "pfcf": 17.183643720419084,
+    "de": 0.115048688786634,
+    "rev_growth": 35.993249382908395,
+    "mom12": 22.16728768698065
+   },
+   "ret_since_entry": 0.0042,
+   "verified": true,
+   "verified_pe": 18.3572
+  },
   "WSM": {
    "first_seen": "2026-08-24",
    "entry_price": 237.77,
@@ -13400,87 +13439,6 @@
    "ret_since_entry": -0.2634,
    "verified": true,
    "verified_pe": 26.5178
-  },
-  "WFRD": {
-   "first_seen": "2026-12-19",
-   "entry_price": 81.92,
-   "sector": "Energy",
-   "industry": "Oil & Gas Production",
-   "name": "WFRD",
-   "track": [
-    {
-     "date": "2026-12-19",
-     "price": 81.92
-    },
-    {
-     "date": "2026-12-20",
-     "price": 81.92
-    },
-    {
-     "date": "2026-12-21",
-     "price": 82.47
-    },
-    {
-     "date": "2026-12-22",
-     "price": 84.395
-    },
-    {
-     "date": "2026-12-23",
-     "price": 83.955
-    },
-    {
-     "date": "2026-12-24",
-     "price": 85.29
-    },
-    {
-     "date": "2026-12-25",
-     "price": 85.29
-    },
-    {
-     "date": "2026-12-26",
-     "price": 85.29
-    },
-    {
-     "date": "2026-12-27",
-     "price": 85.29
-    },
-    {
-     "date": "2026-12-28",
-     "price": 85.3
-    },
-    {
-     "date": "2026-12-29",
-     "price": 85.37
-    },
-    {
-     "date": "2026-12-30",
-     "price": 85.61
-    }
-   ],
-   "last_seen": "2026-12-30",
-   "exchange": "NASDAQ",
-   "otc": false,
-   "scores": {
-    "hybrid": 6.65,
-    "pe_heavy": 7.3
-   },
-   "gates": {
-    "E": false,
-    "E2": true
-   },
-   "metrics": {
-    "pe": 15.28340623047398,
-    "roe": 23.037542662116,
-    "roic": 12.646370023419202,
-    "gross_margin": 29.494561740243103,
-    "pfcf": 10.675374784110536,
-    "de": 0.832310838445808,
-    "rev_growth": -5.653923541247485,
-    "mom12": 9.489704565801256
-   },
-   "ret_since_entry": 0.045,
-   "verified": true,
-   "verified_pe": 14.2545
   },
   "PIPR": {
    "first_seen": "2026-08-07",
@@ -14421,82 +14379,123 @@
    "verified": true,
    "verified_pe": 26.2562
   },
-  "EXE": {
-   "first_seen": "2026-12-20",
-   "entry_price": 83,
-   "sector": "Energy",
-   "industry": "Integrated Oil",
-   "name": "EXE",
+  "RMD": {
+   "first_seen": "2026-12-30",
+   "entry_price": 239.62,
+   "sector": "Healthcare",
+   "industry": "Medical Specialties",
+   "name": "RMD",
    "track": [
     {
-     "date": "2026-12-20",
-     "price": 83
-    },
-    {
-     "date": "2026-12-21",
-     "price": 81.83
-    },
-    {
-     "date": "2026-12-22",
-     "price": 85.36
-    },
-    {
-     "date": "2026-12-23",
-     "price": 85.05
-    },
-    {
-     "date": "2026-12-24",
-     "price": 86.14
-    },
-    {
-     "date": "2026-12-25",
-     "price": 86.14
-    },
-    {
-     "date": "2026-12-26",
-     "price": 86.14
-    },
-    {
-     "date": "2026-12-27",
-     "price": 86.14
-    },
-    {
-     "date": "2026-12-28",
-     "price": 82.36
-    },
-    {
-     "date": "2026-12-29",
-     "price": 83.77
-    },
-    {
      "date": "2026-12-30",
-     "price": 84.12
+     "price": 239.62
     }
    ],
    "last_seen": "2026-12-30",
-   "exchange": "NASDAQ",
+   "exchange": "NYSE",
    "otc": false,
    "scores": {
     "hybrid": 6.58,
-    "pe_heavy": 7.7
+    "pe_heavy": 6.68
    },
    "gates": {
     "E": true,
     "E2": false
    },
    "metrics": {
-    "pe": 7.286397339061742,
-    "roe": 14.624169986719801,
-    "roic": 11.6425611097014,
-    "gross_margin": 49.0182382615444,
-    "pfcf": 7.936975456026059,
-    "de": 0.23948717948717899,
-    "rev_growth": 19.64899247841025,
-    "mom12": -23.61060661096985
+    "pe": 21.821725193064257,
+    "roe": 26.4011280513622,
+    "roic": 24.4266782618402,
+    "gross_margin": 60.4948998504189,
+    "pfcf": 21.359179933742315,
+    "de": 0.102658006721937,
+    "rev_growth": 9.04011488568494,
+    "mom12": -1.7950819672131129
    },
-   "ret_since_entry": 0.0135,
+   "ret_since_entry": 0.0,
    "verified": true,
-   "verified_pe": 6.9631
+   "verified_pe": 21.2985
+  },
+  "WFRD": {
+   "first_seen": "2026-12-19",
+   "entry_price": 81.92,
+   "sector": "Energy",
+   "industry": "Oil & Gas Production",
+   "name": "WFRD",
+   "track": [
+    {
+     "date": "2026-12-19",
+     "price": 81.92
+    },
+    {
+     "date": "2026-12-20",
+     "price": 81.92
+    },
+    {
+     "date": "2026-12-21",
+     "price": 82.47
+    },
+    {
+     "date": "2026-12-22",
+     "price": 84.395
+    },
+    {
+     "date": "2026-12-23",
+     "price": 83.955
+    },
+    {
+     "date": "2026-12-24",
+     "price": 85.29
+    },
+    {
+     "date": "2026-12-25",
+     "price": 85.29
+    },
+    {
+     "date": "2026-12-26",
+     "price": 85.29
+    },
+    {
+     "date": "2026-12-27",
+     "price": 85.29
+    },
+    {
+     "date": "2026-12-28",
+     "price": 85.3
+    },
+    {
+     "date": "2026-12-29",
+     "price": 85.37
+    },
+    {
+     "date": "2026-12-30",
+     "price": 85.61
+    }
+   ],
+   "last_seen": "2026-12-30",
+   "exchange": "NASDAQ",
+   "otc": false,
+   "scores": {
+    "hybrid": 6.57,
+    "pe_heavy": 7.28
+   },
+   "gates": {
+    "E": false,
+    "E2": true
+   },
+   "metrics": {
+    "pe": 15.28340623047398,
+    "roe": 23.037542662116,
+    "roic": 12.646370023419202,
+    "gross_margin": 29.494561740243103,
+    "pfcf": 10.675374784110536,
+    "de": 0.832310838445808,
+    "rev_growth": -5.653923541247485,
+    "mom12": 9.489704565801256
+   },
+   "ret_since_entry": 0.045,
+   "verified": true,
+   "verified_pe": 14.2545
   },
   "MGNI": {
    "first_seen": "2026-09-23",
@@ -15248,47 +15247,6 @@
    "ret_since_entry": 0.012,
    "verified": true,
    "verified_pe": 9.1718
-  },
-  "FLOC": {
-   "first_seen": "2026-12-29",
-   "entry_price": 23.175,
-   "sector": "Energy",
-   "industry": "Oilfield Services/Equipment",
-   "name": "FLOC",
-   "track": [
-    {
-     "date": "2026-12-29",
-     "price": 23.175
-    },
-    {
-     "date": "2026-12-30",
-     "price": 23.23
-    }
-   ],
-   "last_seen": "2026-12-30",
-   "exchange": "NYSE",
-   "otc": false,
-   "scores": {
-    "hybrid": 6.56,
-    "pe_heavy": 6.37
-   },
-   "gates": {
-    "E": true,
-    "E2": false
-   },
-   "metrics": {
-    "pe": 21.123942893516414,
-    "roe": 12.5049631526818,
-    "roic": 7.38068673092362,
-    "gross_margin": 32.8355658526626,
-    "pfcf": 8.935013360851984,
-    "de": 0.7600595824828971,
-    "rev_growth": 20.404168876645127,
-    "mom12": 27.988980716253455
-   },
-   "ret_since_entry": 0.0024,
-   "verified": true,
-   "verified_pe": 36.3011
   },
   "CRM": {
    "first_seen": "2026-10-05",
@@ -18021,181 +17979,6 @@
    "verified": true,
    "verified_pe": 21.6059
   },
-  "LIVN": {
-   "first_seen": "2026-12-16",
-   "entry_price": 96.75,
-   "sector": "Healthcare",
-   "industry": "Medical Specialties",
-   "name": "LIVN",
-   "track": [
-    {
-     "date": "2026-12-16",
-     "price": 96.75
-    },
-    {
-     "date": "2026-12-17",
-     "price": 97.89
-    },
-    {
-     "date": "2026-12-18",
-     "price": 97.15
-    },
-    {
-     "date": "2026-12-19",
-     "price": 97.15
-    },
-    {
-     "date": "2026-12-20",
-     "price": 97.15
-    },
-    {
-     "date": "2026-12-21",
-     "price": 95.47
-    },
-    {
-     "date": "2026-12-22",
-     "price": 96.5
-    },
-    {
-     "date": "2026-12-23",
-     "price": 97.21
-    },
-    {
-     "date": "2026-12-24",
-     "price": 96.04
-    },
-    {
-     "date": "2026-12-25",
-     "price": 96.04
-    },
-    {
-     "date": "2026-12-26",
-     "price": 96.04
-    },
-    {
-     "date": "2026-12-27",
-     "price": 96.04
-    },
-    {
-     "date": "2026-12-28",
-     "price": 96.16
-    },
-    {
-     "date": "2026-12-29",
-     "price": 96.11
-    },
-    {
-     "date": "2026-12-30",
-     "price": 96.12
-    }
-   ],
-   "last_seen": "2026-12-30",
-   "exchange": "NASDAQ",
-   "otc": false,
-   "scores": {
-    "hybrid": 6.49,
-    "pe_heavy": 5.72
-   },
-   "gates": {
-    "E": true,
-    "E2": false
-   },
-   "metrics": {
-    "pe": 27.60244665881745,
-    "roe": 15.5020695441152,
-    "roic": 12.0075519194462,
-    "gross_margin": 68.191304890261,
-    "pfcf": 42.739453250346855,
-    "de": 0.260242363551157,
-    "rev_growth": 11.71007878825619,
-    "mom12": 52.61987932677042
-   },
-   "ret_since_entry": -0.0065,
-   "verified": true,
-   "verified_pe": 27.4306
-  },
-  "INSP": {
-   "first_seen": "2026-12-28",
-   "entry_price": 54.23,
-   "sector": "Healthcare",
-   "industry": "Medical Specialties",
-   "name": "INSP",
-   "track": [
-    {
-     "date": "2026-12-28",
-     "price": 53.14
-    },
-    {
-     "date": "2026-12-29",
-     "price": 54.635
-    },
-    {
-     "date": "2026-12-30",
-     "price": 54.64
-    }
-   ],
-   "last_seen": "2026-12-30",
-   "exchange": "NYSE",
-   "otc": false,
-   "scores": {
-    "hybrid": 6.49,
-    "pe_heavy": 7.16
-   },
-   "gates": {
-    "E": false,
-    "E2": false
-   },
-   "metrics": {
-    "pe": 15.949559227041858,
-    "roe": 13.4880665644843,
-    "roic": 12.976173757764201,
-    "gross_margin": 86.1850350082185,
-    "pfcf": 16.148044635501797,
-    "de": 0.0345982642218565,
-    "rev_growth": -0.19102175110069772,
-    "mom12": -43.20756678099989
-   },
-   "ret_since_entry": 0.0076,
-   "verified": true,
-   "verified_pe": 15.5967
-  },
-  "NESR": {
-   "first_seen": "2026-12-30",
-   "entry_price": 21.61,
-   "sector": "Energy",
-   "industry": "Oilfield Services/Equipment",
-   "name": "NESR",
-   "track": [
-    {
-     "date": "2026-12-30",
-     "price": 21.61
-    }
-   ],
-   "last_seen": "2026-12-30",
-   "exchange": "NASDAQ",
-   "otc": false,
-   "scores": {
-    "hybrid": 6.49,
-    "pe_heavy": 6.39
-   },
-   "gates": {
-    "E": true,
-    "E2": false
-   },
-   "metrics": {
-    "pe": 20.2663415549095,
-    "roe": 10.7989823082278,
-    "roic": 9.05053899981977,
-    "gross_margin": 12.711963135656902,
-    "pfcf": 15.464120726635935,
-    "de": 0.27037583960967104,
-    "rev_growth": 44.02304274156004,
-    "mom12": 42.546174142480204
-   },
-   "ret_since_entry": 0.0,
-   "verified": true,
-   "verified_pe": 20.0857
-  },
   "ABUS": {
    "first_seen": "2026-09-16",
    "entry_price": 5.05,
@@ -18982,6 +18765,83 @@
    "verified": true,
    "verified_pe": 28.3511
   },
+  "EXE": {
+   "first_seen": "2026-12-20",
+   "entry_price": 83,
+   "sector": "Energy",
+   "industry": "Integrated Oil",
+   "name": "EXE",
+   "track": [
+    {
+     "date": "2026-12-20",
+     "price": 83
+    },
+    {
+     "date": "2026-12-21",
+     "price": 81.83
+    },
+    {
+     "date": "2026-12-22",
+     "price": 85.36
+    },
+    {
+     "date": "2026-12-23",
+     "price": 85.05
+    },
+    {
+     "date": "2026-12-24",
+     "price": 86.14
+    },
+    {
+     "date": "2026-12-25",
+     "price": 86.14
+    },
+    {
+     "date": "2026-12-26",
+     "price": 86.14
+    },
+    {
+     "date": "2026-12-27",
+     "price": 86.14
+    },
+    {
+     "date": "2026-12-28",
+     "price": 82.36
+    },
+    {
+     "date": "2026-12-29",
+     "price": 83.77
+    },
+    {
+     "date": "2026-12-30",
+     "price": 84.12
+    }
+   ],
+   "last_seen": "2026-12-30",
+   "exchange": "NASDAQ",
+   "otc": false,
+   "scores": {
+    "hybrid": 6.47,
+    "pe_heavy": 7.59
+   },
+   "gates": {
+    "E": true,
+    "E2": false
+   },
+   "metrics": {
+    "pe": 7.286397339061742,
+    "roe": 14.624169986719801,
+    "roic": 11.6425611097014,
+    "gross_margin": 49.0182382615444,
+    "pfcf": 7.936975456026059,
+    "de": 0.23948717948717899,
+    "rev_growth": 19.64899247841025,
+    "mom12": -23.61060661096985
+   },
+   "ret_since_entry": 0.0135,
+   "verified": true,
+   "verified_pe": 6.9631
+  },
   "OLED": {
    "first_seen": "2026-12-21",
    "entry_price": 74.84,
@@ -19054,80 +18914,6 @@
    "ret_since_entry": -0.0076,
    "verified": true,
    "verified_pe": 14.3757
-  },
-  "CCEP": {
-   "first_seen": "2026-12-30",
-   "entry_price": 116.91,
-   "sector": "Consumer Defensive",
-   "industry": "Beverages: Non-Alcoholic",
-   "name": "CCEP",
-   "track": [
-    {
-     "date": "2026-12-30",
-     "price": 116.91
-    }
-   ],
-   "last_seen": "2026-12-30",
-   "exchange": "NASDAQ",
-   "otc": false,
-   "scores": {
-    "hybrid": 6.42,
-    "pe_heavy": 6.13
-   },
-   "gates": {
-    "E": true,
-    "E2": true
-   },
-   "metrics": {
-    "pe": 22.586066998956763,
-    "roe": 24.6514685694207,
-    "roic": 10.9884251363648,
-    "gross_margin": 34.953841819973,
-    "pfcf": 21.172907165880073,
-    "de": 1.47245711524523,
-    "rev_growth": 9.674549570061593,
-    "mom12": 27.255905083269827
-   },
-   "ret_since_entry": 0.0,
-   "verified": true,
-   "verified_pe": 23.9864
-  },
-  "AROC": {
-   "first_seen": "2026-12-30",
-   "entry_price": 28.43,
-   "sector": "Energy",
-   "industry": "Oilfield Services/Equipment",
-   "name": "AROC",
-   "track": [
-    {
-     "date": "2026-12-30",
-     "price": 28.43
-    }
-   ],
-   "last_seen": "2026-12-30",
-   "exchange": "NYSE",
-   "otc": false,
-   "scores": {
-    "hybrid": 6.42,
-    "pe_heavy": 7.08
-   },
-   "gates": {
-    "E": true,
-    "E2": true
-   },
-   "metrics": {
-    "pe": 14.669005727258655,
-    "roe": 22.3935531593506,
-    "roic": 8.51356141635305,
-    "gross_margin": 48.6484929556049,
-    "pfcf": 16.410460328154723,
-    "de": 1.47205368156424,
-    "rev_growth": 3.7332862688747124,
-    "mom12": 10.023219814241486
-   },
-   "ret_since_entry": 0.0,
-   "verified": true,
-   "verified_pe": 14.6183
   },
   "APP": {
    "first_seen": "2026-10-27",
@@ -20348,6 +20134,121 @@
    "ret_since_entry": 0.2346,
    "verified": true,
    "verified_pe": 13.8
+  },
+  "NESR": {
+   "first_seen": "2026-12-30",
+   "entry_price": 21.61,
+   "sector": "Energy",
+   "industry": "Oilfield Services/Equipment",
+   "name": "NESR",
+   "track": [
+    {
+     "date": "2026-12-30",
+     "price": 21.61
+    }
+   ],
+   "last_seen": "2026-12-30",
+   "exchange": "NASDAQ",
+   "otc": false,
+   "scores": {
+    "hybrid": 6.36,
+    "pe_heavy": 6.57
+   },
+   "gates": {
+    "E": true,
+    "E2": false
+   },
+   "metrics": {
+    "pe": 20.2663415549095,
+    "roe": 10.7989823082278,
+    "roic": 9.05053899981977,
+    "gross_margin": 12.711963135656902,
+    "pfcf": 15.464120726635935,
+    "de": 0.27037583960967104,
+    "rev_growth": 44.02304274156004,
+    "mom12": 42.546174142480204
+   },
+   "ret_since_entry": 0.0,
+   "verified": true,
+   "verified_pe": 20.0857
+  },
+  "AROC": {
+   "first_seen": "2026-12-30",
+   "entry_price": 28.43,
+   "sector": "Energy",
+   "industry": "Oilfield Services/Equipment",
+   "name": "AROC",
+   "track": [
+    {
+     "date": "2026-12-30",
+     "price": 28.43
+    }
+   ],
+   "last_seen": "2026-12-30",
+   "exchange": "NYSE",
+   "otc": false,
+   "scores": {
+    "hybrid": 6.36,
+    "pe_heavy": 7.07
+   },
+   "gates": {
+    "E": true,
+    "E2": true
+   },
+   "metrics": {
+    "pe": 14.669005727258655,
+    "roe": 22.3935531593506,
+    "roic": 8.51356141635305,
+    "gross_margin": 48.6484929556049,
+    "pfcf": 16.410460328154723,
+    "de": 1.47205368156424,
+    "rev_growth": 3.7332862688747124,
+    "mom12": 10.023219814241486
+   },
+   "ret_since_entry": 0.0,
+   "verified": true,
+   "verified_pe": 14.6183
+  },
+  "FLOC": {
+   "first_seen": "2026-12-29",
+   "entry_price": 23.175,
+   "sector": "Energy",
+   "industry": "Oilfield Services/Equipment",
+   "name": "FLOC",
+   "track": [
+    {
+     "date": "2026-12-29",
+     "price": 23.175
+    },
+    {
+     "date": "2026-12-30",
+     "price": 23.23
+    }
+   ],
+   "last_seen": "2026-12-30",
+   "exchange": "NYSE",
+   "otc": false,
+   "scores": {
+    "hybrid": 6.35,
+    "pe_heavy": 6.47
+   },
+   "gates": {
+    "E": true,
+    "E2": false
+   },
+   "metrics": {
+    "pe": 21.123942893516414,
+    "roe": 12.5049631526818,
+    "roic": 7.38068673092362,
+    "gross_margin": 32.8355658526626,
+    "pfcf": 8.935013360851984,
+    "de": 0.7600595824828971,
+    "rev_growth": 20.404168876645127,
+    "mom12": 27.988980716253455
+   },
+   "ret_since_entry": 0.0024,
+   "verified": true,
+   "verified_pe": 36.3011
   }
  },
  "_promote_streak": {
@@ -20401,16 +20302,15 @@
   "BPOP": 0,
   "FFBC": 0,
   "BKE": 0,
-  "LIVN": 0,
   "WFRD": 0,
   "EXE": 0,
   "OLED": 0,
   "CRLFF": 0,
-  "INSP": 0,
   "FLOC": 0,
   "NESR": 0,
-  "CCEP": 0,
-  "AROC": 0
+  "AROC": 0,
+  "TTC": 0,
+  "RMD": 0
  },
  "promoted": [
   {
@@ -21166,7 +21066,9 @@
   "REGN": "2026-12-30",
   "DBC": "2026-12-30",
   "FBT": "2026-12-30",
-  "RDW": "2026-12-30"
+  "RDW": "2026-12-30",
+  "GH": "2026-12-30",
+  "VRTX": "2026-12-30"
  },
  "_weak_streak_day": {
   "BABA": "2026-08-08",
@@ -21457,14 +21359,14 @@
   "HYDR": "2026-12-30",
   "RKLB": "2026-12-30",
   "TFPM": "2026-12-30",
-  "ESGE": "2026-12-30",
   "ESML": "2026-12-30",
   "ARIS": "2026-12-30",
   "DBC": "2026-12-30",
   "RING": "2026-12-30",
   "VTI": "2026-12-30",
   "VOO": "2026-12-30",
-  "RDW": "2026-12-30"
+  "RDW": "2026-12-30",
+  "EMXC": "2026-12-30"
  },
  "user_requested": {
   "IONQ": {
