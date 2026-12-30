@@ -1,14 +1,14 @@
 {
-  "date": "2026-12-29",
-  "refreshed": "2026-12-29 20:22",
+  "date": "2026-12-30",
+  "refreshed": "2026-12-30 01:58",
   "recent_days": 5,
   "min_delta": 0.6,
   "macro_pairs": [
     {
-      "pair": "Gold vs 10Y yield",
-      "baseline": 0.047,
-      "recent": -0.9,
-      "delta": -0.947,
+      "pair": "S&P vs 10Y yield",
+      "baseline": 0.421,
+      "recent": -0.199,
+      "delta": -0.62,
       "flip": false,
       "n_base": 28,
       "n_recent": 5
@@ -16,99 +16,99 @@
   ],
   "ticker_pairs": [
     {
-      "pair": "LPG / STNG",
-      "baseline": 0.817,
-      "recent": -1.0,
-      "delta": -1.817,
+      "pair": "TNK / RELY",
+      "baseline": 0.354,
+      "recent": -0.896,
+      "delta": -1.25,
+      "n_base": 22,
+      "n_recent": 5
+    },
+    {
+      "pair": "CMBT / RELY",
+      "baseline": 0.427,
+      "recent": -0.783,
+      "delta": -1.21,
+      "n_base": 22,
+      "n_recent": 5
+    },
+    {
+      "pair": "STNG / RELY",
+      "baseline": 0.285,
+      "recent": -0.92,
+      "delta": -1.205,
+      "n_base": 22,
+      "n_recent": 5
+    },
+    {
+      "pair": "ETON / UCBJF",
+      "baseline": -0.443,
+      "recent": 0.698,
+      "delta": 1.141,
       "n_base": 24,
       "n_recent": 5
     },
     {
-      "pair": "ECO / LPG",
-      "baseline": 0.799,
-      "recent": -1.0,
-      "delta": -1.799,
+      "pair": "CDNA / UCBJF",
+      "baseline": -0.148,
+      "recent": 0.983,
+      "delta": 1.131,
       "n_base": 24,
       "n_recent": 5
     },
     {
-      "pair": "INSW / LPG",
-      "baseline": 0.791,
+      "pair": "TRMD / RELY",
+      "baseline": 0.101,
       "recent": -1.0,
-      "delta": -1.791,
+      "delta": -1.101,
+      "n_base": 22,
+      "n_recent": 5
+    },
+    {
+      "pair": "DHT / RELY",
+      "baseline": 0.239,
+      "recent": -0.86,
+      "delta": -1.099,
+      "n_base": 22,
+      "n_recent": 5
+    },
+    {
+      "pair": "FRO / RELY",
+      "baseline": 0.306,
+      "recent": -0.792,
+      "delta": -1.098,
+      "n_base": 22,
+      "n_recent": 5
+    },
+    {
+      "pair": "LPG / KNSA",
+      "baseline": -0.131,
+      "recent": 0.945,
+      "delta": 1.076,
       "n_base": 24,
       "n_recent": 5
     },
     {
-      "pair": "LPG / TRMD",
-      "baseline": 0.788,
-      "recent": -1.0,
-      "delta": -1.788,
+      "pair": "UCBJF / REGN",
+      "baseline": -0.073,
+      "recent": 0.999,
+      "delta": 1.072,
       "n_base": 24,
       "n_recent": 5
     },
     {
-      "pair": "TEN / LPG",
-      "baseline": 0.758,
-      "recent": -1.0,
-      "delta": -1.758,
+      "pair": "EXEL / UCBJF",
+      "baseline": -0.381,
+      "recent": 0.688,
+      "delta": 1.069,
       "n_base": 24,
       "n_recent": 5
     },
     {
-      "pair": "TNK / LPG",
-      "baseline": 0.756,
-      "recent": -1.0,
-      "delta": -1.756,
-      "n_base": 24,
-      "n_recent": 5
-    },
-    {
-      "pair": "LPG / CMBT",
-      "baseline": 0.742,
-      "recent": -1.0,
-      "delta": -1.742,
-      "n_base": 24,
-      "n_recent": 5
-    },
-    {
-      "pair": "INSW / VHT",
-      "baseline": 0.733,
-      "recent": -1.0,
-      "delta": -1.733,
-      "n_base": 15,
-      "n_recent": 5
-    },
-    {
-      "pair": "FRO / LPG",
-      "baseline": 0.727,
-      "recent": -1.0,
-      "delta": -1.727,
-      "n_base": 24,
-      "n_recent": 5
-    },
-    {
-      "pair": "DHT / LPG",
-      "baseline": 0.722,
-      "recent": -1.0,
-      "delta": -1.722,
-      "n_base": 24,
-      "n_recent": 5
-    },
-    {
-      "pair": "FRO / VHT",
-      "baseline": 0.698,
-      "recent": -1.0,
-      "delta": -1.698,
-      "n_base": 15,
-      "n_recent": 5
-    },
-    {
-      "pair": "TEN / VHT",
-      "baseline": 0.624,
-      "recent": -1.0,
-      "delta": -1.624,
-      "n_base": 15,
+      "pair": "ECO / RELY",
+      "baseline": 0.184,
+      "recent": -0.875,
+      "delta": -1.059,
+      "n_base": 22,
       "n_recent": 5
     }
   ],
