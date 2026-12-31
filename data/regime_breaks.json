@@ -1,9 +1,19 @@
 {
   "date": "2026-12-31",
-  "refreshed": "2026-12-31 14:09",
+  "refreshed": "2026-12-31 20:08",
   "recent_days": 5,
   "min_delta": 0.6,
-  "macro_pairs": [],
+  "macro_pairs": [
+    {
+      "pair": "S&P vs Gold",
+      "baseline": -0.121,
+      "recent": 0.591,
+      "delta": 0.712,
+      "flip": false,
+      "n_base": 27,
+      "n_recent": 5
+    }
+  ],
   "ticker_pairs": [
     {
       "pair": "ETON / REGN",
@@ -46,7 +56,7 @@
       "n_recent": 5
     },
     {
-      "pair": "UCBJF / CDNA",
+      "pair": "CDNA / UCBJF",
       "baseline": 0.009,
       "recent": 0.949,
       "delta": 0.94,
@@ -102,6 +112,6 @@
       "n_recent": 5
     }
   ],
-  "note": "5-day window against a 28-day baseline. A short baseline makes correlation noisy; this is a prompt to look, not a signal to trade.",
-  "baseline_days": 28
+  "note": "5-day window against a 27-day baseline. A short baseline makes correlation noisy; this is a prompt to look, not a signal to trade.",
+  "baseline_days": 27
 }
