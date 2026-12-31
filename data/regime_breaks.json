@@ -1,123 +1,104 @@
 {
-  "date": "2026-12-30",
-  "refreshed": "2026-12-30 19:53",
+  "date": "2026-12-31",
+  "refreshed": "2026-12-31 01:43",
   "recent_days": 5,
   "min_delta": 0.6,
-  "macro_pairs": [
-    {
-      "pair": "S&P vs Gold",
-      "baseline": -0.118,
-      "recent": 0.64,
-      "delta": 0.758,
-      "flip": false,
-      "n_base": 28,
-      "n_recent": 5
-    },
-    {
-      "pair": "Oil vs S&P",
-      "baseline": 0.339,
-      "recent": 0.958,
-      "delta": 0.619,
-      "flip": false,
-      "n_base": 28,
-      "n_recent": 5
-    }
-  ],
+  "macro_pairs": [],
   "ticker_pairs": [
     {
-      "pair": "NBIX / AMGN",
-      "baseline": 0.549,
-      "recent": -0.725,
-      "delta": -1.274,
+      "pair": "LPG / ETON",
+      "baseline": -0.55,
+      "recent": 0.658,
+      "delta": 1.208,
       "n_base": 24,
       "n_recent": 5
     },
     {
-      "pair": "TNK / RELY",
-      "baseline": 0.355,
-      "recent": -0.888,
-      "delta": -1.243,
-      "n_base": 23,
+      "pair": "ETON / REGN",
+      "baseline": -0.361,
+      "recent": 0.843,
+      "delta": 1.204,
+      "n_base": 24,
+      "n_recent": 5
+    },
+    {
+      "pair": "UCBJF / CDNA",
+      "baseline": -0.217,
+      "recent": 0.95,
+      "delta": 1.167,
+      "n_base": 24,
+      "n_recent": 5
+    },
+    {
+      "pair": "LPG / KNSA",
+      "baseline": -0.127,
+      "recent": 0.934,
+      "delta": 1.061,
+      "n_base": 24,
+      "n_recent": 5
+    },
+    {
+      "pair": "LPG / CDNA",
+      "baseline": -0.053,
+      "recent": 0.897,
+      "delta": 0.95,
+      "n_base": 24,
       "n_recent": 5
     },
     {
       "pair": "CMBT / RELY",
       "baseline": 0.428,
-      "recent": -0.789,
-      "delta": -1.217,
+      "recent": -0.512,
+      "delta": -0.94,
       "n_base": 23,
       "n_recent": 5
     },
     {
       "pair": "UCBJF / AMGN",
       "baseline": -0.243,
-      "recent": 0.972,
-      "delta": 1.215,
+      "recent": 0.672,
+      "delta": 0.915,
+      "n_base": 24,
+      "n_recent": 5
+    },
+    {
+      "pair": "PTGX / UCBJF",
+      "baseline": -0.166,
+      "recent": 0.737,
+      "delta": 0.903,
+      "n_base": 24,
+      "n_recent": 5
+    },
+    {
+      "pair": "ETON / LLY",
+      "baseline": 0.013,
+      "recent": 0.909,
+      "delta": 0.896,
       "n_base": 24,
       "n_recent": 5
     },
     {
       "pair": "STNG / RELY",
       "baseline": 0.285,
-      "recent": -0.908,
-      "delta": -1.193,
+      "recent": -0.57,
+      "delta": -0.855,
       "n_base": 23,
       "n_recent": 5
     },
     {
-      "pair": "UCBJF / CDNA",
-      "baseline": -0.217,
-      "recent": 0.948,
-      "delta": 1.165,
+      "pair": "LPG / ASND",
+      "baseline": -0.264,
+      "recent": 0.562,
+      "delta": 0.826,
       "n_base": 24,
       "n_recent": 5
     },
     {
-      "pair": "UCBJF / ETON",
-      "baseline": -0.427,
-      "recent": 0.7,
-      "delta": 1.127,
-      "n_base": 24,
-      "n_recent": 5
-    },
-    {
-      "pair": "UCBJF / EXEL",
-      "baseline": -0.388,
-      "recent": 0.729,
-      "delta": 1.117,
-      "n_base": 24,
-      "n_recent": 5
-    },
-    {
-      "pair": "FRO / RELY",
-      "baseline": 0.306,
-      "recent": -0.805,
-      "delta": -1.111,
+      "pair": "TNK / RELY",
+      "baseline": 0.355,
+      "recent": -0.464,
+      "delta": -0.819,
       "n_base": 23,
-      "n_recent": 5
-    },
-    {
-      "pair": "TRMD / RELY",
-      "baseline": 0.103,
-      "recent": -1.0,
-      "delta": -1.103,
-      "n_base": 23,
-      "n_recent": 5
-    },
-    {
-      "pair": "DHT / RELY",
-      "baseline": 0.241,
-      "recent": -0.859,
-      "delta": -1.1,
-      "n_base": 23,
-      "n_recent": 5
-    },
-    {
-      "pair": "UCBJF / ARKG",
-      "baseline": -0.129,
-      "recent": 0.94,
-      "delta": 1.069,
-      "n_base": 24,
       "n_recent": 5
     }
   ],
