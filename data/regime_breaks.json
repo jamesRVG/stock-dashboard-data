@@ -1,144 +1,144 @@
 {
   "date": "2027-01-01",
-  "refreshed": "2027-01-01 01:58",
+  "refreshed": "2027-01-01 20:20",
   "recent_days": 5,
   "min_delta": 0.6,
   "macro_pairs": [
     {
       "pair": "S&P vs Gold",
-      "baseline": -0.123,
+      "baseline": -0.119,
       "recent": 0.755,
-      "delta": 0.878,
+      "delta": 0.874,
       "flip": false,
-      "n_base": 27,
-      "n_recent": 5
-    },
-    {
-      "pair": "S&P vs 10Y yield",
-      "baseline": 0.421,
-      "recent": -0.263,
-      "delta": -0.684,
-      "flip": false,
-      "n_base": 27,
+      "n_base": 26,
       "n_recent": 5
     },
     {
       "pair": "Gold vs Dollar",
-      "baseline": 0.3,
+      "baseline": 0.297,
       "recent": -0.381,
-      "delta": -0.681,
+      "delta": -0.678,
       "flip": false,
-      "n_base": 27,
+      "n_base": 26,
+      "n_recent": 5
+    },
+    {
+      "pair": "S&P vs 10Y yield",
+      "baseline": 0.411,
+      "recent": -0.263,
+      "delta": -0.674,
+      "flip": false,
+      "n_base": 26,
       "n_recent": 5
     },
     {
       "pair": "Gold vs 10Y yield",
-      "baseline": 0.056,
+      "baseline": 0.078,
       "recent": -0.591,
-      "delta": -0.647,
+      "delta": -0.669,
       "flip": false,
-      "n_base": 27,
+      "n_base": 26,
       "n_recent": 5
     }
   ],
   "ticker_pairs": [
     {
-      "pair": "RELY / VHT",
-      "baseline": 0.654,
-      "recent": -0.489,
-      "delta": -1.143,
-      "n_base": 15,
-      "n_recent": 5
-    },
-    {
-      "pair": "NBIX / KRYS",
-      "baseline": 0.497,
-      "recent": -0.615,
-      "delta": -1.112,
-      "n_base": 22,
-      "n_recent": 3
-    },
-    {
       "pair": "LPG / ETON",
-      "baseline": -0.555,
-      "recent": 0.548,
-      "delta": 1.103,
-      "n_base": 24,
-      "n_recent": 5
-    },
-    {
-      "pair": "REGN / KRYS",
-      "baseline": -0.026,
-      "recent": 0.992,
-      "delta": 1.018,
-      "n_base": 22,
-      "n_recent": 3
-    },
-    {
-      "pair": "LPG / KRYS",
-      "baseline": -0.064,
-      "recent": 0.935,
-      "delta": 0.999,
-      "n_base": 22,
-      "n_recent": 3
-    },
-    {
-      "pair": "RELY / AMGN",
-      "baseline": 0.517,
-      "recent": -0.455,
-      "delta": -0.972,
+      "baseline": -0.552,
+      "recent": 0.558,
+      "delta": 1.11,
       "n_base": 24,
       "n_recent": 5
     },
     {
       "pair": "CDNA / AMGN",
-      "baseline": -0.07,
-      "recent": 0.9,
-      "delta": 0.97,
+      "baseline": -0.075,
+      "recent": 0.91,
+      "delta": 0.985,
       "n_base": 24,
       "n_recent": 5
     },
     {
       "pair": "STNG / RELY",
-      "baseline": 0.284,
-      "recent": -0.682,
-      "delta": -0.966,
+      "baseline": 0.298,
+      "recent": -0.661,
+      "delta": -0.959,
       "n_base": 24,
       "n_recent": 5
     },
     {
-      "pair": "RELY / LLY",
-      "baseline": 0.34,
-      "recent": -0.623,
-      "delta": -0.963,
+      "pair": "LPG / ASND",
+      "baseline": -0.263,
+      "recent": 0.679,
+      "delta": 0.942,
+      "n_base": 24,
+      "n_recent": 5
+    },
+    {
+      "pair": "NBIX / REGN",
+      "baseline": -0.488,
+      "recent": 0.451,
+      "delta": 0.939,
+      "n_base": 24,
+      "n_recent": 5
+    },
+    {
+      "pair": "CMBT / RELY",
+      "baseline": 0.43,
+      "recent": -0.47,
+      "delta": -0.9,
       "n_base": 24,
       "n_recent": 5
     },
     {
       "pair": "ARKG / REGN",
-      "baseline": 0.031,
-      "recent": 0.982,
-      "delta": 0.951,
+      "baseline": 0.049,
+      "recent": 0.942,
+      "delta": 0.893,
       "n_base": 24,
       "n_recent": 5
     },
     {
-      "pair": "CDNA / KRYS",
-      "baseline": 0.052,
-      "recent": 1.0,
-      "delta": 0.948,
-      "n_base": 22,
-      "n_recent": 3
+      "pair": "CDNA / LLY",
+      "baseline": 0.05,
+      "recent": 0.911,
+      "delta": 0.861,
+      "n_base": 24,
+      "n_recent": 5
     },
     {
-      "pair": "TRMD / NBIX",
-      "baseline": -0.381,
-      "recent": 0.553,
-      "delta": 0.934,
+      "pair": "LPG / KNSA",
+      "baseline": -0.117,
+      "recent": 0.742,
+      "delta": 0.859,
+      "n_base": 24,
+      "n_recent": 5
+    },
+    {
+      "pair": "ETON / REGN",
+      "baseline": -0.46,
+      "recent": 0.362,
+      "delta": 0.822,
+      "n_base": 24,
+      "n_recent": 5
+    },
+    {
+      "pair": "TNK / RELY",
+      "baseline": 0.358,
+      "recent": -0.461,
+      "delta": -0.819,
+      "n_base": 24,
+      "n_recent": 5
+    },
+    {
+      "pair": "PTGX / CDNA",
+      "baseline": 0.166,
+      "recent": 0.984,
+      "delta": 0.818,
       "n_base": 24,
       "n_recent": 5
     }
   ],
-  "note": "5-day window against a 27-day baseline. A short baseline makes correlation noisy; this is a prompt to look, not a signal to trade.",
-  "baseline_days": 27
+  "note": "5-day window against a 26-day baseline. A short baseline makes correlation noisy; this is a prompt to look, not a signal to trade.",
+  "baseline_days": 26
 }
