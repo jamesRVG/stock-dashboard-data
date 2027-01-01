@@ -1,17 +1,17 @@
 {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "movers_up": [],
   "movers_down": [],
   "signal_changes": [
     {
       "ticker": "INSW",
-      "from": "Strong Buy",
-      "to": "Buy"
+      "from": "Buy",
+      "to": "Strong Buy"
     },
     {
       "ticker": "ECO",
-      "from": "Strong Buy",
-      "to": "Buy"
+      "from": "Buy",
+      "to": "Strong Buy"
     }
   ],
   "generated": "rule_based",
@@ -19,5 +19,5 @@
   "bearish_tech_pct": 0.22,
   "market_pullback": false,
   "resilient_hold_count": 239,
-  "short_reflection": "Signal changes: INSW (Strong Buy to Buy), ECO (Strong Buy to Buy)."
+  "short_reflection": "Signal changes: INSW (Buy to Strong Buy), ECO (Buy to Strong Buy)."
 }
